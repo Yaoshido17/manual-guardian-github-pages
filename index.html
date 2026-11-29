@@ -1339,7 +1339,7 @@ for(const item of characterEntries){
  if(skillsLink){const link=document.createElement('a');link.className='character-profile-link';link.href=skillsLink.href;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Ver habilidades y pasivas ↗';copy.append(link);const sourceP=skillsLink.closest('p');if(sourceP&&sourceP!==intro&&sourceP.textContent.trim().length<130)sourceP.remove();}
  profile.append(art,copy);
  const children=[...body.children].filter(el=>el!==profile&&el!==body.querySelector('.entry-close'));
- const firstGuideSection=children.findIndex(el=>/^(?:armado\b|equipo\b|soy nuevo|ruedas\b|adicional\b|¿su posse|¿como armo las piezas de los pactos|e\+\s*(?:del personaje)?\s*$|reliquia dimensional)/i.test(normalize(el.textContent.trim())));
+ const matchesSectionLabel=(el,pattern)=>pattern.test(normalize(el.textContent.trim()))||pattern.test(normalize(el.querySelector('strong,b')?.textContent.trim()||''));const firstGuideSection=children.findIndex(el=>matchesSectionLabel(el,/^(?:armado\b|equipo\b|soy nuevo|ruedas\b|adicional\b|¿su posse|¿como armo las piezas de los pactos|e\+\s*(?:del personaje)?\s*$|reliquia dimensional)/));
  const beforeArmado=firstGuideSection<0?children:children.slice(0,firstGuideSection),afterArmado=firstGuideSection<0?[]:children.slice(firstGuideSection);
  const priorityNodes=[];for(const el of [...beforeArmado,...afterArmado])if(/habilidades prioritarias|prioridad de habilidades/i.test(el.textContent)){priorityNodes.push(el);}
  const beforeClean=beforeArmado.filter(el=>!priorityNodes.includes(el)),afterClean=afterArmado.filter(el=>!priorityNodes.includes(el));
@@ -1364,16 +1364,16 @@ for(const item of characterEntries){
  for(const el of noteNodes)panels.notas.append(el);
  const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false;
  for(const el of afterClean){const text=normalize(el.textContent.trim());
-  if(/^armado\b/.test(text))guideMode='armado';
-  else if(/^ruedas\b/.test(text))guideMode='ruedas';
-  else if(/^reliquia dimensional/.test(text))guideMode='reliquias';
-  else if(/^e\+\s*(?:del personaje)?\s*$/.test(text)){guideMode='eplus';continue;}
-  else if(/^adicional\b/.test(text)){guideMode='adicional';additionalStarted=true;}
-  else if(/^(?:estadisticas (?:de )?(?:los )?pactos|pactos iniciales|¿como armo las piezas de los pactos)/.test(text))guideMode='armado';
-  else if(/^(?:¿su posse|posse\b)/.test(text))guideMode='posse';
-  else if(/^equipos?\b/.test(text)){guideMode='adicional';additionalStarted=true;}
-  else if(/^(?:soy nuevo|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva)/.test(text))guideMode=additionalStarted?'adicional':'original';
-  else if(/^¿tiene algun combo/.test(text)){if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
+  if(matchesSectionLabel(el,/^armado\b/))guideMode='armado';
+  else if(matchesSectionLabel(el,/^ruedas\b/))guideMode='ruedas';
+  else if(matchesSectionLabel(el,/^reliquia dimensional/))guideMode='reliquias';
+  else if(matchesSectionLabel(el,/^e\+\s*(?:del personaje)?\s*$/)){guideMode='eplus';continue;}
+  else if(matchesSectionLabel(el,/^adicional\b/)){guideMode='adicional';additionalStarted=true;}
+  else if(matchesSectionLabel(el,/^(?:estadisticas (?:de )?(?:los )?pactos|pactos iniciales|¿como armo las piezas de los pactos)/))guideMode='armado';
+  else if(matchesSectionLabel(el,/^(?:¿su posse|posse\b)/))guideMode='posse';
+  else if(matchesSectionLabel(el,/^equipos?\b/)){guideMode='adicional';additionalStarted=true;}
+  else if(matchesSectionLabel(el,/^(?:soy nuevo|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva)/))guideMode=additionalStarted?'adicional':'original';
+  else if(matchesSectionLabel(el,/^¿tiene algun combo/)){if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
   if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
  for(const [kind,nodes] of Object.entries(guideSections)){
