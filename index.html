@@ -1622,11 +1622,16 @@ if(communityRankingGrid&&communityVoteStatus){
   const profiles = [...document.querySelectorAll(".character-profile")];
   const findCharacterImage = characterName => {
     const key = normalizeName(characterName);
+    if (key === "daffodil") return "assets/community-reruns/daffodil.png";
     if (key === "tulu") return "assets/community-reruns/tulu.png";
     if (key === "murphy") return "assets/community-reruns/murphy.png";
     if (key === "murphyfauxborn") return "assets/community-reruns/murphy-fauxborn.png";
     if (key === "miryam") return "assets/community-reruns/miryam.png";
     if (key === "hameln") return "assets/community-reruns/hameln.png";
+    if (key === "vortice") return "assets/community-reruns/vortice.png";
+    if (key === "arachne") return "assets/community-reruns/arachne.png";
+    if (key === "pontos") return "assets/community-reruns/pontos.png";
+    if (key === "kathigura") return "assets/community-reruns/kathigu-ra.png";
     const profile = profiles.find(item => normalizeName(item.querySelector(".character-profile-name")?.textContent || "") === key);
     const image = profile?.querySelector(".character-profile-art img");
     return image?.getAttribute("src") || "";
