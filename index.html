@@ -1624,6 +1624,9 @@ if(communityRankingGrid&&communityVoteStatus){
     const key = normalizeName(characterName);
     if (key === "tulu") return "assets/community-reruns/tulu.png";
     if (key === "murphy") return "assets/community-reruns/murphy.png";
+    if (key === "murphyfauxborn") return "assets/community-reruns/murphy-fauxborn.png";
+    if (key === "miryam") return "assets/community-reruns/miryam.png";
+    if (key === "hameln") return "assets/community-reruns/hameln.png";
     const profile = profiles.find(item => normalizeName(item.querySelector(".character-profile-name")?.textContent || "") === key);
     const image = profile?.querySelector(".character-profile-art img");
     return image?.getAttribute("src") || "";
