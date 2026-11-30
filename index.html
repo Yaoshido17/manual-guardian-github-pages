@@ -195,22 +195,7 @@
 <style id="chaos-posse-image-sizing">
 .character-entry.realm-chaos .character-tab-panel[id$="-posse"] img.manual-image{display:block;box-sizing:border-box;width:auto!important;height:auto!important;max-width:min(100%,360px)!important;max-height:260px!important;object-fit:contain;margin:12px auto}
 @media(max-width:700px){.character-entry.realm-chaos .character-tab-panel[id$="-posse"] img.manual-image{max-width:min(100%,300px)!important;max-height:220px!important}}
-.rerun-carousel-section{padding:42px 0 46px;border-top:1px solid var(--line)}
-.rerun-carousel-heading{margin-bottom:18px}
-.rerun-carousel-heading h2{margin:7px 0 4px;font:500 clamp(30px,4.3vw,42px)/1.12 var(--serif);color:var(--ink)}
-.rerun-carousel-heading p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
-.rerun-carousel{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:clamp(8px,2vw,20px);padding:clamp(14px,2.5vw,24px);border:1px solid var(--line);border-radius:10px;background:linear-gradient(120deg,#202127,#191a20 60%)}
-.rerun-carousel-slide{min-width:0;text-align:center}
-.rerun-carousel-date{margin:0 0 12px;color:var(--gold2);font-size:14px;font-weight:700;letter-spacing:.1em}
-.rerun-carousel-art{display:grid;place-items:center;width:100%;height:clamp(240px,42vw,420px);overflow:hidden;border:1px solid #4a4750;border-radius:8px;background:#14151a}
-.rerun-carousel-art img{display:block;width:100%;height:100%;object-fit:contain}
-.rerun-carousel-art img[hidden]{display:none}
-.rerun-carousel-name{margin:12px 0 0;color:var(--ink);font:500 clamp(26px,4vw,36px)/1.12 var(--serif)}
-.rerun-carousel-arrow{display:grid;place-items:center;width:46px;height:46px;border:1px solid #78633b;border-radius:50%;background:rgba(217,184,102,.08);color:var(--gold2);font:400 28px/1 var(--sans);cursor:pointer;transition:background .15s ease,transform .15s ease}
-.rerun-carousel-arrow:hover{background:rgba(217,184,102,.16);transform:scale(1.04)}
-.rerun-carousel-arrow:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-#comentarios{border-top:0}
-@media(max-width:560px){.rerun-carousel-section{padding:32px 0}.rerun-carousel{grid-template-columns:40px minmax(0,1fr) 40px;gap:7px;padding:12px 8px}.rerun-carousel-arrow{width:40px;height:40px}.rerun-carousel-art{height:clamp(210px,64vw,300px)}}</style>
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">&#10022;</span>Manual del Guardián</a><div class="top-actions"><button class="install-app" id="install-app" type="button">Instalar app</button><a class="top-link" href="#biblioteca">Ir a la biblioteca &#8595;</a></div></div></header>
@@ -1301,22 +1286,7 @@
 <div class="community-ranking-grid" id="community-ranking-grid" aria-live="polite"></div>
 </div>
 </article>
-</section><div class="no-results" id="no-results">No encontramos coincidencias. Prueba con otra palabra.</div></div></main><section class="rerun-carousel-section wrap" id="fechas-reruns" aria-labelledby="rerun-carousel-title">
-  <div class="rerun-carousel-heading">
-    <div class="eyebrow">Tercer aniversario</div>
-    <h2 id="rerun-carousel-title">Fechas de reruns</h2>
-    <p>Usa las flechas para recorrer las fechas de cada personaje.</p>
-  </div>
-  <div class="rerun-carousel" role="group" aria-label="Calendario de reruns">
-    <button class="rerun-carousel-arrow" id="rerun-previous" type="button" aria-label="Personaje anterior">‹</button>
-    <div class="rerun-carousel-slide" aria-live="polite" aria-atomic="true">
-      <p class="rerun-carousel-date" id="rerun-date">30/11/2026</p>
-      <div class="rerun-carousel-art" id="rerun-art"><img id="rerun-image" alt="" loading="lazy" decoding="async" hidden></div>
-      <p class="rerun-carousel-name" id="rerun-name">Tulu</p>
-    </div>
-    <button class="rerun-carousel-arrow" id="rerun-next" type="button" aria-label="Siguiente personaje">›</button>
-  </div>
-</section><section class="comments-section wrap" id="comentarios" aria-labelledby="comments-title">
+</section><div class="no-results" id="no-results">No encontramos coincidencias. Prueba con otra palabra.</div></div></main><section class="comments-section wrap" id="comentarios" aria-labelledby="comments-title">
   <div class="comments-heading"><div><div class="eyebrow">Comunidad</div><h2 id="comments-title">Comentarios</h2><p class="subtle">Comparte tu opinión o deja una pregunta sobre el manual.</p></div></div>
   <div class="comments-panel">
     <form id="comment-form" class="comment-form">
@@ -1607,60 +1577,6 @@ if(communityRankingGrid&&communityVoteStatus){
     showVideos(tab.dataset.svTab);
   }));
   showVideos('guias');
-})();
-</script><script>
-(() => {
-  const section = document.getElementById("fechas-reruns");
-  const schedule = [
-    ["Tulu", "30/11/2026"], ["Daffodil", "01/12/2026"], ["Sorel", "02/12/2026"], ["Lily", "03/12/2026"], ["Murphy", "04/12/2026"], ["Wanda", "05/12/2026"], ["Salvador", "06/12/2026"],
-    ["24", "07/12/2026"], ["Thais", "08/12/2026"], ["Miryam", "09/12/2026"], ["Horla", "10/12/2026"], ["Ryker", "11/12/2026"], ["Hameln", "13/12/2026"], ["Helot: Catena", "14/12/2026"],
-    ["Tawil", "15/12/2026"], ["Doll: Infierno", "16/12/2026"], ["Clementine", "17/12/2026"], ["Corposant", "18/12/2026"], ["Castor", "19/12/2026"], ["Doresain", "20/12/2026"], ["Kathigu-Ra", "21/12/2026"],
-    ["Pickman", "22/12/2026"], ["Pollux", "23/12/2026"], ["Murphy: Fauxborn", "24/12/2026"], ["Mouchette", "25/12/2026"], ["Xu", "26/12/2026"], ["Vortice", "27/12/2026"], ["Arachne", "28/12/2026"],
-    ["Saya", "29/12/2026"], ["Pontos", "30/12/2026"], ["Lotan: Cetarchon", "31/12/2026"], ["Caraboo", "01/01/2027"], ["Ogier: Oathbound", "02/01/2027"], ["Vivian", "03/01/2027"], ["Tulu", "04/01/2027"]
-  ];
-  const normalizeName = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
-  const profiles = [...document.querySelectorAll(".character-profile")];
-  const findCharacterImage = characterName => {
-    const key = normalizeName(characterName);
-    if (key === "daffodil") return "assets/community-reruns/daffodil.png";
-    if (key === "tulu") return "assets/community-reruns/tulu.png";
-    if (key === "murphy") return "assets/community-reruns/murphy.png";
-    if (key === "murphyfauxborn") return "assets/community-reruns/murphy-fauxborn.png";
-    if (key === "miryam") return "assets/community-reruns/miryam.png";
-    if (key === "hameln") return "assets/community-reruns/hameln.png";
-    if (key === "vortice") return "assets/community-reruns/vortice.png";
-    if (key === "arachne") return "assets/community-reruns/arachne.png";
-    if (key === "pontos") return "assets/community-reruns/pontos.png";
-    if (key === "kathigura") return "assets/community-reruns/kathigu-ra.png";
-    const profile = profiles.find(item => normalizeName(item.querySelector(".character-profile-name")?.textContent || "") === key);
-    const image = profile?.querySelector(".character-profile-art img");
-    return image?.getAttribute("src") || "";
-  };
-  const image = section.querySelector("#rerun-image");
-  const date = section.querySelector("#rerun-date");
-  const name = section.querySelector("#rerun-name");
-  let current = 0;
-
-  function show(index) {
-    current = (index + schedule.length) % schedule.length;
-    const [character, rerunDate] = schedule[current];
-    const imageSource = findCharacterImage(character);
-    if (imageSource) {
-      image.src = imageSource;
-      image.alt = "Imagen de " + character;
-      image.hidden = false;
-    } else {
-      image.removeAttribute("src");
-      image.alt = "";
-      image.hidden = true;
-    }
-    date.textContent = rerunDate;
-    name.textContent = character;
-  }
-
-  section.querySelector("#rerun-previous").addEventListener("click", () => show(current - 1));
-  section.querySelector("#rerun-next").addEventListener("click", () => show(current + 1));
-  show(current);
 })();
 </script></body>
 </html>
