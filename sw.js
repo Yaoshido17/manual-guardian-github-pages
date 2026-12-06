@@ -1,4 +1,4 @@
-const STATIC_CACHE = "manual-guardian-shell-v7";
+const STATIC_CACHE = "manual-guardian-shell-v8";
 const IMAGE_CACHE = "manual-guardian-images-v3";
 const CONTENT_CACHE = "manual-guardian-content-v1";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/app-icon-192.png?v=3", "./assets/app-icon-512.png?v=3", "./assets/mythag-insignia.svg"];

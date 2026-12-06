@@ -1,6 +1,9 @@
 (() => {
   const manual = document.querySelector(".manual");
   if (!manual) return;
+  const loaderUrl = document.currentScript?.src || new URL("./assets/manual-loader.js", document.baseURI).href;
+  const appRoot = new URL("../", loaderUrl);
+  const appUrl = path => new URL(path, appRoot).href;
 
   const sectionFiles = {
     "tier-general": ["sections/cat-inicio.html"],
@@ -21,7 +24,7 @@
   async function fetchSection(path) {
     const shell = [...manual.querySelectorAll(".manual-category[data-fragment]")].find(node => node.dataset.fragment === path);
     if (!shell) return null;
-    const response = await fetch(`./${path}`);
+    const response = await fetch(appUrl(path));
     if (!response.ok) throw new Error(`No se pudo cargar ${path}`);
     const template = document.createElement("template");
     template.innerHTML = await response.text();
@@ -62,22 +65,28 @@
     const request = (async () => {
       try {
         if (path) {
-          const response = await fetch(`./sections/${path}`);
-          if (!response.ok) throw new Error("No se pudo cargar el contenido de esta guía");
+          const response = await fetch(appUrl(`sections/${path}`));
+          if (!response.ok) throw new Error(`HTTP ${response.status} al cargar ${path}`);
           body.innerHTML = await response.text();
           body.querySelectorAll("img").forEach(image => {
             image.loading = "lazy";
             image.decoding = "async";
           });
         }
-        entry.dataset.bodyState = "loaded";
-        window.hydrateManualEntries?.([entry]);
-        window.updateManualView?.();
       } catch (error) {
         entry.dataset.bodyState = "error";
+        console.error("No se pudo cargar el fragmento de la guía", path, error);
         body.innerHTML = '<p class="entry-loading-error" role="alert">No se pudo cargar esta guía. Comprueba tu conexión.</p><button type="button" data-retry-entry>Reintentar</button>';
         bodyPromises.delete(entry);
         throw error;
+      }
+      entry.dataset.bodyState = "loaded";
+      try {
+        window.hydrateManualEntries?.([entry]);
+        window.updateManualView?.();
+      } catch (error) {
+        console.error("Se cargó la guía, pero falló su formato", path, error);
+        body.insertAdjacentHTML("afterbegin", '<p class="entry-loading-error" role="alert">El contenido se cargó, pero no se pudo aplicar el formato. El texto sigue disponible.</p>');
       }
     })();
     bodyPromises.set(entry, request);
@@ -87,19 +96,19 @@
   async function loadCommunityRanking() {
     if (!window.__manualCommunityRankingPromise) {
       window.__manualCommunityRankingPromise = (async () => {
-        const rosterResponse = await fetch("./sections/character-roster.json");
+        const rosterResponse = await fetch(appUrl("sections/character-roster.json"));
         if (!rosterResponse.ok) throw new Error("No se pudo cargar la lista de personajes");
         window.manualCommunityRoster = await rosterResponse.json();
         await new Promise((resolve, reject) => {
           const script = document.createElement("script");
-          script.src = "./assets/community-voting-config.js?v=2";
+          script.src = appUrl("assets/community-voting-config.js?v=2");
           script.onload = resolve;
           script.onerror = () => reject(new Error("No se pudo cargar la configuración de votaciones"));
           document.head.append(script);
         });
         await new Promise((resolve, reject) => {
           const script = document.createElement("script");
-          script.src = "./assets/community-ranking.js";
+          script.src = appUrl("assets/community-ranking.js");
           script.onload = resolve;
           script.onerror = () => reject(new Error("No se pudo cargar el ranking de la comunidad"));
           document.head.append(script);
@@ -121,7 +130,7 @@
 
   async function getSearchIndex() {
     if (!searchIndexPromise) {
-      searchIndexPromise = fetch("./sections/search-index.json")
+      searchIndexPromise = fetch(appUrl("sections/search-index.json"))
         .then(response => {
           if (!response.ok) throw new Error("No se pudo cargar el índice de búsqueda");
           return response.json();
