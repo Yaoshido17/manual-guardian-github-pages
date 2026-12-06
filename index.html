@@ -552,5 +552,79 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
   }));
   showVideos('guias');
 })();
+</script>
+<style id="character-adjustment-card-styles">
+.character-adjustments-entry .adjustment-intro{margin:14px 0;color:var(--muted)}
+.character-adjustments-entry .adjustment-version{margin:18px 0 22px;padding:16px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.025),rgba(255,255,255,.008))}
+.character-adjustments-entry .adjustment-version-title{margin:0 0 14px;color:var(--gold2);font-size:20px}
+.character-adjustments-entry .adjustment-version-note{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-bottom:12px}
+.character-adjustments-entry .adjustment-version-note:empty{display:none}
+.character-adjustments-entry .adjustment-version-note>p{margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:rgba(12,14,20,.38)}
+.character-adjustments-entry .adjustment-realm{margin:14px 0 0}
+.character-adjustments-entry .adjustment-realm-title{margin:0 0 10px;color:var(--gold2);font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.character-adjustments-entry .adjustment-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;align-items:stretch}
+.character-adjustments-entry .adjustment-character-card{min-width:0;padding:14px;border:1px solid var(--line);border-radius:8px;background:rgba(12,14,20,.52)}
+.character-adjustments-entry .adjustment-character-card h4{margin:0 0 10px;padding-bottom:9px;border-bottom:1px solid var(--line);color:var(--ink);font:600 17px var(--serif)}
+.character-adjustments-entry .adjustment-character-card p{margin:8px 0;line-height:1.55}
+.character-adjustments-entry .adjustment-character-card p:last-child{margin-bottom:0}
+@media(max-width:600px){.character-adjustments-entry .adjustment-version{padding:12px}.character-adjustments-entry .adjustment-card-grid{grid-template-columns:1fr}}
+</style>
+<script>
+(()=>{
+ const hydrate=window.hydrateManualEntries;
+ if(typeof hydrate!=='function')return;
+ const normalize=value=>String(value||'').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
+ const characters=['Casiah','Jenkin','Liz','Tinct','Winkle','Daffodil','Wanda','Horla','Castor','Pollux','Leigh','Faint','Helot','Agrippa','Uvhash','Sorel','Salvador','Thais','Helot: Catena','Doresain','Aurita','Sanga','Celeste','Faros','Caecus','Goliath','Tulu','Murphy','Miryam','Corposant','Ramona','Ramona: Timeworn','Lotan','Ogier','Doll','Nymphaea','Alva','Pandia','Nautila','Karen','Lily','24','Ryker','Hameln','Tawil','Doll: Inferno','Mouchette','Ogier: Oathbound'];
+ const names=new Map(characters.map(name=>[normalize(name),name]));
+ const realms=new Map([['ultra','Ultra'],['caro','Caro'],['aequor','Aequor'],['caos','Caos']]);
+ function formatAdjustments(item){
+  if(item.dataset.index!=='98')return;
+  const body=item.querySelector('.entry-body');
+  if(!body||body.dataset.adjustmentsFormatted==='true')return;
+  const close=body.querySelector('.entry-close');
+  const nodes=[...body.children].filter(node=>node!==close);
+  const content=document.createElement('div');content.className='adjustment-content';
+  let version=null,realmGrid=null,cardContent=null;
+  const startVersion=label=>{
+   version=document.createElement('section');version.className='adjustment-version';
+   const heading=document.createElement('h3');heading.className='adjustment-version-title';heading.textContent='Versión '+label;
+   const notes=document.createElement('div');notes.className='adjustment-version-note';
+   const cards=document.createElement('div');cards.className='adjustment-card-grid';
+   version.append(heading,notes,cards);content.append(version);version.dataset.noteTarget='';version._notes=notes;version._cards=cards;realmGrid=null;cardContent=null;
+  };
+  const startRealm=label=>{
+   if(!version)startVersion('2.5.1');
+   const section=document.createElement('section');section.className='adjustment-realm';
+   const heading=document.createElement('h4');heading.className='adjustment-realm-title';heading.textContent=label;
+   const cards=document.createElement('div');cards.className='adjustment-card-grid';section.append(heading,cards);version.append(section);realmGrid=cards;cardContent=null;
+  };
+  const startCard=label=>{
+   if(!version)startVersion('2.5.1');
+   const article=document.createElement('article');article.className='adjustment-character-card';
+   const heading=document.createElement('h4');heading.textContent=label;
+   const changes=document.createElement('div');changes.className='adjustment-character-changes';article.append(heading,changes);
+   (realmGrid||version._cards).append(article);cardContent=changes;
+   return changes;
+  };
+  for(const node of nodes){
+   const text=node.textContent.replace(/\s+/g,' ').trim(),key=normalize(text);
+   if(node.classList.contains('source-kicker')){content.append(node);continue;}
+   const inlineVersion=text.match(/^(2\.6\.0\.2)\s+Corposant\s*:\s*(.*)$/i);
+   if(inlineVersion){startVersion(inlineVersion[1]);const target=startCard('Corposant');const note=document.createElement('p');note.textContent=inlineVersion[2];target.append(note);continue;}
+   const versionMatch=text.match(/^(?:v(?:ersion)?\s*)?(\d+(?:\.\d+){1,3})$/i);
+   if(versionMatch){startVersion(versionMatch[1]);continue;}
+   if(realms.has(key)){startRealm(realms.get(key));continue;}
+   if(names.has(key)){startCard(names.get(key));continue;}
+   if(cardContent){cardContent.append(node);continue;}
+   if(version){version._notes.append(node);continue;}
+   content.append(node);
+  }
+  body.replaceChildren(content);
+  if(close)body.append(close);
+  item.classList.add('character-adjustments-entry');
+  body.dataset.adjustmentsFormatted='true';
+ }
+ window.hydrateManualEntries=function(items){hydrate(items);for(const item of items)formatAdjustments(item);};
+})();
 </script></body>
 </html>
