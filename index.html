@@ -202,9 +202,9 @@
 .hero-manual-two:hover{border-color:var(--gold2);background:rgba(217,184,102,.16)}
 .hero-manual-two:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 </style>
-<style id="manual-render-optimizations">.manual-category>.entry{content-visibility:auto;contain-intrinsic-size:auto 5rem}.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,1100px);gap:12px;align-items:start;margin:14px 0 18px}
-.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image{display:block;box-sizing:border-box;width:100%;height:auto;max-width:100%;max-height:none;margin:0;padding:4px;object-fit:contain;background:#1b1c24;border:1px solid var(--line);border-radius:7px}
-@media(max-width:700px){.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery{grid-template-columns:1fr;gap:8px}}</style>
+<style id="manual-render-optimizations">.manual-category>.entry{content-visibility:auto;contain-intrinsic-size:auto 5rem}.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,1100px);gap:12px;align-items:start;margin:14px 0 18px}
+.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image{display:block;box-sizing:border-box;width:100%;height:auto;max-width:100%;max-height:none;margin:0;padding:4px;object-fit:contain;background:#1b1c24;border:1px solid var(--line);border-radius:7px}
+@media(max-width:700px){.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery{grid-template-columns:1fr;gap:8px}}</style>
 <script src="./assets/manual-loader.js?v=2" defer></script>
 </head>
 <body>
@@ -321,14 +321,14 @@ for(const item of characterEntries){
   else if(matchesSectionLabel(el,/^¿tiene algun combo/)){if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
   if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
- function enhanceUltraTeamGallery(panel){
+ function enhanceCharacterTeamGallery(panel){
  const stopSection=/^(?:soy nuevo(?:\/a)?|ruedas iniciales?\b|adicional\b|¿para que funciona nuestro despertar|aptitud reforjada|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
  let inTeamSection=false,pending=[];
  const flush=()=>{if(!pending.length)return;const gallery=document.createElement('div');gallery.className='character-team-gallery';pending[0].before(gallery);for(const node of pending){const images=node.matches('img.manual-image')?[node]:[...node.querySelectorAll('img.manual-image')];for(const image of images)gallery.append(image);node.remove();}pending=[];};
  for(const node of [...panel.children].slice(1)){const label=normalize(node.textContent.trim());if(/^(?:equipo|equipos)$/.test(label)){flush();inTeamSection=true;continue;}if(inTeamSection&&stopSection.test(label)){flush();inTeamSection=false;}if(!inTeamSection)continue;const images=node.matches('img.manual-image')?[node]:[...node.querySelectorAll('img.manual-image')];if(images.length){const textOnly=node.cloneNode(true);textOnly.querySelectorAll('img').forEach(image=>image.remove());if(!normalize(textOnly.textContent.trim())){pending.push(node);continue;}}flush();}
  flush();
 }for(const [kind,nodes] of Object.entries(guideSections)){
-  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&item.dataset.realm==='ultra')enhanceUltraTeamGallery(panel);
+  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&['ultra','aequor'].includes(item.dataset.realm))enhanceCharacterTeamGallery(panel);
   if(kind==='armado'&&item.dataset.realm==='aequor')for(const cell of panel.querySelectorAll('.manual-table td:first-child'))if(/^(soporte|dps)$/.test(normalize(cell.textContent.trim())))cell.classList.add('aequor-build-role');
   if(kind==='armado'){
    const imageNodes=[...panel.children].filter(el=>el.tagName!=='H3');let pendingImages=[];
