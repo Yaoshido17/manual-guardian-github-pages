@@ -10,12 +10,6 @@ const submitButton = document.querySelector("#comment-submit");
 const statusBox = document.querySelector("#comment-status");
 const list = document.querySelector("#comment-list");
 const count = document.querySelector("#comment-count");
-const suggestionForm = document.querySelector("#suggestion-form");
-const suggestionName = document.querySelector("#suggestion-name");
-const suggestionText = document.querySelector("#suggestion-text");
-const suggestionButton = document.querySelector("#suggestion-submit");
-const suggestionStatus = document.querySelector("#suggestion-status");
-const suggestionCount = document.querySelector("#suggestion-count");
 
 function configured() {
   return firebaseConfig.apiKey && firebaseConfig.projectId && firebaseConfig.appId &&
@@ -58,7 +52,6 @@ function showComments(items) {
 }
 
 textInput.addEventListener("input", () => count.textContent = String(textInput.value.length));
-suggestionText.addEventListener("input", () => suggestionCount.textContent = String(suggestionText.value.length));
 
 form.addEventListener("submit", async event => {
   event.preventDefault();
@@ -86,37 +79,10 @@ form.addEventListener("submit", async event => {
   }
 });
 
-suggestionForm.addEventListener("submit", async event => {
-  event.preventDefault();
-  if (!window.commentsFirebase) return;
-  const suggestion = suggestionText.value.trim();
-  const name = suggestionName.value.trim() || "Visitante";
-  if (suggestion.length < 5 || suggestion.length > 500 || name.length > 40) {
-    setStatus(suggestionStatus, "Escribe una sugerencia de 5 a 500 caracteres.", "error");
-    return;
-  }
-  suggestionButton.disabled = true;
-  setStatus(suggestionStatus, "Enviando sugerencia…");
-  try {
-    await addDoc(collection(window.commentsFirebase.db, "guideSuggestions"), {
-      name, suggestion, status: "pending", authorId: window.commentsFirebase.user.uid, createdAt: serverTimestamp()
-    });
-    suggestionForm.reset();
-    suggestionCount.textContent = "0";
-    setStatus(suggestionStatus, "¡Gracias! Recibimos tu propuesta para futuras guías.", "success");
-  } catch (error) {
-    console.error("No se pudo guardar la sugerencia", error);
-    setStatus(suggestionStatus, "No pudimos enviar la sugerencia. Inténtalo de nuevo más tarde.", "error");
-  } finally {
-    suggestionButton.disabled = false;
-  }
-});
-
 async function start() {
   if (!configured()) {
     list.innerHTML = "<li class=\"comment-empty\">Este espacio se activará cuando se complete la conexión de comentarios.</li>";
     setStatus(statusBox, "Falta conectar el proyecto de comentarios.");
-    setStatus(suggestionStatus, "Falta conectar el proyecto de comentarios.");
     return;
   }
   try {
@@ -130,16 +96,13 @@ async function start() {
     const db = getFirestore(app);
     window.commentsFirebase = { db, user: credential.user };
     submitButton.disabled = false;
-    suggestionButton.disabled = false;
     const commentsQuery = query(collection(db, "comments"), where("status", "==", "approved"), orderBy("createdAt", "desc"), limit(50));
     const snapshot = await getDocs(commentsQuery);
     showComments(snapshot.docs.map(doc => doc.data()));
     setStatus(statusBox, "Puedes comentar sin crear una cuenta. Los mensajes nuevos se revisan antes de publicarse.");
-    setStatus(suggestionStatus, "Puedes enviar una propuesta sin crear una cuenta. La revisaremos antes de usarla.");
   } catch (error) {
     console.error("Error al iniciar comentarios y sugerencias", error);
     setStatus(statusBox, "No pudimos conectar los comentarios. El administrador debe revisar la configuración.", "error");
-    setStatus(suggestionStatus, "No pudimos conectar las sugerencias. El administrador debe revisar la configuración.", "error");
     list.innerHTML = "<li class=\"comment-empty\">Los comentarios no están disponibles por el momento.</li>";
   }
 }

@@ -383,13 +383,30 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
   if (!section) return;
 
   let commentsLoad = null;
+  let commentsAttempt = 0;
   const loadComments = () => {
     if (!commentsLoad) {
-      commentsLoad = import("./comments.js").catch(() => {
+      commentsLoad = import(`./comments.js?v=${++commentsAttempt}`).catch((error) => {
+        console.error("No se pudo iniciar la sección de comentarios", error);
         const status = document.getElementById("comment-status");
         if (status) {
           status.textContent = "No se pudieron cargar los comentarios. Revisa tu conexión e inténtalo de nuevo.";
           status.dataset.kind = "error";
+        }
+        const list = document.getElementById("comment-list");
+        if (list) {
+          const item = document.createElement("li");
+          item.className = "comment-empty";
+          item.append(document.createTextNode("No se pudo cargar la lista. "));
+          const retry = document.createElement("button");
+          retry.type = "button";
+          retry.textContent = "Reintentar";
+          retry.addEventListener("click", () => {
+            commentsLoad = null;
+            void loadComments();
+          }, { once: true });
+          item.append(retry);
+          list.replaceChildren(item);
         }
         commentsLoad = null;
       });
