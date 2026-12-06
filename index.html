@@ -202,9 +202,9 @@
 .hero-manual-two:hover{border-color:var(--gold2);background:rgba(217,184,102,.16)}
 .hero-manual-two:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 </style>
-<style id="manual-render-optimizations">.manual-category>.entry{content-visibility:auto;contain-intrinsic-size:auto 5rem}.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,1100px);gap:12px;align-items:start;margin:14px 0 18px}
-.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image{display:block;box-sizing:border-box;width:100%;height:auto;max-width:100%;max-height:none;margin:0;padding:4px;object-fit:contain;background:#1b1c24;border:1px solid var(--line);border-radius:7px}
-@media(max-width:700px){.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery{grid-template-columns:1fr;gap:8px}}</style>
+<style id="manual-render-optimizations">.manual-category>.entry{content-visibility:auto;contain-intrinsic-size:auto 5rem}.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-chaos .character-tab-panel[id$="-adicional"] .character-team-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,1100px);gap:12px;align-items:start;margin:14px 0 18px}
+.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image,.character-entry.realm-chaos .character-tab-panel[id$="-adicional"] .character-team-gallery img.manual-image{display:block;box-sizing:border-box;width:100%;height:auto;max-width:100%;max-height:none;margin:0;padding:4px;object-fit:contain;background:#1b1c24;border:1px solid var(--line);border-radius:7px}
+@media(max-width:700px){.character-entry.realm-ultra .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-aequor .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-caro .character-tab-panel[id$="-adicional"] .character-team-gallery,.character-entry.realm-chaos .character-tab-panel[id$="-adicional"] .character-team-gallery{grid-template-columns:1fr;gap:8px}}</style>
 <script src="./assets/manual-loader.js?v=2" defer></script>
 </head>
 <body>
@@ -338,7 +338,7 @@ for(const item of characterEntries){
  }
  flush();
 }for(const [kind,nodes] of Object.entries(guideSections)){
-  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&['ultra','aequor','caro'].includes(item.dataset.realm))enhanceCharacterTeamGallery(panel);
+  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&['ultra','aequor','caro','chaos'].includes(item.dataset.realm))enhanceCharacterTeamGallery(panel);
   if(kind==='armado'&&item.dataset.realm==='aequor')for(const cell of panel.querySelectorAll('.manual-table td:first-child'))if(/^(soporte|dps)$/.test(normalize(cell.textContent.trim())))cell.classList.add('aequor-build-role');
   if(kind==='armado'){
    const imageNodes=[...panel.children].filter(el=>el.tagName!=='H3');let pendingImages=[];
