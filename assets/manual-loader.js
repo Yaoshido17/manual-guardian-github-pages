@@ -72,6 +72,8 @@
             image.loading = "lazy";
             image.decoding = "async";
           });
+          const wheelGallery = body.querySelector("[data-wheel-gallery]");
+          if (wheelGallery) await window.initWheelGallery?.(wheelGallery);
         }
       } catch (error) {
         entry.dataset.bodyState = "error";
