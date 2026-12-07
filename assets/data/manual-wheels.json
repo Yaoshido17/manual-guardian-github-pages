@@ -340,7 +340,7 @@
         "assets/image194.webp",
         "assets/image104.webp",
         "assets/image151.webp",
-        "assets/image193.webp"
+        "assets/wheel-card-faraway-eden.png"
       ]
     },
     {
@@ -422,7 +422,7 @@
         "assets/image152.webp",
         "assets/image106.webp",
         "assets/image203.webp",
-        "assets/image193.webp",
+        "assets/wheel-card-faraway-eden.png",
         "assets/image104.webp",
         "assets/image194.webp",
         "assets/image151.webp",
@@ -650,7 +650,7 @@
       "image": "assets/image243.webp",
       "description": "Incrementa el daño de la habilidad definitiva en base al aliemus base del portador y te carga la ulti al inicio de cada combate. La rueda te da maestría de reino gratis después de activar los tentáculos rojos, no antes, por lo que estos no se mejoran el daño, y por ende, no aumentan los escalados de vórtice su única usuaria y portadora.",
       "cardImages": [
-        "assets/image193.webp"
+        "assets/wheel-card-faraway-eden.png"
       ]
     },
     {
