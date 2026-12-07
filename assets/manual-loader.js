@@ -72,8 +72,6 @@
             image.loading = "lazy";
             image.decoding = "async";
           });
-          const wheelCatalog = body.querySelector("[data-wheel-catalog]");
-          if (wheelCatalog) await window.initSkeydbWheelCatalog?.(wheelCatalog);
         }
       } catch (error) {
         entry.dataset.bodyState = "error";
