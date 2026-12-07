@@ -1,1 +1,1070 @@
-{"source":"Manual del Guardián","count":78,"wheels":[{"id":1,"name":"Special Training","type":"Rueda Atacante","tier":"C","image":"assets/image105.webp","description":"Especializada en maximizar la probabilidad crítica a través de su estadística principal y su pasiva. Al no ofrecer utilidad adicional o efectos secundarios, funciona simplemente como una alternativa genérica para cualquier DPS."},{"id":2,"name":"School Day","type":"Rueda Soporte","tier":"C","image":"assets/image112.webp","description":"Genera energía para el portador fuera de combate al actualizar la tienda. Más allá de esta mecánica nicho, su valor real radica en su aporte de Sigilo Negro para el equipo."},{"id":3,"name":"Dear Papa Noel","type":"Rueda Soporte","tier":"C","image":"assets/image114.webp","description":"Su pasiva te deja comprar un objeto en la tienda de manera gratuita una vez por investigación. Fuera de esta bonificación de economía, su único aporte relevante es la resistencia a la muerte para el equipo."},{"id":4,"name":"Countdown Moment","type":"Rueda Soporte","tier":"B","image":"assets/image121.webp","description":"Una fuente decente de Llave de Plata que brilla en composiciones de descarte, donde activa y evoluciona su pasiva con rapidez. Pierde valor en otros arquetipos debido a la dificultad para acumular cargas; no obstante, su carta final compensa esto al ofrecer efectos de gran utilidad."},{"id":5,"name":"Stakes of Wisdom","type":"Rueda Atacante","tier":"E","image":"assets/image123.webp","description":"Aumenta significativamente el daño crítico del portador mediante su estadística principal. Aunque su carta especial permite duplicar el efecto de los descartes que genera, se destruye tras el primer uso y su baja probabilidad de activación la vuelve demasiado inconsistente en cualquier equipo."},{"id":6,"name":"Spring in Yakutsk","type":"Rueda Soporte","tier":"SS","image":"assets/image124.webp","description":"Excelente opción de autorrecarga que asegura energía para el portador en cada turno, además de regenerar pasivamente Llave de Plata en función de las estadísticas totales del usuario. Su único contra es que se mantiene como una pieza exclusiva del Pase de Batalla."},{"id":7,"name":"Sunfall","type":"Rueda Atacante","tier":"S","image":"assets/image136.webp","description":"Una fuente sobresaliente de daño amplificado que incrementa daño base, la probabilidad y el daño crítico, potenciando además los efectos de veneno y counter del portador. Es una opción sumamente completa para cualquier DPS, condicionada únicamente por su exclusividad en el Pase de Batalla. ”"},{"id":8,"name":"Birth of a Soul","type":"Rueda Defensa y Soporte","tier":"SS","image":"assets/image138.webp","description":"Excepcional en cualquier escenario. Incrementa de forma permanente la vida máxima del equipo, aporta Maestría de Reino y optimiza notablemente las curaciones y escudos del portador. Su capacidad para generar mitigación y sustento basados en el Strike y la Defensa del usuario la convierte en una de las herramientas más versátiles para soportes, limitada solo por ser exclusiva del Pase de Batalla."},{"id":9,"name":"Dusk and Dawn","type":"Rueda Soporte y Defensa","tier":"SS","image":"assets/image140.webp","description":"Destaca como una excelente fuente pasiva de Llave de Plata, independiente de los atributos del usuario. Su estadística principal otorga Resistencia a la Muerte, cualidad que al activarse genera una gran cantidad de Llave de Plata y Aritmética para todo el grupo. Esta sólida sinergia la convierte en una opción sumamente versátil y recomendable para cualquier soporte."},{"id":10,"name":"Heart of Silver","type":"Rueda Soporte y Defensa","tier":"A","image":"assets/image144.webp","description":"Especializada en la generación de Poder y en la creación de escudos menores que escalan en función de la Alerta. Aunque su utilidad general en combate es más bien discreta, su valor principal radica en el valioso aporte de Llave de Plata que concede al portador."},{"id":11,"name":"Annihilated Rebirth","type":"Rueda Atacante, Soporte y Defensa","tier":"E","image":"assets/image146.webp","description":"Funciona como una fuente de Aliemus y permite acumular bonificaciones de daño, mitigación y curación para la habilidad definitiva . No obstante, su viabilidad general es menor, quedando relegada a generación de Afinidad del usuario."},{"id":12,"name":"We Will Meet Again","type":"Rueda Soporte","tier":"D","image":"assets/image148.webp","description":"Se enfoca en la generación de Afinidad; aunque este atributo reduce su impacto directo en el combate, resulta muy valioso para la obtención gratuita de deseos. Complementa su perfil con un aporte a la Maestría de Reino y una pasiva multirreino que agiliza notablemente la rotación de cartas del portador."},{"id":13,"name":"Private Afternoon","type":"Rueda Atacante","tier":"A","image":"assets/image153.webp","description":"Diseñada exclusivamente para maximizar el daño crítico mediante su atributo principal y una poderosa carta especial que se consume tras su única activación por combate. Al carecer de efectos secundarios de aumentos o utilidad extendida, su propósito es solo para oneshotear todo lo que se te ponga enfrente en un único turno."},{"id":14,"name":"Sakura Reveries","type":"Rueda Soporte","tier":"S","image":"assets/image155.webp","description":"A pesar de no incluir Llave de Plata de forma base, destaca como una de las mejores herramientas de generación de llave sin requerir inversión previa en ese atributo. Al no destruirse tras el uso y contar con múltiples fases de evolución ascendente, asegura un flujo excelente tanto de llave como de Maestría de Reino."},{"id":15,"name":"To the Stars","type":"Rueda Defensa y Soporte","tier":"S","image":"assets/image156.webp","description":"Provee una excelente ventana de curación pasiva al concluir combates o superar oleadas enemigas. Es una opción ideal para personajes que escala con Sigilo Negro, una sólida herramienta de mitigación de daño para cualquier escenario."},{"id":16,"name":"Dreaming of Wonderland","type":"Rueda Defensa y Soporte","tier":"E","image":"assets/image159.webp","description":"Puedes utilizar el OE incluso sin poseerlo, pero a cambio debes esperar 3 turnos con el personaje deshabilitado, lo que resulta bastante limitante. Además, son pocos los personajes que realmente pueden aprovecharlo. Su único punto realmente destacable es el alto valor que aporta a la Amplificación de daño."},{"id":17,"name":"Falling Upward","type":"Rueda Soporte","tier":"A","image":"assets/image162.webp","description":"Excelente fuente de Aliemus a un precio bastante simple. Aunque el coste puede parecer muy perjudicial a primera vista, en realidad es un efecto momentáneo. La enorme cantidad de energía que proporciona, sumada a toda la Maestría de Reino que aporta, la convierte en una muy buena opción para personajes con Ultimates de coste elevado o que simplemente quieran obtenerla rápidamente."},{"id":18,"name":"Soul Synchronization","type":"Rueda Defensa y Soporte","tier":"S","image":"assets/image163.webp","description":"Proporciona una opción adicional de supervivencia al equipo y puede equiparse en cualquier soporte o tanque, ya que su mayor valor está en permitirle sobrevivir a situaciones que normalmente resultarían en una muerte segura 1 vez ."},{"id":19,"name":"Will Unyielding","type":"Rueda Defensa y Atacante","tier":"B","image":"assets/image170.webp","description":"Esta rueda estándar para tanques. Aumenta los escudos generados por el portador de cualquier fuente. También sirve en equipos enfocados a golpes, ya que amplifica el daño de estos y sus estadísticas críticas."},{"id":20,"name":"Rewinding Time","type":"Rueda Soporte","tier":"S","image":"assets/image178.webp","description":"Rueda general de llave de plata, le sirve a cualquier soporte. Aporta una gran cantidad de llave de plata, y permite básicamente reutilizar cartas del portador a gusto. También rinde en personajes de ataque, pero más que todo aquellos que escalan con llave de plata."},{"id":21,"name":"Drifting in Desire","type":"Rueda Atacante","tier":"E","image":"assets/image182.webp","description":"Es una rueda que se enfoca en la generación de counter, sin embargo, su valor es realmente bajo ya que existen mejores opciones . Solo sirve en personajes de counter y pero su única rentabilidad real es con pandia."},{"id":22,"name":"Mannikin of Oblivion","type":"Rueda Soporte y Defensa","tier":"S","image":"assets/image184.webp","description":"Provee una buena generación de aliemus de base. Aumenta la curación y veneno del portador. Su uso principal es devolver aliemus a quien la tenga equipada, lo cual puede servir a cualquier soporte que dependen de tirar ulti para aportar beneficios a su equipo."},{"id":23,"name":"Doomsday Rampage","type":"Rueda Atacante","tier":"C","image":"assets/image187.webp","description":"Rueda enfocada en aumentar de gran manera el daño de las persecuciones, daño de la definitiva y los golpes del portador. Como concepto, amplifica bastante el daño, pero, por cómo está hecha, solo le sirve a Mouchette."},{"id":24,"name":"Gift of Decay","type":"Rueda Atacante","tier":"B","image":"assets/image191.webp","description":"Esta rueda es muy general. Le sirve a cualquier personaje de veneno, pues aplica y amplifica este efecto de manera pasiva y también provee daño amplificado."},{"id":25,"name":"Aberrant Devour","type":"Rueda Atacante","tier":"B","image":"assets/image195.webp","description":"Aumenta el daño que hace la ulti un 60%, además de brindar otras pasivas como daño crítico y energía. Útil y versátil para cualquier dps. Sin embargo, su estadística principal es aliemus, lo que la pone bastante por debajo a diferencia de otras opciones de dps."},{"id":26,"name":"Hour of Fortune","type":"Rueda Soporte","tier":"C","image":"assets/image197.webp","description":"Posee una mecánica interna de dados aleatorios donde pueden o no dar beneficios a todo el equipo como daño crítico o aliemus. Tecnicamente, puedes ponersela a cualquier soporte, pero su estadistica principal es sigilo negro y casi ningun soporte escala o se beneficiade esta."},{"id":27,"name":"Eternal Requiem","type":"Rueda Atacante y Soporte","tier":"B","image":"assets/image198.webp","description":"Está hecha para utilizarla en soportes dps . Brinda llave de plata de base y varios beneficios (criticos), pero sus pasivas se activan solo si el portador da muchos golpes y si tu equipo puede activar la pose varias veces en un turno, siendo que casi nadie le saca provecho."},{"id":28,"name":"Wheel Unseen","type":"Rueda Atacante, Defensa y Soporte","tier":"SS","image":"assets/image199.webp","description":"Esta rueda brinda una cantidad exagerada de beneficios. Aumento del límite del mazo, aumento del límite de llave que puedes tener, escudos, ganancia de fuerza, crítico, etc, solo por usar las cartas del portador. De base, la aprovechan mejor los dps que escalan con llave de plata, pero le sirve prácticamente a cualquier personaje."},{"id":29,"name":"Amber-Tinted Death","type":"Rueda Atacante","tier":"S","image":"assets/image200.webp","description":"De las mejores ruedas de dps del juego. Aumenta la generación de fuerza del portador, el daño base y como estadística principal tiene daño crítico. Su pasiva se acumula muy fácil, pues solo es usar las cartas de quien la tiene equipada, lo que la hace demasiado versátil. Puedes ponerla incluso a un soporte que use muchas cartas y darle fuerza al equipo entero."},{"id":30,"name":"Heart of a Knight","type":"Rueda Defensa","tier":"C","image":"assets/image201.webp","description":"Aumenta la generación de escudo del portador de su definitiva. Tambien aumenta la fuerza, pero esta es en base al sigilo negro que tiene el portador, por lo que casi ningun personaje aprovecha esta pasiva. Útil para cualquier portador que ponga escudos con su ulti."},{"id":31,"name":"Celestial Beast","type":"Rueda Atacante","tier":"S","image":"assets/image206.webp","description":"Rueda de dps enfocada principalmente a equipos que dependen de dar golpes. Aun así, tiene varias pasivas y un buen set de beneficios que le sirve prácticamente a cualquier dps. Daño de ulti, probabilidad crítica, su stat principal es daño crítico y la puedes subir fácilmente se encuentra en la tienda mensual. Muy versátil y buena en general ."},{"id":32,"name":"Deathless Ascent","type":"Rueda Soporte y Defensa","tier":"A","image":"assets/image207.webp","description":"Rueda generadora de energía, tanto para el portador, como para el resto del equipo. También aumenta la curación que genera el portador con sus cartas. A su vez, puedes subirse fácilmente, pues está en la tienda mensual, y le sirve a cualquier soporte que genere energía o cure ."},{"id":33,"name":"Memory Spiral","type":"Rueda Defensa","tier":"B","image":"assets/image211.webp","description":"Esta rueda se enfoca en aumentar los escudos que pone el portador, también, solo por tenerla puesta, el equipo entero retiene hasta el 50% de escudo que les quedó restante del turno anterior. Es muy buena, se la puedes poner a cualquier personaje que pone escudos y es útil."},{"id":34,"name":"Silent Banquet","type":"Rueda Soporte","tier":"E","image":"assets/image213.webp","description":"Cura en base a la cantidad de aritmética restante que tienes, aunque esta te obliga a tener altos puntos de vida para que sea útil su pasiva . Si está +12, sirve como rueda genérica para soportes de aliemus, pues ese es su estadística principal, pero más allá de eso, no hace nada."},{"id":35,"name":"Grace Through Pain","type":"Rueda Atacante y Defensa","tier":"A","image":"assets/image214.webp","description":"Aunque parezca una rueda de soporte de veneno, da varios beneficios de crítico y daño amplificado para los strikes, lo que le sirve a cualquier personaje enfocado en este arquetipo. Más que todo a Mouchette, pues la estadística principal es resistencia a la muerte y ella escala con eso. Fuera de ahí, solo la usa Lily."},{"id":36,"name":"Cetus Occasus","type":"Rueda Atacante","tier":"C","image":"assets/image215.webp","description":"Es increíblemente buena para aumentar las estadísticas de daño crítico en strikes y el daño crítico de Ultimate, pero el único personaje que realmente puede aprovechar todo su potencial es su portadora principal."},{"id":37,"name":"Ever Sunward","type":"Rueda Atacante","tier":"S","image":"","description":"Es una excelente rueda para personajes defensivos y especialmente para aquellos enfocados en generar escudos, ya que aumenta considerablemente la protección obtenida y además aporta STR después de jugar una carta de Defensa. A esto se suma una buena generación de poder, haciendo que sea una opción muy completa , a pesar de su estadística principal."},{"id":38,"name":"Hymn of the Sovereign","type":"Rueda Soporte","tier":"A","image":"assets/image229.webp","description":"Sobresale como una excelente opción para la generación de aliemus al inicio de cada combate, resultando excepcional para cualquier batería o personaje que requiera habilitar de manera rápida su habilidad definitiva en el primer turno"},{"id":39,"name":"Shrouded Birth","type":"Rueda Soporte y Defensa","tier":"B","image":"assets/image230.webp","description":"Incrementa la generación de escudos del portador, otorgando Llave de Plata y probabilidad crítica al activarlos. Es una opción regular para mantener una obtención media de dicho recurso."},{"id":40,"name":"Amidst the Downpour","type":"Rueda Soporte","tier":"A","image":"assets/image232.webp","description":"Se utiliza principalmente por su gran aumento en la amplificación de daño y por restituir un punto de aritmética al realizar un ataque básico. Fuera de esto no posee gran valor, es una opción sólida para soportes."},{"id":41,"name":"Fin of Sorrow","type":"Rueda Defensa","tier":"C","image":"assets/image233.webp","description":"Aumenta curaciones y escudos según la vida máxima del portador y otorga counter según su defensa base. Es una opción situacional que aporta poco debido a la disonancia entre sus pasivas, las cuales solo aprovecha por completo caecus."},{"id":42,"name":"Dream of the Sea","type":"Rueda Atacante","tier":"D","image":"assets/image235.webp","description":"Aumenta pasivamente el daño de los tentáculos del equipo y genera poder equivalente a un porcentaje del ataque base del portador. Es una rueda muy específica, funcional solo en pocos personajes con una estadística alta de ataque."},{"id":43,"name":"Blade of the Titan","type":"Rueda Atacante","tier":"SS","image":"assets/image237.webp","description":"Aumenta enormemente las estadísticas de Probabilidad y Daño Crítico, además de reducir el costo de las cartas del portador. Su gran ventaja es que se trata de una rueda del banner permanente, por lo que es fácil de conseguir y maximizar. Gracias a su versatilidad, funciona con cualquier DPS del juego."},{"id":44,"name":"Power of the Pious","type":"Rueda Atacante y Soporte","tier":"C","image":"assets/image239.webp","description":"Incrementa la generación de aliemus y el veneno infligido por el portador, además de aumentar permanentemente el límite y la cantidad de tentáculos que puedes tener en 1. Asimismo, otorga daño crítico temporal al atacar, equivalente a un porcentaje de su daño crítico máximo."},{"id":45,"name":"Death of Ms. Coral","type":"Rueda Defensa","tier":"E","image":"assets/image240.webp","description":"Genera por una vez, un escudo reducido equivalente a un porcentaje de la defensa del portador en el turno. No ofrece ninguna otra utilidad más allá de funcionar como una fuente de resistencia a la muerte."},{"id":46,"name":"Sail of Providence","type":"Rueda Soporte y Defensa","tier":"D","image":"assets/image241.webp","description":"Aumenta la curación general de todos los sanadores, pero solo sirve como fuente de maestría de reino, porque ni los healers la utilizan porque hay mejores opciones de armados en ellos."},{"id":47,"name":"Flamebound Navigator","type":"Rueda Defensa y Soporte","tier":"B","image":"assets/image242.webp","description":"Es una rueda enfocada en la resistencia a la muerte. Potencia los escudos de la definitiva y otorga daño crítico al equipo. Si te mueres, también te cura un 25% de tu vida máxima, pero esto solo es la primera vez que activas la resistencia a la muerte."},{"id":48,"name":"The Faraway Eden","type":"Rueda Atacante","tier":"E","image":"assets/image243.webp","description":"Incrementa el daño de la habilidad definitiva en base al aliemus base del portador y te carga la ulti al inicio de cada combate. La rueda te da maestría de reino gratis después de activar los tentáculos rojos, no antes, por lo que estos no se mejoran el daño, y por ende, no aumentan los escalados de vórtice su única usuaria y portadora."},{"id":49,"name":"Uteri Somnia","type":"Rueda Soporte y Defensa","tier":"S","image":"assets/image244.webp","description":"Rueda de llave de plata para soportes. Potencia el daño y escudo de la definitiva, y aumenta el límite del mazo. Provee más beneficios como aliemus, aumentar el sacrificio y demás, pero algunos de estos son irrelevantes si no juegas en aequor divino (Gmurphy/Vortice). Aún así, sigue siendo muy buena y le sirve a cualquier soporte, en especial si es de aequor."},{"id":50,"name":"The Living Cage","type":"Rueda Atacante,Soporte y Defensa","tier":"C","image":"assets/image245.webp","description":"Es una rueda relativamente limitada, pero tiene un valor muy especial, ya que es la única en el juego que afecta directamente la reducción de daño del portador en porcentaje. Esto le da utilidad a una variedad de personajes enfocados en esta mecánica. Aparte de Pontos, realmente no hay muchos personajes capaces de completar su pasiva secundaria al máximo."},{"id":51,"name":"Merciful Nurturing","type":"Rueda Soporte","tier":"SS","image":"assets/image251.webp","description":"La mejor rueda de llave de plata del juego. Le sirve a absolutamente cualquier soporte. Aumenta el espacio del mazo y genera aliemus para todos los aliados."},{"id":52,"name":"Tablet of Scriptures","type":"Rueda Defensa y Soporte","tier":"B","image":"assets/image252.webp","description":"Destaca como una excelente opción para incrementar los escudos y las curaciones de los aliados, además de amplificar de gran manera múltiples estadísticas del portador; asimismo, otorga Llave de Plata al finalizar el turno y aporta su mayor valor al aumentar significativamente el Horno Carmesí."},{"id":53,"name":"Winter’s Requiem","type":"Rueda Soporte","tier":"B","image":"assets/image254.webp","description":"Se consolida como una excelente opción gratuita para priorizar como la primera rueda de Llave de Plata que maxeas, pues está en la tienda mensual. A pesar de que sus efectos pasivos son limitados, da mucha llave de plata."},{"id":54,"name":"By Rose Alone","type":"Rueda Atacante","tier":"C","image":"assets/image255.webp","description":"Genera réplicas de daño equivalentes al daño total infligido por la habilidad definitiva. A su vez, te reembolsa una parte de los embriones que devoras y te da otros beneficios de daño no muy relevantes, por lo que su valor óptimo se limita casi exclusivamente a Sorel."},{"id":55,"name":"Chains Unbound","type":"Rueda Atacante","tier":"A","image":"assets/image256.webp","description":"Potencia de gran manera el daño base de las cartas, resultando ideal para personajes enfocados en daño bruto o que ya poseen autobuffos en su conjunto de habilidades; asimismo, genera de forma ocasional cartas propias del portador dentro del mazo."},{"id":56,"name":"Drowning in Crimson","type":"Rueda Atacante","tier":"B","image":"assets/image257.webp","description":"Proporciona daño base y criticó a su portador; asimismo, al activar la habilidad definitiva, permite robar e incrementar temporalmente el mazo de cartas. Es una opción decente para dps, puesto que también tiene como estadística principal daño amplificado, pero su potencial solo lo explotan por completo Helot y Helot: Catena."},{"id":57,"name":"Pale Descendant","type":"Rueda Defensa","tier":"E","image":"assets/image259.webp","description":"Aumenta la generación de embriones y un poco los escudos. Su estadistica principal es sigilo negro y tiene pasivas con respecto al arquetivo veneno, siendo que se desaprovecha bastante al ser una rueda muy limitada en su funcionamento. solo le sirve a Aggripa,pero incluso ella tiene opciones mejores."},{"id":58,"name":"Bloody Feast","type":"Rueda Atacante","tier":"C","image":"assets/image261.webp","description":"Rueda para dps enfocado a usar su definitiva. Aumenta el daño y la probabilidad crítica de la ulti del portador solo por equiparla, y cuando devoras, el equipo obtiene poder permanente por cada embrión consumido, equivalente a un porcentaje de la vida máxima del portador. También es muy fácil maxearla ya que está en el banner permanente."},{"id":59,"name":"The Glutton’s Tale","type":"Rueda Defensa y Soporte","tier":"C","image":"assets/image262.webp","description":"Aumenta la curación de tus sanadores y te pone escudos en base a la vida que pierdes. Está bien y cumple principalmente una función con healers que son limitados. Sin embargo, su estadística principal no compensa completamente esta función, aunque sigue siendo una opción útil en los equipos adecuados."},{"id":60,"name":"Lullaby Devoured","type":"Rueda Defensa","tier":"C","image":"assets/image263.webp","description":"Aporta buffos en cuanto a curar y poner escudos para todos los miembros del equipo, pero estos dependen de cuantas veces activas la resistencia a la muerte, cosa que fuera de faint, casi nadie le saca provecho."},{"id":61,"name":"Kiss of Repose","type":"Rueda Atacante","tier":"B","image":"assets/image264.webp","description":"Esta rueda exige que juegues de manera muy específica, haciendo que su portador sea quien mate a cada uno de los enemigos, puesto que, al hacerlo obtienes buffos de daño de ulti y daño crítico. En general es muy buena, da muchas estadísticas y si juegas bien, fácil se acumulan todas sus pasivas que dan mucho daño para la definitiva."},{"id":62,"name":"Paradoxical Realism","type":"Rueda Soporte","tier":"A","image":"assets/image265.webp","description":"Aumenta la generación de energía y la generación de poder del portador; asimismo, potencia de forma general el daño, curaciones y escudos de la ulti de tus aliados y permite que el portador se auto recargue energía al devorar. Le sirve a cualquier soporte, más aún si puede usar su ulti varias veces en un turno, ya que sus pasivas se acumulan."},{"id":63,"name":"Vain Regrets","type":"Rueda Atacante Y Soporte","tier":"C","image":"assets/image266.webp","description":"Incrementa de forma considerable el daño fijo y la detonación de veneno del portador, además de acelerar significativamente la fusión embrionaria al inicio del turno; asimismo, otorga energía a los aliados cuando el portador activa su resonancia, siendo una opción óptima para su portadora principal pero con un valor limitado fuera de ella."},{"id":64,"name":"Fragrant Morphogenesis","type":"Rueda Soporte","tier":"SS","image":"assets/image268.webp","description":"Aumenta el límite de aritmética en 1. Además, incrementa la fusión de embrión un 30% y la corrosión del portador un 100% si posee 200 de aliemus, o un 15% y 50% si posee 100. Es la única rueda que aumenta la fusión embrionaria y corrosión de su portador , fuera de eso es una opción muy sólida gracias a que brinda ese punto de aritmética adicional a cualquier equipo ."},{"id":65,"name":"Honeyed Deceit","type":"Rueda Soporte Y Defensa","tier":"A","image":"assets/image276.webp","description":"Aumenta considerablemente la generación de escudo de la Ultimate y proporciona un gran aumento al escudo de las cartas del portador cuando este aplica Debilidad con ellas. Además, aporta algo de generación de Embrión. Una excelente opción para personajes limitados, pero increíble en los que pueden aprovecharla."},{"id":66,"name":"Fouetté","type":"Rueda Atacante","tier":"E","image":"assets/image277.webp","description":"Aplica veneno de manera leve al jugar o descartar una carta; no obstante, esta rueda ofrece un rendimiento inferior en comparación con otras opciones de probabilidad crítica, ya que su estadística principal no logra compensar el bajo impacto de su efecto pasivo."},{"id":67,"name":"Treasured Rarity","type":"Rueda Atacante","tier":"S","image":"assets/image278.webp","description":"Optimiza el rendimiento de cualquier dps al aumentar en gran manera el daño crítico, tanto por su estadística principal como por su pasiva al eliminar enemigos; además, este aumento de daño crítico es permanente y acumulable."},{"id":68,"name":"Song of the Bound","type":"Rueda Soporte","tier":"D","image":"assets/image279.webp","description":"Amplifica el daño de los básicos y los trae al campo al utilizar los ataques básicos del propio portador; fuera de esto, solo sirve para generar inspiración en el espacio ultra, quedando debajo en comparación con otras ruedas similares."},{"id":69,"name":"Queen’s Edict","type":"Rueda Defensa","tier":"D","image":"assets/image280.webp","description":"Garantiza una elevada generación de counter; a pesar de esto, tiene una pasiva que no aporta al combate, destacando únicamente gracias a su estadística principal de amplificación de daño."},{"id":70,"name":"Incalculable Factor","type":"Rueda Soporte","tier":"A","image":"assets/image281.webp","description":"Permite una recarga constante de energía tanto para los aliados como para el propio portador, aparte de aportar llave de plata al equipo; además, es completamente accesible al pertenecer al banner permanente."},{"id":71,"name":"The Last Verse","type":"Rueda Atacante, Defensa y Soporte","tier":"SS","image":"assets/image282.webp","description":"Consigue aumentar en gran manera todas las estadísticas del portador, aparte de aportar llave de plata al equipo al activar aniquilación; es una rueda que puede adaptarse perfectamente a cualquier portador."},{"id":72,"name":"Path Forsaken","type":"Rueda Atacante","tier":"D","image":"assets/image284.webp","description":"Sirve de forma óptima para dps que tienen múltiples hits; sin embargo, no aporta más que la probabilidad de traer 1 carta a menor costo ."},{"id":73,"name":"Core Meltdown","type":"Rueda Soporte y Defensa","tier":"B","image":"assets/image285.webp","description":"Resulta decente para personajes que spamen múltiples veces sus strikes y defensas básicas para proporcionar alerta y poder fijo stackeable; fuera de esto, solo proporciona llave de plata y es gratis de conseguir en la tienda ."},{"id":74,"name":"Happy Magic Show","type":"Rueda Soporte","tier":"B","image":"assets/image286.webp","description":"Asegura una buena variedad de múltiples beneficios tanto al portador como al equipo; esta rueda otorga energía, llave de plata y poder."},{"id":75,"name":"Unbearable Freedom","type":"Rueda Defensa y Soporte","tier":"S","image":"assets/image287.webp","description":"Aumenta de forma moderada el escudo y el daño base del portador. Incrementa el límite de cartas en el mazo y, al entrar al espacio ultra, recarga energía. Su estadística principal otorga daño amplificado."},{"id":76,"name":"Veiled Anguish","type":"Rueda Soporte y Atacante","tier":"B","image":"assets/image288.webp","description":"Buena para la recarga de llave de plata. Eleva el daño definitivo del portador y también se recarga energía a sí misma al activar aniquilación en el Reino Ultra. Además, al entrar al turno ultra, reparte una cantidad buena de energía a los aliados."},{"id":77,"name":"Eternal Weave","type":"Rueda Defensa y Soporte","tier":"C","image":"assets/image289.webp","description":"Destaca por potenciar la generación de escudos de forma considerable, junto con una amplificación de daño enorme. Además, recarga energía al portador. En papel suena excelente, pero solo rinde de verdad en manos de su portadora original."},{"id":78,"name":"Twisted Knight Ballad","type":"Rueda Atacante","tier":"A","image":"assets/image290.webp","description":"Sus aumentos son versátiles para cualquier dps de cartas. Otorga una probabilidad crítica decente y su pasiva eleva el daño base, el crítico y también el daño final."}]}
+{
+  "source": "Manual del Guardián",
+  "count": 78,
+  "wheels": [
+    {
+      "id": 1,
+      "name": "Special Training",
+      "type": "Rueda Atacante",
+      "tier": "C",
+      "image": "assets/image105.webp",
+      "description": "Especializada en maximizar la probabilidad crítica a través de su estadística principal y su pasiva. Al no ofrecer utilidad adicional o efectos secundarios, funciona simplemente como una alternativa genérica para cualquier DPS.",
+      "cardImages": [
+        "assets/image104.webp",
+        "assets/image108.webp",
+        "assets/image107.webp",
+        "assets/image106.webp"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "School Day",
+      "type": "Rueda Soporte",
+      "tier": "C",
+      "image": "assets/image112.webp",
+      "description": "Genera energía para el portador fuera de combate al actualizar la tienda. Más allá de esta mecánica nicho, su valor real radica en su aporte de Sigilo Negro para el equipo.",
+      "cardImages": [
+        "assets/image109.webp",
+        "assets/image111.webp",
+        "assets/image110.webp"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Dear Papa Noel",
+      "type": "Rueda Soporte",
+      "tier": "C",
+      "image": "assets/image114.webp",
+      "description": "Su pasiva te deja comprar un objeto en la tienda de manera gratuita una vez por investigación. Fuera de esta bonificación de economía, su único aporte relevante es la resistencia a la muerte para el equipo.",
+      "cardImages": [
+        "assets/image113.webp",
+        "assets/image118.webp",
+        "assets/image119.webp",
+        "assets/image120.webp"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Countdown Moment",
+      "type": "Rueda Soporte",
+      "tier": "B",
+      "image": "assets/image121.webp",
+      "description": "Una fuente decente de Llave de Plata que brilla en composiciones de descarte, donde activa y evoluciona su pasiva con rapidez. Pierde valor en otros arquetipos debido a la dificultad para acumular cargas; no obstante, su carta final compensa esto al ofrecer efectos de gran utilidad.",
+      "cardImages": [
+        "assets/image117.webp",
+        "assets/image116.webp",
+        "assets/image115.webp"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Stakes of Wisdom",
+      "type": "Rueda Atacante",
+      "tier": "E",
+      "image": "assets/image123.webp",
+      "description": "Aumenta significativamente el daño crítico del portador mediante su estadística principal. Aunque su carta especial permite duplicar el efecto de los descartes que genera, se destruye tras el primer uso y su baja probabilidad de activación la vuelve demasiado inconsistente en cualquier equipo.",
+      "cardImages": [
+        "assets/image122.webp"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Spring in Yakutsk",
+      "type": "Rueda Soporte",
+      "tier": "SS",
+      "image": "assets/image124.webp",
+      "description": "Excelente opción de autorrecarga que asegura energía para el portador en cada turno, además de regenerar pasivamente Llave de Plata en función de las estadísticas totales del usuario. Su único contra es que se mantiene como una pieza exclusiva del Pase de Batalla.",
+      "cardImages": [
+        "assets/image129.webp",
+        "assets/image128.webp",
+        "assets/image125.webp",
+        "assets/image127.webp",
+        "assets/image117.webp",
+        "assets/image126.webp"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Sunfall",
+      "type": "Rueda Atacante",
+      "tier": "S",
+      "image": "assets/image136.webp",
+      "description": "Una fuente sobresaliente de daño amplificado que incrementa daño base, la probabilidad y el daño crítico, potenciando además los efectos de veneno y counter del portador. Es una opción sumamente completa para cualquier DPS, condicionada únicamente por su exclusividad en el Pase de Batalla. ”",
+      "cardImages": [
+        "assets/image135.webp",
+        "assets/image132.webp",
+        "assets/image131.webp",
+        "assets/image130.webp",
+        "assets/image133.webp",
+        "assets/image104.webp",
+        "assets/image134.webp"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Birth of a Soul",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "SS",
+      "image": "assets/image138.webp",
+      "description": "Excepcional en cualquier escenario. Incrementa de forma permanente la vida máxima del equipo, aporta Maestría de Reino y optimiza notablemente las curaciones y escudos del portador. Su capacidad para generar mitigación y sustento basados en el Strike y la Defensa del usuario la convierte en una de las herramientas más versátiles para soportes, limitada solo por ser exclusiva del Pase de Batalla.",
+      "cardImages": [
+        "assets/image137.webp"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Dusk and Dawn",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "SS",
+      "image": "assets/image140.webp",
+      "description": "Destaca como una excelente fuente pasiva de Llave de Plata, independiente de los atributos del usuario. Su estadística principal otorga Resistencia a la Muerte, cualidad que al activarse genera una gran cantidad de Llave de Plata y Aritmética para todo el grupo. Esta sólida sinergia la convierte en una opción sumamente versátil y recomendable para cualquier soporte.",
+      "cardImages": [
+        "assets/image139.webp"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Heart of Silver",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "A",
+      "image": "assets/image144.webp",
+      "description": "Especializada en la generación de Poder y en la creación de escudos menores que escalan en función de la Alerta. Aunque su utilidad general en combate es más bien discreta, su valor principal radica en el valioso aporte de Llave de Plata que concede al portador.",
+      "cardImages": [
+        "assets/image129.webp",
+        "assets/image142.webp",
+        "assets/image117.webp",
+        "assets/image143.webp",
+        "assets/image125.webp",
+        "assets/image141.webp"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Annihilated Rebirth",
+      "type": "Rueda Atacante, Soporte y Defensa",
+      "tier": "E",
+      "image": "assets/image146.webp",
+      "description": "Funciona como una fuente de Aliemus y permite acumular bonificaciones de daño, mitigación y curación para la habilidad definitiva . No obstante, su viabilidad general es menor, quedando relegada a generación de Afinidad del usuario.",
+      "cardImages": [
+        "assets/image145.webp"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "We Will Meet Again",
+      "type": "Rueda Soporte",
+      "tier": "D",
+      "image": "assets/image148.webp",
+      "description": "Se enfoca en la generación de Afinidad; aunque este atributo reduce su impacto directo en el combate, resulta muy valioso para la obtención gratuita de deseos. Complementa su perfil con un aporte a la Maestría de Reino y una pasiva multirreino que agiliza notablemente la rotación de cartas del portador.",
+      "cardImages": [
+        "assets/image115.webp",
+        "assets/image130.webp",
+        "assets/image119.webp",
+        "assets/image147.webp"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Private Afternoon",
+      "type": "Rueda Atacante",
+      "tier": "A",
+      "image": "assets/image153.webp",
+      "description": "Diseñada exclusivamente para maximizar el daño crítico mediante su atributo principal y una poderosa carta especial que se consume tras su única activación por combate. Al carecer de efectos secundarios de aumentos o utilidad extendida, su propósito es solo para oneshotear todo lo que se te ponga enfrente en un único turno.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image150.webp",
+        "assets/image104.webp",
+        "assets/image149.webp",
+        "assets/image151.webp",
+        "assets/image152.webp"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Sakura Reveries",
+      "type": "Rueda Soporte",
+      "tier": "S",
+      "image": "assets/image155.webp",
+      "description": "A pesar de no incluir Llave de Plata de forma base, destaca como una de las mejores herramientas de generación de llave sin requerir inversión previa en ese atributo. Al no destruirse tras el uso y contar con múltiples fases de evolución ascendente, asegura un flujo excelente tanto de llave como de Maestría de Reino.",
+      "cardImages": [
+        "assets/image154.webp"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "To the Stars",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "S",
+      "image": "assets/image156.webp",
+      "description": "Provee una excelente ventana de curación pasiva al concluir combates o superar oleadas enemigas. Es una opción ideal para personajes que escala con Sigilo Negro, una sólida herramienta de mitigación de daño para cualquier escenario.",
+      "cardImages": [
+        "assets/image109.webp",
+        "assets/image111.webp",
+        "assets/image132.webp",
+        "assets/image142.webp",
+        "assets/image110.webp",
+        "assets/image80.webp"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Dreaming of Wonderland",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "E",
+      "image": "assets/image159.webp",
+      "description": "Puedes utilizar el OE incluso sin poseerlo, pero a cambio debes esperar 3 turnos con el personaje deshabilitado, lo que resulta bastante limitante. Además, son pocos los personajes que realmente pueden aprovecharlo. Su único punto realmente destacable es el alto valor que aporta a la Amplificación de daño.",
+      "cardImages": [
+        "assets/image158.webp",
+        "assets/image160.webp"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Falling Upward",
+      "type": "Rueda Soporte",
+      "tier": "A",
+      "image": "assets/image162.webp",
+      "description": "Excelente fuente de Aliemus a un precio bastante simple. Aunque el coste puede parecer muy perjudicial a primera vista, en realidad es un efecto momentáneo. La enorme cantidad de energía que proporciona, sumada a toda la Maestría de Reino que aporta, la convierte en una muy buena opción para personajes con Ultimates de coste elevado o que simplemente quieran obtenerla rápidamente.",
+      "cardImages": [
+        "assets/image161.webp"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Soul Synchronization",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "S",
+      "image": "assets/image163.webp",
+      "description": "Proporciona una opción adicional de supervivencia al equipo y puede equiparse en cualquier soporte o tanque, ya que su mayor valor está en permitirle sobrevivir a situaciones que normalmente resultarían en una muerte segura 1 vez .",
+      "cardImages": [
+        "assets/image164.webp"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Will Unyielding",
+      "type": "Rueda Defensa y Atacante",
+      "tier": "B",
+      "image": "assets/image170.webp",
+      "description": "Esta rueda estándar para tanques. Aumenta los escudos generados por el portador de cualquier fuente. También sirve en equipos enfocados a golpes, ya que amplifica el daño de estos y sus estadísticas críticas.",
+      "cardImages": [
+        "assets/image166.webp",
+        "assets/image167.webp",
+        "assets/image168.webp",
+        "assets/image169.webp"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Rewinding Time",
+      "type": "Rueda Soporte",
+      "tier": "S",
+      "image": "assets/image178.webp",
+      "description": "Rueda general de llave de plata, le sirve a cualquier soporte. Aporta una gran cantidad de llave de plata, y permite básicamente reutilizar cartas del portador a gusto. También rinde en personajes de ataque, pero más que todo aquellos que escalan con llave de plata.",
+      "cardImages": [
+        "assets/image173.webp",
+        "assets/image174.webp",
+        "assets/image119.webp",
+        "assets/image171.webp",
+        "assets/image147.webp",
+        "assets/image172.webp",
+        "assets/image176.webp",
+        "assets/image175.webp",
+        "assets/image177.webp",
+        "assets/image179.webp"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Drifting in Desire",
+      "type": "Rueda Atacante",
+      "tier": "E",
+      "image": "assets/image182.webp",
+      "description": "Es una rueda que se enfoca en la generación de counter, sin embargo, su valor es realmente bajo ya que existen mejores opciones . Solo sirve en personajes de counter y pero su única rentabilidad real es con pandia.",
+      "cardImages": [
+        "assets/image181.webp",
+        "assets/image133.webp",
+        "assets/image134.webp",
+        "assets/image180.webp"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Mannikin of Oblivion",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "S",
+      "image": "assets/image184.webp",
+      "description": "Provee una buena generación de aliemus de base. Aumenta la curación y veneno del portador. Su uso principal es devolver aliemus a quien la tenga equipada, lo cual puede servir a cualquier soporte que dependen de tirar ulti para aportar beneficios a su equipo.",
+      "cardImages": [
+        "assets/image143.webp",
+        "assets/image183.webp",
+        "assets/image117.webp",
+        "assets/image147.webp",
+        "assets/image185.webp"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Doomsday Rampage",
+      "type": "Rueda Atacante",
+      "tier": "C",
+      "image": "assets/image187.webp",
+      "description": "Rueda enfocada en aumentar de gran manera el daño de las persecuciones, daño de la definitiva y los golpes del portador. Como concepto, amplifica bastante el daño, pero, por cómo está hecha, solo le sirve a Mouchette.",
+      "cardImages": [
+        "assets/image186.webp"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Gift of Decay",
+      "type": "Rueda Atacante",
+      "tier": "B",
+      "image": "assets/image191.webp",
+      "description": "Esta rueda es muy general. Le sirve a cualquier personaje de veneno, pues aplica y amplifica este efecto de manera pasiva y también provee daño amplificado.",
+      "cardImages": [
+        "assets/image190.webp",
+        "assets/image189.webp",
+        "assets/image188.webp",
+        "assets/image192.webp"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Aberrant Devour",
+      "type": "Rueda Atacante",
+      "tier": "B",
+      "image": "assets/image195.webp",
+      "description": "Aumenta el daño que hace la ulti un 60%, además de brindar otras pasivas como daño crítico y energía. Útil y versátil para cualquier dps. Sin embargo, su estadística principal es aliemus, lo que la pone bastante por debajo a diferencia de otras opciones de dps.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image194.webp",
+        "assets/image104.webp",
+        "assets/image151.webp",
+        "assets/image193.webp"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Hour of Fortune",
+      "type": "Rueda Soporte",
+      "tier": "C",
+      "image": "assets/image197.webp",
+      "description": "Posee una mecánica interna de dados aleatorios donde pueden o no dar beneficios a todo el equipo como daño crítico o aliemus. Tecnicamente, puedes ponersela a cualquier soporte, pero su estadistica principal es sigilo negro y casi ningun soporte escala o se beneficiade esta.",
+      "cardImages": [
+        "assets/image196.webp",
+        "assets/image110.webp"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Eternal Requiem",
+      "type": "Rueda Atacante y Soporte",
+      "tier": "B",
+      "image": "assets/image198.webp",
+      "description": "Está hecha para utilizarla en soportes dps . Brinda llave de plata de base y varios beneficios (criticos), pero sus pasivas se activan solo si el portador da muchos golpes y si tu equipo puede activar la pose varias veces en un turno, siendo que casi nadie le saca provecho.",
+      "cardImages": [
+        "assets/image147.webp",
+        "assets/image177.webp",
+        "assets/image143.webp"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Wheel Unseen",
+      "type": "Rueda Atacante, Defensa y Soporte",
+      "tier": "SS",
+      "image": "assets/image199.webp",
+      "description": "Esta rueda brinda una cantidad exagerada de beneficios. Aumento del límite del mazo, aumento del límite de llave que puedes tener, escudos, ganancia de fuerza, crítico, etc, solo por usar las cartas del portador. De base, la aprovechan mejor los dps que escalan con llave de plata, pero le sirve prácticamente a cualquier personaje.",
+      "cardImages": [
+        "assets/image108.webp",
+        "assets/image177.webp",
+        "assets/image147.webp",
+        "assets/image169.webp",
+        "assets/image143.webp"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Amber-Tinted Death",
+      "type": "Rueda Atacante",
+      "tier": "S",
+      "image": "assets/image200.webp",
+      "description": "De las mejores ruedas de dps del juego. Aumenta la generación de fuerza del portador, el daño base y como estadística principal tiene daño crítico. Su pasiva se acumula muy fácil, pues solo es usar las cartas de quien la tiene equipada, lo que la hace demasiado versátil. Puedes ponerla incluso a un soporte que use muchas cartas y darle fuerza al equipo entero.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image169.webp",
+        "assets/image147.webp",
+        "assets/image143.webp"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Heart of a Knight",
+      "type": "Rueda Defensa",
+      "tier": "C",
+      "image": "assets/image201.webp",
+      "description": "Aumenta la generación de escudo del portador de su definitiva. Tambien aumenta la fuerza, pero esta es en base al sigilo negro que tiene el portador, por lo que casi ningun personaje aprovecha esta pasiva. Útil para cualquier portador que ponga escudos con su ulti.",
+      "cardImages": [
+        "assets/image109.webp",
+        "assets/image142.webp",
+        "assets/image202.webp",
+        "assets/image110.webp"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Celestial Beast",
+      "type": "Rueda Atacante",
+      "tier": "S",
+      "image": "assets/image206.webp",
+      "description": "Rueda de dps enfocada principalmente a equipos que dependen de dar golpes. Aun así, tiene varias pasivas y un buen set de beneficios que le sirve prácticamente a cualquier dps. Daño de ulti, probabilidad crítica, su stat principal es daño crítico y la puedes subir fácilmente se encuentra en la tienda mensual. Muy versátil y buena en general .",
+      "cardImages": [
+        "assets/image152.webp",
+        "assets/image106.webp",
+        "assets/image203.webp",
+        "assets/image193.webp",
+        "assets/image104.webp",
+        "assets/image194.webp",
+        "assets/image151.webp",
+        "assets/image167.webp",
+        "assets/image150.webp",
+        "assets/image186.webp"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Deathless Ascent",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "A",
+      "image": "assets/image207.webp",
+      "description": "Rueda generadora de energía, tanto para el portador, como para el resto del equipo. También aumenta la curación que genera el portador con sus cartas. A su vez, puedes subirse fácilmente, pues está en la tienda mensual, y le sirve a cualquier soporte que genere energía o cure .",
+      "cardImages": [
+        "assets/image183.webp",
+        "assets/image204.webp",
+        "assets/image205.webp",
+        "assets/image185.webp",
+        "assets/image117.webp"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Memory Spiral",
+      "type": "Rueda Defensa",
+      "tier": "B",
+      "image": "assets/image211.webp",
+      "description": "Esta rueda se enfoca en aumentar los escudos que pone el portador, también, solo por tenerla puesta, el equipo entero retiene hasta el 50% de escudo que les quedó restante del turno anterior. Es muy buena, se la puedes poner a cualquier personaje que pone escudos y es útil.",
+      "cardImages": [
+        "assets/image209.webp",
+        "assets/image111.webp",
+        "assets/image210.webp",
+        "assets/image208.webp",
+        "assets/image109.webp"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Silent Banquet",
+      "type": "Rueda Soporte",
+      "tier": "E",
+      "image": "assets/image213.webp",
+      "description": "Cura en base a la cantidad de aritmética restante que tienes, aunque esta te obliga a tener altos puntos de vida para que sea útil su pasiva . Si está +12, sirve como rueda genérica para soportes de aliemus, pues ese es su estadística principal, pero más allá de eso, no hace nada.",
+      "cardImages": [
+        "assets/image205.webp",
+        "assets/image212.webp",
+        "assets/image183.webp"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Grace Through Pain",
+      "type": "Rueda Atacante y Defensa",
+      "tier": "A",
+      "image": "assets/image214.webp",
+      "description": "Aunque parezca una rueda de soporte de veneno, da varios beneficios de crítico y daño amplificado para los strikes, lo que le sirve a cualquier personaje enfocado en este arquetipo. Más que todo a Mouchette, pues la estadística principal es resistencia a la muerte y ella escala con eso. Fuera de ahí, solo la usa Lily.",
+      "cardImages": [
+        "assets/image168.webp",
+        "assets/image186.webp"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Cetus Occasus",
+      "type": "Rueda Atacante",
+      "tier": "C",
+      "image": "assets/image215.webp",
+      "description": "Es increíblemente buena para aumentar las estadísticas de daño crítico en strikes y el daño crítico de Ultimate, pero el único personaje que realmente puede aprovechar todo su potencial es su portadora principal.",
+      "cardImages": [
+        "assets/image216.webp"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Ever Sunward",
+      "type": "Rueda Atacante",
+      "tier": "S",
+      "image": "",
+      "description": "Es una excelente rueda para personajes defensivos y especialmente para aquellos enfocados en generar escudos, ya que aumenta considerablemente la protección obtenida y además aporta STR después de jugar una carta de Defensa. A esto se suma una buena generación de poder, haciendo que sea una opción muy completa , a pesar de su estadística principal.",
+      "cardImages": []
+    },
+    {
+      "id": 38,
+      "name": "Hymn of the Sovereign",
+      "type": "Rueda Soporte",
+      "tier": "A",
+      "image": "assets/image229.webp",
+      "description": "Sobresale como una excelente opción para la generación de aliemus al inicio de cada combate, resultando excepcional para cualquier batería o personaje que requiera habilitar de manera rápida su habilidad definitiva en el primer turno",
+      "cardImages": [
+        "assets/image185.webp",
+        "assets/image227.webp",
+        "assets/image117.webp",
+        "assets/image115.webp",
+        "assets/image127.webp",
+        "assets/image228.webp",
+        "assets/image183.webp"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Shrouded Birth",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "B",
+      "image": "assets/image230.webp",
+      "description": "Incrementa la generación de escudos del portador, otorgando Llave de Plata y probabilidad crítica al activarlos. Es una opción regular para mantener una obtención media de dicho recurso.",
+      "cardImages": [
+        "assets/image172.webp",
+        "assets/image142.webp",
+        "assets/image129.webp"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Amidst the Downpour",
+      "type": "Rueda Soporte",
+      "tier": "A",
+      "image": "assets/image232.webp",
+      "description": "Se utiliza principalmente por su gran aumento en la amplificación de daño y por restituir un punto de aritmética al realizar un ataque básico. Fuera de esto no posee gran valor, es una opción sólida para soportes.",
+      "cardImages": [
+        "assets/image115.webp",
+        "assets/image231.webp",
+        "assets/image104.webp",
+        "assets/image128.webp",
+        "assets/image149.webp"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Fin of Sorrow",
+      "type": "Rueda Defensa",
+      "tier": "C",
+      "image": "assets/image233.webp",
+      "description": "Aumenta curaciones y escudos según la vida máxima del portador y otorga counter según su defensa base. Es una opción situacional que aporta poco debido a la disonancia entre sus pasivas, las cuales solo aprovecha por completo caecus.",
+      "cardImages": [
+        "assets/image132.webp",
+        "assets/image133.webp"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Dream of the Sea",
+      "type": "Rueda Atacante",
+      "tier": "D",
+      "image": "assets/image235.webp",
+      "description": "Aumenta pasivamente el daño de los tentáculos del equipo y genera poder equivalente a un porcentaje del ataque base del portador. Es una rueda muy específica, funcional solo en pocos personajes con una estadística alta de ataque.",
+      "cardImages": [
+        "assets/image234.webp",
+        "assets/image108.webp"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Blade of the Titan",
+      "type": "Rueda Atacante",
+      "tier": "SS",
+      "image": "assets/image237.webp",
+      "description": "Aumenta enormemente las estadísticas de Probabilidad y Daño Crítico, además de reducir el costo de las cartas del portador. Su gran ventaja es que se trata de una rueda del banner permanente, por lo que es fácil de conseguir y maximizar. Gracias a su versatilidad, funciona con cualquier DPS del juego.",
+      "cardImages": [
+        "assets/image236.webp"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Power of the Pious",
+      "type": "Rueda Atacante y Soporte",
+      "tier": "C",
+      "image": "assets/image239.webp",
+      "description": "Incrementa la generación de aliemus y el veneno infligido por el portador, además de aumentar permanentemente el límite y la cantidad de tentáculos que puedes tener en 1. Asimismo, otorga daño crítico temporal al atacar, equivalente a un porcentaje de su daño crítico máximo.",
+      "cardImages": [
+        "assets/image130.webp",
+        "assets/image135.webp",
+        "assets/image238.webp",
+        "assets/image104.webp",
+        "assets/image131.webp"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Death of Ms. Coral",
+      "type": "Rueda Defensa",
+      "tier": "E",
+      "image": "assets/image240.webp",
+      "description": "Genera por una vez, un escudo reducido equivalente a un porcentaje de la defensa del portador en el turno. No ofrece ninguna otra utilidad más allá de funcionar como una fuente de resistencia a la muerte.",
+      "cardImages": [
+        "assets/image166.webp",
+        "assets/image129.webp",
+        "assets/image122.webp"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Sail of Providence",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "D",
+      "image": "assets/image241.webp",
+      "description": "Aumenta la curación general de todos los sanadores, pero solo sirve como fuente de maestría de reino, porque ni los healers la utilizan porque hay mejores opciones de armados en ellos.",
+      "cardImages": [
+        "assets/image120.webp",
+        "assets/image179.webp",
+        "assets/image227.webp",
+        "assets/image212.webp"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Flamebound Navigator",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "B",
+      "image": "assets/image242.webp",
+      "description": "Es una rueda enfocada en la resistencia a la muerte. Potencia los escudos de la definitiva y otorga daño crítico al equipo. Si te mueres, también te cura un 25% de tu vida máxima, pero esto solo es la primera vez que activas la resistencia a la muerte.",
+      "cardImages": [
+        "assets/image113.webp",
+        "assets/image122.webp",
+        "assets/image231.webp",
+        "assets/image118.webp"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "The Faraway Eden",
+      "type": "Rueda Atacante",
+      "tier": "E",
+      "image": "assets/image243.webp",
+      "description": "Incrementa el daño de la habilidad definitiva en base al aliemus base del portador y te carga la ulti al inicio de cada combate. La rueda te da maestría de reino gratis después de activar los tentáculos rojos, no antes, por lo que estos no se mejoran el daño, y por ende, no aumentan los escalados de vórtice su única usuaria y portadora.",
+      "cardImages": [
+        "assets/image193.webp"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Uteri Somnia",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "S",
+      "image": "assets/image244.webp",
+      "description": "Rueda de llave de plata para soportes. Potencia el daño y escudo de la definitiva, y aumenta el límite del mazo. Provee más beneficios como aliemus, aumentar el sacrificio y demás, pero algunos de estos son irrelevantes si no juegas en aequor divino (Gmurphy/Vortice). Aún así, sigue siendo muy buena y le sirve a cualquier soporte, en especial si es de aequor.",
+      "cardImages": [
+        "assets/image116.webp",
+        "assets/image130.webp",
+        "assets/image149.webp",
+        "assets/image172.webp"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "The Living Cage",
+      "type": "Rueda Atacante,Soporte y Defensa",
+      "tier": "C",
+      "image": "assets/image245.webp",
+      "description": "Es una rueda relativamente limitada, pero tiene un valor muy especial, ya que es la única en el juego que afecta directamente la reducción de daño del portador en porcentaje. Esto le da utilidad a una variedad de personajes enfocados en esta mecánica. Aparte de Pontos, realmente no hay muchos personajes capaces de completar su pasiva secundaria al máximo.",
+      "cardImages": [
+        "assets/image249.webp",
+        "assets/image248.webp",
+        "assets/image247.webp"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Merciful Nurturing",
+      "type": "Rueda Soporte",
+      "tier": "SS",
+      "image": "assets/image251.webp",
+      "description": "La mejor rueda de llave de plata del juego. Le sirve a absolutamente cualquier soporte. Aumenta el espacio del mazo y genera aliemus para todos los aliados.",
+      "cardImages": [
+        "assets/image250.webp"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Tablet of Scriptures",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "B",
+      "image": "assets/image252.webp",
+      "description": "Destaca como una excelente opción para incrementar los escudos y las curaciones de los aliados, además de amplificar de gran manera múltiples estadísticas del portador; asimismo, otorga Llave de Plata al finalizar el turno y aporta su mayor valor al aumentar significativamente el Horno Carmesí.",
+      "cardImages": [
+        "assets/image111.webp",
+        "assets/image142.webp",
+        "assets/image179.webp",
+        "assets/image110.webp"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Winter’s Requiem",
+      "type": "Rueda Soporte",
+      "tier": "B",
+      "image": "assets/image254.webp",
+      "description": "Se consolida como una excelente opción gratuita para priorizar como la primera rueda de Llave de Plata que maxeas, pues está en la tienda mensual. A pesar de que sus efectos pasivos son limitados, da mucha llave de plata.",
+      "cardImages": [
+        "assets/image253.webp",
+        "assets/image141.webp",
+        "assets/image125.webp",
+        "assets/image129.webp",
+        "assets/image117.webp"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "By Rose Alone",
+      "type": "Rueda Atacante",
+      "tier": "C",
+      "image": "assets/image255.webp",
+      "description": "Genera réplicas de daño equivalentes al daño total infligido por la habilidad definitiva. A su vez, te reembolsa una parte de los embriones que devoras y te da otros beneficios de daño no muy relevantes, por lo que su valor óptimo se limita casi exclusivamente a Sorel.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image147.webp",
+        "assets/image108.webp",
+        "assets/image107.webp",
+        "assets/image104.webp"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Chains Unbound",
+      "type": "Rueda Atacante",
+      "tier": "A",
+      "image": "assets/image256.webp",
+      "description": "Potencia de gran manera el daño base de las cartas, resultando ideal para personajes enfocados en daño bruto o que ya poseen autobuffos en su conjunto de habilidades; asimismo, genera de forma ocasional cartas propias del portador dentro del mazo.",
+      "cardImages": []
+    },
+    {
+      "id": 56,
+      "name": "Drowning in Crimson",
+      "type": "Rueda Atacante",
+      "tier": "B",
+      "image": "assets/image257.webp",
+      "description": "Proporciona daño base y criticó a su portador; asimismo, al activar la habilidad definitiva, permite robar e incrementar temporalmente el mazo de cartas. Es una opción decente para dps, puesto que también tiene como estadística principal daño amplificado, pero su potencial solo lo explotan por completo Helot y Helot: Catena.",
+      "cardImages": [
+        "assets/image150.webp",
+        "assets/image152.webp",
+        "assets/image126.webp",
+        "assets/image108.webp",
+        "assets/image258.webp",
+        "assets/image209.webp",
+        "assets/image238.webp"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Pale Descendant",
+      "type": "Rueda Defensa",
+      "tier": "E",
+      "image": "assets/image259.webp",
+      "description": "Aumenta la generación de embriones y un poco los escudos. Su estadistica principal es sigilo negro y tiene pasivas con respecto al arquetivo veneno, siendo que se desaprovecha bastante al ser una rueda muy limitada en su funcionamento. solo le sirve a Aggripa,pero incluso ella tiene opciones mejores.",
+      "cardImages": [
+        "assets/image142.webp"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Bloody Feast",
+      "type": "Rueda Atacante",
+      "tier": "C",
+      "image": "assets/image261.webp",
+      "description": "Rueda para dps enfocado a usar su definitiva. Aumenta el daño y la probabilidad crítica de la ulti del portador solo por equiparla, y cuando devoras, el equipo obtiene poder permanente por cada embrión consumido, equivalente a un porcentaje de la vida máxima del portador. También es muy fácil maxearla ya que está en el banner permanente.",
+      "cardImages": [
+        "assets/image107.webp",
+        "assets/image203.webp",
+        "assets/image260.webp",
+        "assets/image104.webp",
+        "assets/image106.webp"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "The Glutton’s Tale",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "C",
+      "image": "assets/image262.webp",
+      "description": "Aumenta la curación de tus sanadores y te pone escudos en base a la vida que pierdes. Está bien y cumple principalmente una función con healers que son limitados. Sin embargo, su estadística principal no compensa completamente esta función, aunque sigue siendo una opción útil en los equipos adecuados.",
+      "cardImages": [
+        "assets/image179.webp",
+        "assets/image227.webp",
+        "assets/image120.webp"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Lullaby Devoured",
+      "type": "Rueda Defensa",
+      "tier": "C",
+      "image": "assets/image263.webp",
+      "description": "Aporta buffos en cuanto a curar y poner escudos para todos los miembros del equipo, pero estos dependen de cuantas veces activas la resistencia a la muerte, cosa que fuera de faint, casi nadie le saca provecho.",
+      "cardImages": [
+        "assets/image118.webp"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Kiss of Repose",
+      "type": "Rueda Atacante",
+      "tier": "B",
+      "image": "assets/image264.webp",
+      "description": "Esta rueda exige que juegues de manera muy específica, haciendo que su portador sea quien mate a cada uno de los enemigos, puesto que, al hacerlo obtienes buffos de daño de ulti y daño crítico. En general es muy buena, da muchas estadísticas y si juegas bien, fácil se acumulan todas sus pasivas que dan mucho daño para la definitiva.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image104.webp",
+        "assets/image107.webp",
+        "assets/image260.webp"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Paradoxical Realism",
+      "type": "Rueda Soporte",
+      "tier": "A",
+      "image": "assets/image265.webp",
+      "description": "Aumenta la generación de energía y la generación de poder del portador; asimismo, potencia de forma general el daño, curaciones y escudos de la ulti de tus aliados y permite que el portador se auto recargue energía al devorar. Le sirve a cualquier soporte, más aún si puede usar su ulti varias veces en un turno, ya que sus pasivas se acumulan.",
+      "cardImages": [
+        "assets/image179.webp",
+        "assets/image147.webp",
+        "assets/image107.webp",
+        "assets/image149.webp",
+        "assets/image117.webp"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Vain Regrets",
+      "type": "Rueda Atacante Y Soporte",
+      "tier": "C",
+      "image": "assets/image266.webp",
+      "description": "Incrementa de forma considerable el daño fijo y la detonación de veneno del portador, además de acelerar significativamente la fusión embrionaria al inicio del turno; asimismo, otorga energía a los aliados cuando el portador activa su resonancia, siendo una opción óptima para su portadora principal pero con un valor limitado fuera de ella.",
+      "cardImages": [
+        "assets/image131.webp",
+        "assets/image192.webp",
+        "assets/image231.webp",
+        "assets/image130.webp"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Fragrant Morphogenesis",
+      "type": "Rueda Soporte",
+      "tier": "SS",
+      "image": "assets/image268.webp",
+      "description": "Aumenta el límite de aritmética en 1. Además, incrementa la fusión de embrión un 30% y la corrosión del portador un 100% si posee 200 de aliemus, o un 15% y 50% si posee 100. Es la única rueda que aumenta la fusión embrionaria y corrosión de su portador , fuera de eso es una opción muy sólida gracias a que brinda ese punto de aritmética adicional a cualquier equipo .",
+      "cardImages": [
+        "assets/image267.webp",
+        "assets/image209.webp",
+        "assets/image127.webp",
+        "assets/image117.webp",
+        "assets/image147.webp"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Honeyed Deceit",
+      "type": "Rueda Soporte Y Defensa",
+      "tier": "A",
+      "image": "assets/image276.webp",
+      "description": "Aumenta considerablemente la generación de escudo de la Ultimate y proporciona un gran aumento al escudo de las cartas del portador cuando este aplica Debilidad con ellas. Además, aporta algo de generación de Embrión. Una excelente opción para personajes limitados, pero increíble en los que pueden aprovecharla.",
+      "cardImages": [
+        "assets/image222.webp",
+        "assets/image275.webp",
+        "assets/image274.webp"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Fouetté",
+      "type": "Rueda Atacante",
+      "tier": "E",
+      "image": "assets/image277.webp",
+      "description": "Aplica veneno de manera leve al jugar o descartar una carta; no obstante, esta rueda ofrece un rendimiento inferior en comparación con otras opciones de probabilidad crítica, ya que su estadística principal no logra compensar el bajo impacto de su efecto pasivo.",
+      "cardImages": [
+        "assets/image131.webp",
+        "assets/image238.webp",
+        "assets/image234.webp"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Treasured Rarity",
+      "type": "Rueda Atacante",
+      "tier": "S",
+      "image": "assets/image278.webp",
+      "description": "Optimiza el rendimiento de cualquier dps al aumentar en gran manera el daño crítico, tanto por su estadística principal como por su pasiva al eliminar enemigos; además, este aumento de daño crítico es permanente y acumulable.",
+      "cardImages": [
+        "assets/image106.webp",
+        "assets/image135.webp",
+        "assets/image104.webp",
+        "assets/image258.webp",
+        "assets/image150.webp"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Song of the Bound",
+      "type": "Rueda Soporte",
+      "tier": "D",
+      "image": "assets/image279.webp",
+      "description": "Amplifica el daño de los básicos y los trae al campo al utilizar los ataques básicos del propio portador; fuera de esto, solo sirve para generar inspiración en el espacio ultra, quedando debajo en comparación con otras ruedas similares.",
+      "cardImages": [
+        "assets/image110.webp",
+        "assets/image115.webp",
+        "assets/image196.webp"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Queen’s Edict",
+      "type": "Rueda Defensa",
+      "tier": "D",
+      "image": "assets/image280.webp",
+      "description": "Garantiza una elevada generación de counter; a pesar de esto, tiene una pasiva que no aporta al combate, destacando únicamente gracias a su estadística principal de amplificación de daño.",
+      "cardImages": [
+        "assets/image210.webp",
+        "assets/image132.webp",
+        "assets/image133.webp"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Incalculable Factor",
+      "type": "Rueda Soporte",
+      "tier": "A",
+      "image": "assets/image281.webp",
+      "description": "Permite una recarga constante de energía tanto para los aliados como para el propio portador, aparte de aportar llave de plata al equipo; además, es completamente accesible al pertenecer al banner permanente.",
+      "cardImages": [
+        "assets/image130.webp",
+        "assets/image183.webp",
+        "assets/image117.webp",
+        "assets/image227.webp",
+        "assets/image185.webp",
+        "assets/image115.webp"
+      ]
+    },
+    {
+      "id": 71,
+      "name": "The Last Verse",
+      "type": "Rueda Atacante, Defensa y Soporte",
+      "tier": "SS",
+      "image": "assets/image282.webp",
+      "description": "Consigue aumentar en gran manera todas las estadísticas del portador, aparte de aportar llave de plata al equipo al activar aniquilación; es una rueda que puede adaptarse perfectamente a cualquier portador.",
+      "cardImages": [
+        "assets/image113.webp",
+        "assets/image169.webp",
+        "assets/image183.webp",
+        "assets/image189.webp",
+        "assets/image122.webp"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Path Forsaken",
+      "type": "Rueda Atacante",
+      "tier": "D",
+      "image": "assets/image284.webp",
+      "description": "Sirve de forma óptima para dps que tienen múltiples hits; sin embargo, no aporta más que la probabilidad de traer 1 carta a menor costo .",
+      "cardImages": [
+        "assets/image108.webp",
+        "assets/image110.webp",
+        "assets/image151.webp",
+        "assets/image203.webp",
+        "assets/image234.webp"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Core Meltdown",
+      "type": "Rueda Soporte y Defensa",
+      "tier": "B",
+      "image": "assets/image285.webp",
+      "description": "Resulta decente para personajes que spamen múltiples veces sus strikes y defensas básicas para proporcionar alerta y poder fijo stackeable; fuera de esto, solo proporciona llave de plata y es gratis de conseguir en la tienda .",
+      "cardImages": [
+        "assets/image129.webp",
+        "assets/image209.webp",
+        "assets/image210.webp",
+        "assets/image283.webp",
+        "assets/image142.webp",
+        "assets/image125.webp"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Happy Magic Show",
+      "type": "Rueda Soporte",
+      "tier": "B",
+      "image": "assets/image286.webp",
+      "description": "Asegura una buena variedad de múltiples beneficios tanto al portador como al equipo; esta rueda otorga energía, llave de plata y poder.",
+      "cardImages": [
+        "assets/image208.webp",
+        "assets/image147.webp",
+        "assets/image128.webp",
+        "assets/image115.webp",
+        "assets/image143.webp"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Unbearable Freedom",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "S",
+      "image": "assets/image287.webp",
+      "description": "Aumenta de forma moderada el escudo y el daño base del portador. Incrementa el límite de cartas en el mazo y, al entrar al espacio ultra, recarga energía. Su estadística principal otorga daño amplificado.",
+      "cardImages": [
+        "assets/image209.webp",
+        "assets/image133.webp",
+        "assets/image231.webp",
+        "assets/image196.webp"
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Veiled Anguish",
+      "type": "Rueda Soporte y Atacante",
+      "tier": "B",
+      "image": "assets/image288.webp",
+      "description": "Buena para la recarga de llave de plata. Eleva el daño definitivo del portador y también se recarga energía a sí misma al activar aniquilación en el Reino Ultra. Además, al entrar al turno ultra, reparte una cantidad buena de energía a los aliados.",
+      "cardImages": [
+        "assets/image128.webp",
+        "assets/image129.webp",
+        "assets/image253.webp",
+        "assets/image141.webp"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Eternal Weave",
+      "type": "Rueda Defensa y Soporte",
+      "tier": "C",
+      "image": "assets/image289.webp",
+      "description": "Destaca por potenciar la generación de escudos de forma considerable, junto con una amplificación de daño enorme. Además, recarga energía al portador. En papel suena excelente, pero solo rinde de verdad en manos de su portadora original.",
+      "cardImages": [
+        "assets/image208.webp"
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Twisted Knight Ballad",
+      "type": "Rueda Atacante",
+      "tier": "A",
+      "image": "assets/image290.webp",
+      "description": "Sus aumentos son versátiles para cualquier dps de cartas. Otorga una probabilidad crítica decente y su pasiva eleva el daño base, el crítico y también el daño final.",
+      "cardImages": [
+        "assets/image258.webp",
+        "assets/image169.webp",
+        "assets/image127.webp",
+        "assets/image122.webp"
+      ]
+    }
+  ]
+}

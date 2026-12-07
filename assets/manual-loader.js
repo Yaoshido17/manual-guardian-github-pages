@@ -127,6 +127,10 @@
     if (category === "favoritos") await loadCommunityRanking();
     const paths = category === "todos" ? allSectionFiles : (sectionFiles[category] || []);
     const sections = await Promise.all(paths.map(loadSection));
+    for (const section of sections) {
+      const wheelGallery = section?.querySelector("[data-wheel-gallery]");
+      if (wheelGallery) await window.initWheelGallery?.(wheelGallery);
+    }
     await registerLoadedSections(sections);
   };
 
