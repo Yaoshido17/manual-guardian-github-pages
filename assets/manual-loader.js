@@ -184,6 +184,10 @@
     const retryCategory = event.target.closest("[data-retry-category]");
     if (retryCategory) window.loadManualCategory(retryCategory.dataset.retryCategory).catch(() => {});
     const retryPath = event.target.closest("[data-retry-path]");
-    if (retryPath) loadSection(retryPath.dataset.retryPath).then(section => registerLoadedSections([section])).catch(() => {});
+    if (retryPath) loadSection(retryPath.dataset.retryPath).then(async section => {
+      const wheelGallery = section?.querySelector("[data-wheel-gallery]");
+      if (wheelGallery) await window.initWheelGallery?.(wheelGallery);
+      await registerLoadedSections([section]);
+    }).catch(() => {});
   });
 })();
