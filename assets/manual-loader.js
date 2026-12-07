@@ -149,6 +149,8 @@
     return searchIndexPromise;
   }
 
+  window.getManualSearchIndex = getSearchIndex;
+
   window.searchManualContent = async (query, activeCategory = "todos") => {
     const terms = normalize(query).split(/\s+/).filter(Boolean);
     const index = await getSearchIndex();
