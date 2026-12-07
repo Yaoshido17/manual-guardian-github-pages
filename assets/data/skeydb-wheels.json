@@ -1,0 +1,2763 @@
+{
+  "source": "SKeyDB",
+  "sourceUrl": "https://skeydb.com/database/wheels",
+  "recordCount": 153,
+  "wheels": [
+    {
+      "id": "wheel-0001",
+      "name": "Merciful Nurturing",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Thais",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/merciful-nurturing",
+      "tags": [
+        "Hand Limit",
+        "Keyflare",
+        "Aliemus",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0002",
+      "name": "Tablet of Scriptures",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Salvador",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/tablet-of-scriptures",
+      "tags": [
+        "Shield",
+        "Heal",
+        "Keyflare",
+        "Aliemus",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0003",
+      "name": "Winter's Requiem",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Aigis",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/winters-requiem",
+      "tags": [
+        "Vulnerable",
+        "STR Down",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0004",
+      "name": "By Rose Alone",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sorel",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/by-rose-alone",
+      "tags": [
+        "Crit DMG",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0005",
+      "name": "Chains Unbound",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Helot",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/chains-unbound",
+      "tags": [
+        "Strike",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0006",
+      "name": "Drowning in Crimson",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Helot: Catena",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B05EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/drowning-in-crimson",
+      "tags": [
+        "Draw",
+        "Hand Limit",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0007",
+      "name": "Pale Descendant",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Agrippa",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/pale-descendant",
+      "tags": [
+        "Poison",
+        "Shield",
+        "Defense",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0008",
+      "name": "Bloody Feast",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Uvhash",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/bloody-feast",
+      "tags": [
+        "STR Up",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0009",
+      "name": "The Glutton's Tale",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Leigh",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-gluttons-tale",
+      "tags": [
+        "STR Up",
+        "Shield",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0010",
+      "name": "Lullaby Devoured",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Faint",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/lullaby-devoured",
+      "tags": [
+        "Counter",
+        "Death Resistance",
+        "Shield",
+        "Heal",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0011",
+      "name": "Kiss of Repose",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Doresain",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/kiss-of-repose",
+      "tags": [
+        "Aliemus",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0012",
+      "name": "Paradoxical Realism",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Pickman",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/paradoxical-realism",
+      "tags": [
+        "Shield",
+        "Heal",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0013",
+      "name": "Vain Regrets",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Xu",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B14.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/vain-regrets",
+      "tags": [
+        "Poison",
+        "Aliemus",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0014",
+      "name": "Rewinding Time",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Ramona",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/rewinding-time",
+      "tags": []
+    },
+    {
+      "id": "wheel-0015",
+      "name": "Deathless Ascent",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Doll",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/deathless-ascent",
+      "tags": [
+        "Heal",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0016",
+      "name": "Manikin of Oblivion",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Doll: Inferno",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C02EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/manikin-of-oblivion",
+      "tags": [
+        "Poison",
+        "Heal",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0017",
+      "name": "A Knight's Vow",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Ogier",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/a-knights-vow",
+      "tags": [
+        "STR Up",
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0018",
+      "name": "Celestial Beast",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Lotan",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/celestial-beast",
+      "tags": [
+        "Strike",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0019",
+      "name": "Hour of Fortune",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Ryker",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/hour-of-fortune",
+      "tags": [
+        "Aliemus",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0020",
+      "name": "Aberrant Devour",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "24",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/aberrant-devour",
+      "tags": [
+        "Aliemus",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0021",
+      "name": "Memory Spiral",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Nautila",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/memory-spiral",
+      "tags": [
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0022",
+      "name": "Gift of Decay",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Nymphaea",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/gift-of-decay",
+      "tags": [
+        "Poison",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0023",
+      "name": "Drifting in Desire",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Pandia",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/drifting-in-desire",
+      "tags": [
+        "Counter",
+        "STR Up"
+      ]
+    },
+    {
+      "id": "wheel-0024",
+      "name": "Grace Through Pain",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Lily",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/grace-through-pain",
+      "tags": [
+        "Poison",
+        "Shield",
+        "Strike",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0025",
+      "name": "Will Unyielding",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Alva",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/will-unyielding",
+      "tags": [
+        "Shield",
+        "Strike",
+        "Defense",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0026",
+      "name": "Silent Banquet",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Karen",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/silent-banquet",
+      "tags": [
+        "Poison",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0027",
+      "name": "Wheel Unseen",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Tawil",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C15.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/wheel-unseen",
+      "tags": [
+        "Shield",
+        "Hand Limit",
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0028",
+      "name": "Amber-Tinted Death",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Kathigu-Ra",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C16.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/amber-tinted-death",
+      "tags": [
+        "STR Up"
+      ]
+    },
+    {
+      "id": "wheel-0029",
+      "name": "Doomsday Rampage",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Mouchette",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C17.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/doomsday-rampage",
+      "tags": [
+        "Pursuit",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0030",
+      "name": "Fouetté",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Liz",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/fouette",
+      "tags": [
+        "Poison",
+        "Discard"
+      ]
+    },
+    {
+      "id": "wheel-0031",
+      "name": "Treasured Rarity",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Daffodil",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/treasured-rarity",
+      "tags": [
+        "Crit DMG",
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0032",
+      "name": "Song of the Bound",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Tinct",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/song-of-the-bound",
+      "tags": [
+        "Draw",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0033",
+      "name": "Queen's Edict",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Wanda",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/queens-edict",
+      "tags": [
+        "Counter",
+        "STR Down",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0034",
+      "name": "Incalculable Factor",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Winkle",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/incalculable-factor",
+      "tags": [
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0035",
+      "name": "The Last Verse",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Horla",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-last-verse",
+      "tags": [
+        "Shield",
+        "Heal",
+        "Keyflare",
+        "Aliemus",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0036",
+      "name": "Path Forsaken",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Jenkin",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/path-forsaken",
+      "tags": [
+        "Arithmetica",
+        "Draw"
+      ]
+    },
+    {
+      "id": "wheel-0037",
+      "name": "Core Meltdown",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Erica",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/core-meltdown",
+      "tags": [
+        "STR Up",
+        "Shield",
+        "Strike",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0038",
+      "name": "Happy Magic Show",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Casiah",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/happy-magic-show",
+      "tags": [
+        "STR Up",
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0039",
+      "name": "Unbearable Freedom",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Castor",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/unbearable-freedom",
+      "tags": [
+        "Shield",
+        "Hand Limit",
+        "Aliemus",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0040",
+      "name": "Eternal Requiem",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Hameln",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/eternal-requiem",
+      "tags": [
+        "Keyflare",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0041",
+      "name": "Veiled Anguish",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Clementine",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D13.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/veiled-anguish",
+      "tags": [
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0042",
+      "name": "Twisted Knight Ballad",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Pollux",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D14.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/twisted-knight-ballad",
+      "tags": [
+        "Shield",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0043",
+      "name": "Special Training",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/special-training",
+      "tags": [
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0044",
+      "name": "School Day",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/school-day",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0045",
+      "name": "Dear Papa Noel",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/dear-papa-noel",
+      "tags": []
+    },
+    {
+      "id": "wheel-0046",
+      "name": "Countdown Moment",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/countdown-moment",
+      "tags": [
+        "Arithmetica",
+        "Draw"
+      ]
+    },
+    {
+      "id": "wheel-0047",
+      "name": "Stakes of Wisdom",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/stakes-of-wisdom",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0048",
+      "name": "Unsent Flowers",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "N",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_N01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/unsent-flowers",
+      "tags": []
+    },
+    {
+      "id": "wheel-0049",
+      "name": "Roses in Mud",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "N",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_N02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/roses-in-mud",
+      "tags": []
+    },
+    {
+      "id": "wheel-0050",
+      "name": "Hymn of the Sovereign",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Tulu",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/hymn-of-the-sovereign",
+      "tags": [
+        "Tentacle DMG",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0051",
+      "name": "Shrouded Birth",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Murphy",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/shrouded-birth",
+      "tags": [
+        "Shield",
+        "Keyflare",
+        "Aliemus",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0052",
+      "name": "Amidst the Downpour",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Faros",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/amidst-the-downpour",
+      "tags": [
+        "Poison",
+        "Arithmetica",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0053",
+      "name": "Fin of Sorrow",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Caecus",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/fin-of-sorrow",
+      "tags": [
+        "Counter",
+        "STR Up",
+        "Tentacle DMG",
+        "Shield",
+        "Heal",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0054",
+      "name": "Dream of the Sea",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "WELFARE",
+      "availability": "Recompensa de evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Aurita",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/dream-of-the-sea",
+      "tags": [
+        "STR Up",
+        "Tentacle DMG",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0055",
+      "name": "Blade of the Titan",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Goliath",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/blade-of-the-titan",
+      "tags": [
+        "Arithmetica",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0056",
+      "name": "Power of the Pious",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_FADED_LEGACY",
+      "availability": "Limitada · Legado desvanecido",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Miryam",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/power-of-the-pious",
+      "tags": [
+        "Poison",
+        "Aliemus",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0057",
+      "name": "Death of Ms. Coral",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sanga",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/death-of-ms-coral",
+      "tags": [
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0058",
+      "name": "Sail of Providence",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Celeste",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/sail-of-providence",
+      "tags": [
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0059",
+      "name": "Flamebound Navigator",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Corposant",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/flamebound-navigator",
+      "tags": [
+        "Death Resistance",
+        "Shield",
+        "Heal",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0060",
+      "name": "The Faraway Eden",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Vortice",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-faraway-eden",
+      "tags": [
+        "Aliemus",
+        "Temporary Realm Mastery"
+      ]
+    },
+    {
+      "id": "wheel-0061",
+      "name": "Gluttony",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/gluttony",
+      "tags": []
+    },
+    {
+      "id": "wheel-0062",
+      "name": "Frenzy",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/frenzy",
+      "tags": [
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0063",
+      "name": "Favor",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/favor",
+      "tags": [
+        "Draw",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0064",
+      "name": "Emerge",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/emerge",
+      "tags": []
+    },
+    {
+      "id": "wheel-0065",
+      "name": "Delirium",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/delirium",
+      "tags": []
+    },
+    {
+      "id": "wheel-0066",
+      "name": "Whisper",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/whisper",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0067",
+      "name": "Hope",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/hope",
+      "tags": [
+        "Heal",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0068",
+      "name": "Epiphany",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/epiphany",
+      "tags": [
+        "Arithmetica",
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0069",
+      "name": "Punishment",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/punishment",
+      "tags": [
+        "Death Resistance"
+      ]
+    },
+    {
+      "id": "wheel-0070",
+      "name": "Blessing",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/blessing",
+      "tags": []
+    },
+    {
+      "id": "wheel-0071",
+      "name": "Vitality",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/vitality",
+      "tags": [
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0072",
+      "name": "Exile",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/exile",
+      "tags": [
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0073",
+      "name": "Suction",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P13.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/suction",
+      "tags": [
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0074",
+      "name": "Aged",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P14.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/aged",
+      "tags": [
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0076",
+      "name": "Insight",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P16.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/insight",
+      "tags": [
+        "Weakness",
+        "Vulnerable",
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0077",
+      "name": "Duty's Gravitas",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/dutys-gravitas",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0078",
+      "name": "Elevated Focus",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/elevated-focus",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0079",
+      "name": "Cursed Binding",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/cursed-binding",
+      "tags": [
+        "Poison",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0080",
+      "name": "Sever and Scar",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/sever-and-scar",
+      "tags": [
+        "STR Down",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0081",
+      "name": "Cloaked in the Night",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/cloaked-in-the-night",
+      "tags": [
+        "Counter",
+        "Death Resistance",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0082",
+      "name": "Adventurer's Pack",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/adventurers-pack",
+      "tags": [
+        "STR Up",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0083",
+      "name": "Analysis of Death",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/analysis-of-death",
+      "tags": [
+        "Aliemus",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0084",
+      "name": "To My Dearest Friend",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/to-my-dearest-friend",
+      "tags": [
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0085",
+      "name": "Memory Syndrome",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/memory-syndrome",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0086",
+      "name": "Mind Barrier",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/mind-barrier",
+      "tags": [
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0087",
+      "name": "Critical Point",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/critical-point",
+      "tags": [
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0088",
+      "name": "Nobleman's Staff",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/noblemans-staff",
+      "tags": [
+        "Shield",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0089",
+      "name": "Data is Flesh",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR13.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/data-is-flesh",
+      "tags": [
+        "Shield",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0090",
+      "name": "Moment of Reunion",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR14.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/moment-of-reunion",
+      "tags": [
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0091",
+      "name": "The Land of Nonexistence",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR15.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-land-of-nonexistence",
+      "tags": [
+        "Shield",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0092",
+      "name": "Hand of Oblivion",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR16.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/hand-of-oblivion",
+      "tags": [
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0093",
+      "name": "35mm Magic",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Lily",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR17.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/35mm-magic",
+      "tags": [
+        "Poison",
+        "Death Resistance",
+        "Shield",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0094",
+      "name": "The Gaze of Isarawu",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Wanda",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR18.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-gaze-of-isarawu",
+      "tags": [
+        "Counter",
+        "Shield",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0095",
+      "name": "Man in the Mirror",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Salvador",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR19.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/man-in-the-mirror",
+      "tags": [
+        "Shield",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0096",
+      "name": "Silver Cod's Determination",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "24",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR20.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/silver-cods-determination",
+      "tags": [
+        "Keyflare",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0097",
+      "name": "Til the Snow Melts",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Helot: Catena",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR21.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/til-the-snow-melts",
+      "tags": [
+        "Aliemus",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0098",
+      "name": "Deep Sea's Call",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Miryam",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR22.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/deep-seas-call",
+      "tags": [
+        "STR Up",
+        "Tentacle DMG"
+      ]
+    },
+    {
+      "id": "wheel-0099",
+      "name": "Kiss of Farewell",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Thais",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR23.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/kiss-of-farewell",
+      "tags": [
+        "STR Up",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0100",
+      "name": "Poetic Bygone Days",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Horla",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR24.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/poetic-bygone-days",
+      "tags": [
+        "Arithmetica",
+        "Death Resistance",
+        "Draw"
+      ]
+    },
+    {
+      "id": "wheel-0101",
+      "name": "Million Loving Gaze",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sorel",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR25.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/million-loving-gaze",
+      "tags": []
+    },
+    {
+      "id": "wheel-0102",
+      "name": "Slumber Beneath the Glacier",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Murphy",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR26.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/slumber-beneath-the-glacier",
+      "tags": [
+        "Tentacle DMG",
+        "Shield",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0103",
+      "name": "Fate Roulette",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Ryker",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR27.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/fate-roulette",
+      "tags": [
+        "Crit Rate",
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0104",
+      "name": "Gateway of Truth",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Tawil",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR28.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/gateway-of-truth",
+      "tags": [
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0105",
+      "name": "Never-Ending Performance",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Hameln",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR29.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/never-ending-performance",
+      "tags": [
+        "Shield",
+        "Heal",
+        "Aliemus",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0106",
+      "name": "Shepherd's Staff",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Doll: Inferno",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR30.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/shepherds-staff",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0107",
+      "name": "Blue Stone Throne",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Tulu",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR31.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/blue-stone-throne",
+      "tags": [
+        "Arithmetica",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0109",
+      "name": "Macabre Delicacies",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Doresain",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR33.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/macabre-delicacies",
+      "tags": []
+    },
+    {
+      "id": "wheel-0110",
+      "name": "Witch's Wide-brimmed Hat",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Daffodil",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR34.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/witchs-wide-brimmed-hat",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0111",
+      "name": "Blue-Ringed Toxin",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Murphy: Fauxborn",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR35.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/blue-ringed-toxin",
+      "tags": [
+        "Shield",
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0112",
+      "name": "Lone Feather",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Castor",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR39.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/lone-feather",
+      "tags": [
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0113",
+      "name": "The Divus' Visage",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Pollux",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR40.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-divus-visage",
+      "tags": [
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0114",
+      "name": "Navigator at Sea",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Corposant",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR41.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/navigator-at-sea",
+      "tags": [
+        "Death Resistance",
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0115",
+      "name": "Thirsting Brush",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Pickman",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR42.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/thirsting-brush",
+      "tags": [
+        "Aliemus",
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0116",
+      "name": "Impending Sun",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Kathigu-Ra",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR43.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/impending-sun",
+      "tags": [
+        "Crit Rate"
+      ]
+    },
+    {
+      "id": "wheel-0117",
+      "name": "Light of Intellect",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Mouchette",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR44.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/light-of-intellect",
+      "tags": [
+        "Draw",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0118",
+      "name": "Magnolia's Lure",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Xu",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR45.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/magnolias-lure",
+      "tags": [
+        "Poison",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0119",
+      "name": "Imprisoned Madness",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Vortice",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR46.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/imprisoned-madness",
+      "tags": [
+        "Temporary Realm Mastery"
+      ]
+    },
+    {
+      "id": "wheel-0120",
+      "name": "Spring in Yakutsk",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "BATTLE_PASS",
+      "availability": "Pase de batalla",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL01.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/spring-in-yakutsk",
+      "tags": [
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0121",
+      "name": "Sunfall",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "BATTLE_PASS",
+      "availability": "Pase de batalla",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL02.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/sunfall",
+      "tags": [
+        "Poison",
+        "Counter",
+        "Crit Rate",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0122",
+      "name": "Birth of a Soul",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "BATTLE_PASS",
+      "availability": "Pase de batalla",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL03.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/birth-of-a-soul",
+      "tags": [
+        "Shield",
+        "Heal",
+        "Strike",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0123",
+      "name": "Dusk and Dawn",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DEATH_RESISTANCE",
+      "mainstat": "Resistencia a la muerte",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL04.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/dusk-and-dawn",
+      "tags": [
+        "Arithmetica",
+        "Death Resistance",
+        "Draw",
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0124",
+      "name": "Heart of Silver",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL05.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/heart-of-silver",
+      "tags": [
+        "STR Up",
+        "Shield",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0125",
+      "name": "Annihilated Rebirth",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL06.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/annihilated-rebirth",
+      "tags": [
+        "Shield",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0126",
+      "name": "We Will Meet Again",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/we-will-meet-again",
+      "tags": [
+        "Draw"
+      ]
+    },
+    {
+      "id": "wheel-0128",
+      "name": "Eternal Weave",
+      "realmKey": "ULTRA",
+      "realm": "Ultra",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Arachne",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_D10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/eternal-weave",
+      "tags": [
+        "Pursuit",
+        "Shield",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0130",
+      "name": "Private Afternoon",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP12.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/private-afternoon",
+      "tags": [
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0131",
+      "name": "Uteri Somnia",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Murphy: Fauxborn",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O02EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/uteri-somnia",
+      "tags": [
+        "Shield",
+        "Hand Limit",
+        "Keyflare",
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0132",
+      "name": "Rota Fortunae",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Arachne",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR36.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/rota-fortunae",
+      "tags": [
+        "Pursuit",
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0136",
+      "name": "Greed",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "R",
+      "availabilityKey": "PERMANENT",
+      "availability": "Permanente",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_P15.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/greed",
+      "tags": [
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0137",
+      "name": "Hypnotic Pendulum",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "KEYFLARE_REGEN",
+      "mainstat": "Regeneración de Llave de Plata",
+      "owner": "Clementine",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR32.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/hypnotic-pendulum",
+      "tags": [
+        "Weakness",
+        "Vulnerable",
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0165",
+      "name": "Sakura Reveries",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP07.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/sakura-reveries",
+      "tags": [
+        "Keyflare"
+      ]
+    },
+    {
+      "id": "wheel-0166",
+      "name": "To the Stars",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/to-the-stars",
+      "tags": [
+        "Arithmetica",
+        "Heal",
+        "Sigil Yield"
+      ]
+    },
+    {
+      "id": "wheel-0167",
+      "name": "Fragrant Morphogenesis",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Saya",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B15.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/fragrant-morphogenesis",
+      "tags": [
+        "Arithmetica",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0168",
+      "name": "Muddied Fairy Tale",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Saya",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR49.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/muddied-fairy-tale",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0169",
+      "name": "The Errant Compass",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Pontos",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR50.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/compass-to-false-north",
+      "tags": [
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0170",
+      "name": "Dreaming of Wonderland",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "DMG_AMP",
+      "mainstat": "Amplificación de daño",
+      "owner": "Lily",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP08.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/dreaming-of-wonderland",
+      "tags": [
+        "Aliemus"
+      ]
+    },
+    {
+      "id": "wheel-0171",
+      "name": "Living Cage",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_DMG",
+      "mainstat": "Daño crítico",
+      "owner": "Pontos",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O13.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-living-cage",
+      "tags": [
+        "Aliemus",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0172",
+      "name": "Cetus Occasus",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Lotan: Cetarchon",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C04EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/cetus-occasus",
+      "tags": [
+        "Aliemus",
+        "Strike",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0173",
+      "name": "Undying Hungerbone",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Lotan: Cetarchon",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR47.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/undying-hungerbone",
+      "tags": [
+        "Strike",
+        "Crit DMG"
+      ]
+    },
+    {
+      "id": "wheel-0174",
+      "name": "Falling Upward",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/falling-upward",
+      "tags": []
+    },
+    {
+      "id": "wheel-0175",
+      "name": "Honeyed Deceit",
+      "realmKey": "CARO",
+      "realm": "Caro",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Caraboo",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_B11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/honeyed-deceit",
+      "tags": [
+        "Weakness",
+        "Shield",
+        "Embryo Fusion"
+      ]
+    },
+    {
+      "id": "wheel-0176",
+      "name": "Serene Truth",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Caraboo",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR37.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/serene-truth",
+      "tags": [
+        "Weakness",
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0177",
+      "name": "Soul Synchronization",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "SIGIL_YIELD",
+      "mainstat": "Generación de Sigilo Negro",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP10.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/soul-synchronization",
+      "tags": [
+        "Arithmetica",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0178",
+      "name": "Ever Sunward",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Ogier: Oathbound",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C03EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/ever-sunward",
+      "tags": [
+        "STR Up",
+        "Shield",
+        "Defense"
+      ]
+    },
+    {
+      "id": "wheel-0179",
+      "name": "Shadowed by the Past",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Ogier: Oathbound",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR51.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/shadowed-by-the-past",
+      "tags": [
+        "STR Up",
+        "Shield"
+      ]
+    },
+    {
+      "id": "wheel-0180",
+      "name": "Darker than Darkness",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP11.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/darker-than-darkness",
+      "tags": [
+        "Draw",
+        "Aliemus",
+        "Strike"
+      ]
+    },
+    {
+      "id": "wheel-0181",
+      "name": "The Seer's Riddle",
+      "realmKey": "CHAOS",
+      "realm": "Caos",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Vivian",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_C20.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/the-seers-riddle",
+      "tags": [
+        "STR Up",
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0182",
+      "name": "She and Her Tree Hole",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Vivian",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR52.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/she-and-her-tree-hole",
+      "tags": [
+        "Heal"
+      ]
+    },
+    {
+      "id": "wheel-0183",
+      "name": "Imago's Clinic",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP20.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/imagos-clinic",
+      "tags": []
+    },
+    {
+      "id": "wheel-0184",
+      "name": "Next Time It Rains",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "REALM_MASTERY",
+      "mainstat": "Maestría de reino",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_JP13.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/next-time-it-rains",
+      "tags": [
+        "Draw",
+        "Sigil Gain"
+      ]
+    },
+    {
+      "id": "wheel-0185",
+      "name": "A Sleepless Wish",
+      "realmKey": "AEQUOR",
+      "realm": "Aequor",
+      "rarity": "SSR",
+      "availabilityKey": "LIMITED_ASTRAL_REIGN",
+      "availability": "Limitada · Reinado Astral",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Tulu: Godking",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_O01EX.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/a-sleepless-wish",
+      "tags": [
+        "Arithmetica"
+      ]
+    },
+    {
+      "id": "wheel-0186",
+      "name": "A Deathless Dream",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "ALIEMUS_REGEN",
+      "mainstat": "Regeneración de Aliemus",
+      "owner": "Tulu: Godking",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_SR38.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/a-deathless-dream",
+      "tags": []
+    },
+    {
+      "id": "wheel-0187",
+      "name": "A Shore Unreached",
+      "realmKey": "NEUTRAL",
+      "realm": "Neutral",
+      "rarity": "SSR",
+      "availabilityKey": "EVENT",
+      "availability": "Evento",
+      "mainstatKey": "CRIT_RATE",
+      "mainstat": "Probabilidad crítica",
+      "owner": "Sin portador asignado",
+      "imageUrl": "https://raw.githubusercontent.com/dansa/SKeyDB/main/src/assets/wheels/Weapon_Full_ZL09.webp",
+      "sourceUrl": "https://skeydb.com/database/wheels/a-shore-unreached",
+      "tags": [
+        "Crit DMG"
+      ]
+    }
+  ]
+}
