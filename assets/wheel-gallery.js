@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./wheel-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-wheels.json?v=6", scriptUrl);
+  const dataUrl = new URL("./data/manual-wheels.json?v=7", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const tierOrder = { SS: 0, S: 1, A: 2, B: 3, C: 4, D: 5, E: 6 };
 
