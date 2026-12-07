@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./wheel-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-wheels.json?v=10", scriptUrl);
+  const dataUrl = new URL("./data/manual-wheels.json?v=11", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const tierOrder = { SS: 0, S: 1, A: 2, B: 3, C: 4, D: 5, E: 6 };
 
@@ -12,14 +12,14 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       const wheels = data.wheels || [];
-      root.innerHTML = '<p class="wheel-gallery__intro">Explora las ruedas del manual. Selecciona una para consultar su tier, descripción e imágenes de sus cartas.</p>' +
+      root.innerHTML = '<p class="wheel-gallery__intro">Explora las ruedas del manual. Selecciona una para consultar su tier, descripción y el despertado correspondiente.</p>' +
         '<div class="wheel-gallery__toolbar"><label class="wheel-gallery__control">Buscar rueda<input type="search" data-wheel-search placeholder="Escribe un nombre…" autocomplete="off"></label>' +
         '<label class="wheel-gallery__control">Tier<select data-wheel-tier><option value="">Todos los tiers</option></select></label></div>' +
         '<p class="wheel-gallery__count" data-wheel-count role="status"></p><div class="wheel-gallery__grid" data-wheel-grid></div>' +
         '<p class="wheel-gallery__no-results" data-wheel-empty hidden>No hay ruedas con esos filtros.</p>' +
         '<dialog class="wheel-gallery__dialog" aria-labelledby="wheel-dialog-title" aria-describedby="wheel-dialog-description"><div class="wheel-gallery__dialog-head"><button class="wheel-gallery__close" type="button" data-wheel-close aria-label="Cerrar ventana">×</button></div>' +
         '<div class="wheel-gallery__dialog-content"><div class="wheel-gallery__dialog-art"><img data-wheel-dialog-image alt=""><span class="wheel-gallery__placeholder" data-wheel-dialog-placeholder hidden>Imagen no disponible en la guía</span></div>' +
-        '<div class="wheel-gallery__dialog-copy"><span class="wheel-gallery__tier" data-wheel-dialog-tier></span><h2 id="wheel-dialog-title" data-wheel-dialog-title></h2><p class="wheel-gallery__dialog-type" data-wheel-dialog-type></p><p class="wheel-gallery__dialog-description" id="wheel-dialog-description" data-wheel-dialog-description></p><section class="wheel-gallery__related" data-wheel-related hidden><h3>Imágenes de las cartas</h3><div class="wheel-gallery__related-grid" data-wheel-cards></div></section></div></div></dialog>';
+        '<div class="wheel-gallery__dialog-copy"><span class="wheel-gallery__tier" data-wheel-dialog-tier></span><h2 id="wheel-dialog-title" data-wheel-dialog-title></h2><p class="wheel-gallery__dialog-type" data-wheel-dialog-type></p><p class="wheel-gallery__dialog-description" id="wheel-dialog-description" data-wheel-dialog-description></p><section class="wheel-gallery__related" data-wheel-related hidden><h3>Despertados asociados</h3><div class="wheel-gallery__related-grid" data-wheel-cards></div></section></div></div></dialog>';
 
       const tierFilter = root.querySelector("[data-wheel-tier]");
       [...new Set(wheels.map(wheel => wheel.tier))].sort((a, b) => (tierOrder[a] ?? 99) - (tierOrder[b] ?? 99)).forEach(tier => {
