@@ -502,7 +502,7 @@
       "name": "Ever Sunward",
       "type": "Rueda Atacante",
       "tier": "S",
-      "image": "",
+      "image": "assets/wheel-ever-sunward.png",
       "description": "Es una excelente rueda para personajes defensivos y especialmente para aquellos enfocados en generar escudos, ya que aumenta considerablemente la protección obtenida y además aporta STR después de jugar una carta de Defensa. A esto se suma una buena generación de poder, haciendo que sea una opción muy completa , a pesar de su estadística principal.",
       "cardImages": []
     },
@@ -862,7 +862,7 @@
       "image": "assets/image268.webp",
       "description": "Aumenta el límite de aritmética en 1. Además, incrementa la fusión de embrión un 30% y la corrosión del portador un 100% si posee 200 de aliemus, o un 15% y 50% si posee 100. Es la única rueda que aumenta la fusión embrionaria y corrosión de su portador , fuera de eso es una opción muy sólida gracias a que brinda ese punto de aritmética adicional a cualquier equipo .",
       "cardImages": [
-        "assets/image267.webp",
+        "assets/wheel-card-fragrant-morphogenesis.png",
         "assets/image209.webp",
         "assets/image127.webp",
         "assets/image117.webp",
