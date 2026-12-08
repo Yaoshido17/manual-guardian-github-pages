@@ -303,7 +303,7 @@ for(const item of characterEntries){
  const skillStart=beforeClean.findIndex(el=>/^(lemuriana|exaltaci[oó]n\s*:|ultimate\s*:|coste\s*\d|costo\s*\d)/i.test(el.textContent.trim()));
  const skillIndex=skillStart<0?beforeClean.length:skillStart,summarySource=beforeClean.slice(0,skillIndex),skillSource=beforeClean.slice(skillIndex);
  const summaryNodes=[],noteNodes=[],comboNoteNodes=[];let inFunctions=false,descriptions=0;
- for(const el of summarySource){const text=el.textContent.trim(),isFunctionHeading=/^funciones principales/i.test(text),isNote=/no olvidar|mecánica principal|tiene un kit|mi recomendación|nota de uso/i.test(text);
+ for(const el of summarySource){const text=el.textContent.trim(),isFunctionHeading=/^funciones principales/i.test(text),isNote=/no olvidar|mecánica principal|tiene un kit|mi recomendación|nota de uso/i.test(text)||el.dataset.guideSection==='notas';
   if(priorityNodes.includes(el))continue;
   if(isFunctionHeading){inFunctions=true;summaryNodes.push(el);continue;}
   if(isNote){noteNodes.push(el);inFunctions=false;continue;}
@@ -321,6 +321,7 @@ for(const item of characterEntries){
  for(const el of noteNodes)panels.notas.append(el);
  const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
  for(const el of afterClean){const text=normalize(el.textContent.trim());
+  if(el.dataset.guideSection==='habilidades'){panels.habilidades.append(el);continue;}
   if(el.dataset.guideSection==='ruedas'){guideMode='ruedas';if(el.classList.contains('table-scroll'))guideSections.ruedas.push(el);continue;}
   if(matchesSectionLabel(el,/^armado\b/))guideMode='armado';
   else if(matchesSectionLabel(el,/^ruedas\b/))guideMode='ruedas';
