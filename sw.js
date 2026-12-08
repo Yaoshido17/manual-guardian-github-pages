@@ -1,6 +1,6 @@
 const STATIC_CACHE = "manual-guardian-shell-v10";
 const IMAGE_CACHE = "manual-guardian-images-v3";
-const CONTENT_CACHE = "manual-guardian-content-v2";
+const CONTENT_CACHE = "manual-guardian-content-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/app-icon-192.png?v=3", "./assets/app-icon-512.png?v=3", "./assets/mythag-insignia.svg"];
 self.addEventListener("install", event => { event.waitUntil(caches.open(STATIC_CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("manual-guardian-") && ![STATIC_CACHE, IMAGE_CACHE, CONTENT_CACHE].includes(key)).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
@@ -15,8 +15,13 @@ self.addEventListener("fetch", event => {
   if (url.pathname.includes("/sections/") || url.pathname.endsWith("/assets/community-voting-config.js")) {
     event.respondWith(caches.open(CONTENT_CACHE).then(async cache => {
       const cached = await cache.match(request);
-      const fresh = fetch(request).then(async response => { if (response.ok) await cache.put(request, response.clone()); return response; }).catch(() => cached);
-      return cached || fresh;
+      try {
+        const response = await fetch(request);
+        if (response.ok) await cache.put(request, response.clone());
+        return response;
+      } catch {
+        return cached || Response.error();
+      }
     }));
     return;
   }
