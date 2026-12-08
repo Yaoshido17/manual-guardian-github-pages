@@ -28,15 +28,21 @@
     else heading.textContent = title;
     card.append(heading);
 
-    cells.slice(1).forEach((cell, index) => {
+    let columnIndex = Math.max(1, cells[0].colSpan);
+    cells.slice(1).forEach(cell => {
+      const span = Math.max(1, cell.colSpan);
       const valueHTML = cell.innerHTML.trim();
       const valueText = cell.textContent.trim();
-      if (!valueHTML && !valueText) return;
+      if (!valueHTML && !valueText) {
+        columnIndex += span;
+        return;
+      }
       const detail = document.createElement("div");
       detail.className = "mechanics-gallery__detail";
       const label = document.createElement("span");
       label.className = "mechanics-gallery__label";
-      label.textContent = headers[index + 1] || (cell.querySelector("img") ? "Ilustración" : "Detalle");
+      const headerIndex = Math.min(headers.length - 1, columnIndex + span - 1);
+      label.textContent = headers[headerIndex] || (cell.querySelector("img") ? "Ilustración" : "Detalle");
       const value = document.createElement("div");
       value.className = "mechanics-gallery__value";
       value.innerHTML = valueHTML || valueText;
@@ -46,6 +52,7 @@
       });
       detail.append(label, value);
       card.append(detail);
+      columnIndex += span;
     });
     return { card, title };
   }
