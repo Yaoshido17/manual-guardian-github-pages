@@ -247,6 +247,7 @@
       if (!entry) return;
       window.activateMechanicsGalleryEntry?.(entry);
       window.clearWaveTierFilter?.(entry);
+      window.clearPossessionBranchFilter?.(entry);
       entry.hidden = false;
       entry.open = true;
       const deadline = Date.now() + 12000;

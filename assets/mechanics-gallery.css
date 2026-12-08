@@ -23,4 +23,11 @@
 .mechanics-gallery__value:has(img) p{display:contents}
 .mechanics-gallery__value:has(img) img{margin:0}
 .mechanics-gallery__source-table{display:none!important}
+.mechanics-posse-nav{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px;padding:0 0 14px;border-bottom:1px solid var(--line)}
+.mechanics-posse-filter{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.025);color:#c9c4cf;font:500 12px var(--sans);cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.mechanics-posse-filter:hover,.mechanics-posse-filter:focus-visible{border-color:#806b43;color:var(--gold2);outline:none}
+.mechanics-posse-filter[aria-pressed=true]{border-color:#806b43;background:rgba(217,184,102,.12);color:var(--gold2)}
+.mechanics-posse-count{color:#a8a6af;font-size:10px}
+.mechanics-posse-filter[aria-pressed=true] .mechanics-posse-count{color:inherit;opacity:.82}
+.mechanics-gallery__group[hidden]{display:none!important}
 @media(max-width:600px){.mechanics-gallery-nav{gap:6px;margin:10px 0 14px}.mechanics-gallery-tab{min-height:34px;padding:7px 10px;font-size:11px}.mechanics-gallery__grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:8px}.mechanics-gallery__card{padding:10px}.mechanics-gallery__card h4{font-size:14px}.mechanics-gallery__value img{max-width:84px;max-height:106px}}

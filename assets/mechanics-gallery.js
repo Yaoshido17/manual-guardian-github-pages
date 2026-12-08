@@ -5,6 +5,7 @@
     { id: "26", label: "Atributos base y avanzados" },
     { id: "27", label: "Posses" }
   ];
+  const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
   function expandHeaders(row) {
     if (!row) return [];
@@ -100,6 +101,70 @@
       group.append(grid);
       wrapper.replaceWith(group);
     });
+    if (entry.dataset.index === "27") initPossessionBranches(entry);
+  }
+
+  function initPossessionBranches(entry) {
+    const body = entry.querySelector(".entry-body");
+    if (!body || body.dataset.posseBranchesReady === "true") return;
+    const definitions = [
+      { key: "aequor", label: "Aequor", titles: ["aequor"] },
+      { key: "caos", label: "Caos", titles: ["chaos", "caos"] },
+      { key: "caro", label: "Caro", titles: ["caro"] },
+      { key: "ultra", label: "Ultra", titles: ["ultra"] },
+      { key: "legado-desvanecido", label: "Legado desvanecido", titles: ["legado desvanecido"] },
+      { key: "otras", label: "Otras", titles: ["otras", "otros"] }
+    ];
+    const groups = [...body.children].filter(child => child.matches(".mechanics-gallery__group"));
+    groups.forEach(group => {
+      const heading = group.querySelector(".mechanics-gallery__group-title");
+      const title = normalize(heading?.textContent);
+      const definition = definitions.find(item => item.titles.includes(title));
+      if (!definition) return;
+      group.dataset.posseBranch = definition.key;
+      if (heading && title === "chaos") heading.textContent = "Caos";
+    });
+    const available = definitions.filter(definition => groups.some(group => group.dataset.posseBranch === definition.key));
+    if (!available.length) return;
+
+    const nav = document.createElement("nav");
+    nav.className = "mechanics-posse-nav";
+    nav.setAttribute("aria-label", "Filtrar posses por rama");
+    nav.setAttribute("role", "group");
+    available.forEach(definition => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "mechanics-posse-filter";
+      button.dataset.posseFilter = definition.key;
+      button.setAttribute("aria-pressed", "false");
+      const label = document.createElement("span");
+      label.textContent = definition.label;
+      const count = document.createElement("span");
+      const groupCount = groups.filter(group => group.dataset.posseBranch === definition.key)
+        .reduce((sum, group) => sum + group.querySelectorAll(".mechanics-gallery__card").length, 0);
+      count.className = "mechanics-posse-count";
+      count.textContent = `${groupCount} posses`;
+      button.append(label, count);
+      nav.append(button);
+    });
+    groups[0].before(nav);
+
+    function applyFilter(key) {
+      const selected = key && available.some(item => item.key === key) ? key : null;
+      groups.forEach(group => { group.hidden = Boolean(selected && group.dataset.posseBranch !== selected); });
+      nav.querySelectorAll("[data-posse-filter]").forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.posseFilter === selected));
+      });
+      body.dataset.activePosseBranch = selected || "all";
+    }
+    nav.addEventListener("click", event => {
+      const button = event.target.closest("[data-posse-filter]");
+      if (!button || !nav.contains(button)) return;
+      applyFilter(body.dataset.activePosseBranch === button.dataset.posseFilter ? null : button.dataset.posseFilter);
+    });
+    body.dataset.posseBranchesReady = "true";
+    applyFilter(null);
+    body.__applyPossessionBranchFilter = applyFilter;
   }
 
   function activate(section, id) {
@@ -180,5 +245,8 @@
   window.activateMechanicsGalleryEntry = entry => {
     const section = entry?.closest("#cat-mecanicas");
     return section ? activate(section, entry.dataset.index) : false;
+  };
+  window.clearPossessionBranchFilter = entry => {
+    if (entry?.dataset.index === "27") entry.querySelector(".entry-body")?.__applyPossessionBranchFilter?.(null);
   };
 })();
