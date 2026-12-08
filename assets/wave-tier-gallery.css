@@ -1,0 +1,6 @@
+.wave-tier-nav .wave-tier-filter{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border:1px solid var(--line,#383943);border-radius:999px;background:#1d1e25;color:#dedbe0;font:700 11px var(--sans,Arial,sans-serif);cursor:pointer;transition:border-color .16s ease,background .16s ease}
+.wave-tier-nav .wave-tier-filter:hover,.wave-tier-nav .wave-tier-filter:focus-visible{border-color:var(--gold,#c5a55f);background:rgba(217,184,102,.09);outline:none}
+.wave-tier-nav .wave-tier-filter span{color:var(--muted,#a8a6af);font-weight:500}
+.wave-tier-nav .wave-tier-filter[aria-pressed=true]{border-color:var(--gold,#c5a55f);background:rgba(217,184,102,.12);color:var(--gold2,#f0dca8)}
+.wave-tier-nav .wave-tier-filter[aria-pressed=true] span{color:inherit;opacity:.82}
+.wave-tier-rank[hidden]{display:none!important}

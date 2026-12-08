@@ -70,6 +70,7 @@
           if (!response.ok) throw new Error(`HTTP ${response.status} al cargar ${path}`);
           body.innerHTML = await response.text();
           if (entry.dataset.category === "mecanicas") window.initMechanicsContentGallery?.(entry);
+          if (entry.dataset.index === "19") window.initWaveTierGallery?.(entry);
           body.querySelectorAll("img").forEach(image => {
             image.loading = "lazy";
             image.decoding = "async";
