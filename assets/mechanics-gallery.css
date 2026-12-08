@@ -30,4 +30,16 @@
 .mechanics-posse-count{color:#a8a6af;font-size:10px}
 .mechanics-posse-filter[aria-pressed=true] .mechanics-posse-count{color:inherit;opacity:.82}
 .mechanics-gallery__group[hidden]{display:none!important}
+.mechanics-gallery__group[data-posse-branch="aequor"]{--posse-accent:#72bce8}
+.mechanics-gallery__group[data-posse-branch="caro"]{--posse-accent:#e27778}
+.mechanics-gallery__group[data-posse-branch="caos"]{--posse-accent:#e5c665}
+.mechanics-gallery__group[data-posse-branch="ultra"]{--posse-accent:#b18ae5}
+.mechanics-gallery__group[data-posse-branch] .mechanics-gallery__card{border-color:color-mix(in srgb,var(--posse-accent) 40%,var(--line));background:linear-gradient(145deg,color-mix(in srgb,var(--posse-accent) 8%,#202128),#17181e 85%);box-shadow:inset 3px 0 0 color-mix(in srgb,var(--posse-accent) 70%,transparent),0 5px 18px rgba(0,0,0,.12)}
+.mechanics-gallery__group[data-posse-branch] .mechanics-gallery__card h4{color:var(--posse-accent)}
+.mechanics-posse-filter[data-posse-filter="aequor"]{--posse-accent:#72bce8}
+.mechanics-posse-filter[data-posse-filter="caro"]{--posse-accent:#e27778}
+.mechanics-posse-filter[data-posse-filter="caos"]{--posse-accent:#e5c665}
+.mechanics-posse-filter[data-posse-filter="ultra"]{--posse-accent:#b18ae5}
+.mechanics-posse-filter[data-posse-filter]{border-color:color-mix(in srgb,var(--posse-accent,#8f8a97) 42%,var(--line));background:color-mix(in srgb,var(--posse-accent,#8f8a97) 7%,#1b1c23);color:var(--posse-accent,#c9c4cf)}
+.mechanics-posse-filter[data-posse-filter][aria-pressed=true]{border-color:var(--posse-accent,#c5a55f);background:color-mix(in srgb,var(--posse-accent,#c5a55f) 18%,#1b1c23);color:var(--posse-accent,#f0dca8)}
 @media(max-width:600px){.mechanics-gallery-nav{gap:6px;margin:10px 0 14px}.mechanics-gallery-tab{min-height:34px;padding:7px 10px;font-size:11px}.mechanics-gallery__grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:8px}.mechanics-gallery__card{padding:10px}.mechanics-gallery__card h4{font-size:14px}.mechanics-gallery__value img{max-width:84px;max-height:106px}}
