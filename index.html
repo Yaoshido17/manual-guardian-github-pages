@@ -297,9 +297,9 @@ for(const item of characterEntries){
  const beforeArmado=firstGuideSection<0?children:children.slice(0,firstGuideSection),afterArmado=firstGuideSection<0?[]:children.slice(firstGuideSection);
  const priorityNodes=[];for(const el of [...beforeArmado,...afterArmado])if(/habilidades prioritarias|prioridad de habilidades/i.test(el.textContent)){priorityNodes.push(el);}
  const beforeClean=beforeArmado.filter(el=>!priorityNodes.includes(el)),afterClean=afterArmado.filter(el=>!priorityNodes.includes(el));
- const skillStart=beforeClean.findIndex(el=>/^(lemuriana|ultimate\s*:|coste\s*\d|costo\s*\d)/i.test(el.textContent.trim()));
+ const skillStart=beforeClean.findIndex(el=>/^(lemuriana|exaltaci[oó]n\s*:|ultimate\s*:|coste\s*\d|costo\s*\d)/i.test(el.textContent.trim()));
  const skillIndex=skillStart<0?beforeClean.length:skillStart,summarySource=beforeClean.slice(0,skillIndex),skillSource=beforeClean.slice(skillIndex);
- const summaryNodes=[],noteNodes=[];let inFunctions=false,descriptions=0;
+ const summaryNodes=[],noteNodes=[],comboNoteNodes=[];let inFunctions=false,descriptions=0;
  for(const el of summarySource){const text=el.textContent.trim(),isFunctionHeading=/^funciones principales/i.test(text),isNote=/no olvidar|mecánica principal|tiene un kit|mi recomendación|nota de uso/i.test(text);
   if(priorityNodes.includes(el))continue;
   if(isFunctionHeading){inFunctions=true;summaryNodes.push(el);continue;}
@@ -316,7 +316,7 @@ for(const item of characterEntries){
  for(const el of skillSource)panels.habilidades.append(el);
  for(const el of priorityNodes)panels.prioridad.append(el);
  for(const el of noteNodes)panels.notas.append(el);
- const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false;
+ const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
  for(const el of afterClean){const text=normalize(el.textContent.trim());
   if(matchesSectionLabel(el,/^armado\b/))guideMode='armado';
   else if(matchesSectionLabel(el,/^ruedas\b/))guideMode='ruedas';
@@ -327,9 +327,10 @@ for(const item of characterEntries){
   else if(matchesSectionLabel(el,/^(?:¿su posse|posse\b)/))guideMode='posse';
   else if(matchesSectionLabel(el,/^equipos?\b/)){guideMode='adicional';additionalStarted=true;}
   else if(matchesSectionLabel(el,/^(?:soy nuevo|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva)/))guideMode=additionalStarted?'adicional':'original';
-  else if(matchesSectionLabel(el,/^¿tiene algun combo/)){if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
-  if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
+  else if(matchesSectionLabel(el,/^¿tiene algun combo/)){if(/^Goliat(?:h)?$/i.test(name))comboInNotes=true;else if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
+  if(comboInNotes){comboNoteNodes.push(el);continue;}if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
+ for(const el of comboNoteNodes)panels.notas.append(el);
  function enhanceCharacterTeamGallery(panel){
  const stopSection=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|adicional\b|¿para que funciona nuestro despertar|aptitud reforjada|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
  let inTeamSection=false,pending=[];
