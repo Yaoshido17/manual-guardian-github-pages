@@ -1,6 +1,6 @@
 const STATIC_CACHE = "manual-guardian-shell-v10";
 const IMAGE_CACHE = "manual-guardian-images-v3";
-const CONTENT_CACHE = "manual-guardian-content-v1";
+const CONTENT_CACHE = "manual-guardian-content-v2";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/app-icon-192.png?v=3", "./assets/app-icon-512.png?v=3", "./assets/mythag-insignia.svg"];
 self.addEventListener("install", event => { event.waitUntil(caches.open(STATIC_CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith("manual-guardian-") && ![STATIC_CACHE, IMAGE_CACHE, CONTENT_CACHE].includes(key)).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
