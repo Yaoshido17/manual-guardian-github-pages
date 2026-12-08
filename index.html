@@ -326,6 +326,7 @@ for(const item of characterEntries){
   else if(matchesSectionLabel(el,/^(?:¿su posse|posse\b)/))guideMode='posse';
   else if(matchesSectionLabel(el,/^equipos?\b/)){guideMode='adicional';additionalStarted=true;}
   else if(matchesSectionLabel(el,/^(?:soy nuevo|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva)/))guideMode=additionalStarted?'adicional':'original';
+  else if(el.dataset.guideSection==='notas'){comboNoteNodes.push(el);continue;}
   else if(matchesSectionLabel(el,/^¿tiene algun combo/)){if(/^Goliat(?:h)?$/i.test(name))comboInNotes=true;else if(guideMode!=='posse')guideMode=additionalStarted?'adicional':'original';}
   if(comboInNotes){comboNoteNodes.push(el);continue;}if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
