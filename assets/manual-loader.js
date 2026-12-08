@@ -51,6 +51,7 @@
   async function registerLoadedSections(sections) {
     const loaded = sections.filter(Boolean);
     if (!loaded.length) return;
+    loaded.filter(section => section.dataset.category === "mecanicas").forEach(section => window.initMechanicsGallery?.(section));
     window.manualRegisterSections?.(loaded);
   }
 
@@ -68,6 +69,7 @@
           const response = await fetch(appUrl(`sections/${path}`));
           if (!response.ok) throw new Error(`HTTP ${response.status} al cargar ${path}`);
           body.innerHTML = await response.text();
+          if (entry.dataset.category === "mecanicas") window.initMechanicsContentGallery?.(entry);
           body.querySelectorAll("img").forEach(image => {
             image.loading = "lazy";
             image.decoding = "async";

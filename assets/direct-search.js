@@ -245,6 +245,7 @@
       await window.loadManualCategory(category);
       const entry = [...manual.querySelectorAll(".entry[data-index]")].find(item => item.dataset.index === id);
       if (!entry) return;
+      window.activateMechanicsGalleryEntry?.(entry);
       entry.hidden = false;
       entry.open = true;
       const deadline = Date.now() + 12000;
