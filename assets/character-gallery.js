@@ -184,9 +184,11 @@
 
   window.initCharacterGallery = section => {
     if (!section || section.dataset.characterGalleryReady === "true") return;
-    section.dataset.characterGalleryReady = "true";
-    guideEntries = [...section.querySelectorAll('details.entry[data-entry-fragment]')]
+    const sectionGuides = [...section.querySelectorAll('details.entry[data-entry-fragment]')]
       .filter(entry => /guía del personaje/i.test(entry.querySelector("summary .entry-title")?.textContent || ""));
+    if (!sectionGuides.length) return;
+    section.dataset.characterGalleryReady = "true";
+    guideEntries = sectionGuides;
     guideEntries.forEach(entry => {
       entry.dataset.characterGallerySource = "true";
       entry.hidden = true;
