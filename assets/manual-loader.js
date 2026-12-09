@@ -98,6 +98,8 @@
     return request;
   }
 
+  window.loadManualEntryBody = loadEntryBody;
+
   async function loadCommunityRanking() {
     if (!window.__manualCommunityRankingPromise) {
       window.__manualCommunityRankingPromise = (async () => {

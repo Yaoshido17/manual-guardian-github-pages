@@ -245,6 +245,10 @@
       await window.loadManualCategory(category);
       const entry = [...manual.querySelectorAll(".entry[data-index]")].find(item => item.dataset.index === id);
       if (!entry) return;
+      if (category === "personajes" && /guía del personaje/i.test(entry.querySelector("summary .entry-title")?.textContent || "") && typeof window.openCharacterGuide === "function") {
+        await window.openCharacterGuide(entry, target, query);
+        return;
+      }
       window.activateMechanicsGalleryEntry?.(entry);
       window.clearWaveTierFilter?.(entry);
       window.clearPossessionBranchFilter?.(entry);
