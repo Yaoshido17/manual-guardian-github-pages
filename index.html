@@ -337,8 +337,11 @@ for(const item of characterEntries){
  for(const el of skillSource)panels.habilidades.append(el);
  for(const el of priorityNodes)panels.prioridad.append(el);
  for(const el of noteNodes)panels.notas.append(el);
- const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
- for(const el of afterClean){const text=normalize(el.textContent.trim());
+  const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
+  const teamSectionBoundary=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|ruedas\b|adicional\b|posse\b|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
+  function stripLegacyTeamImages(nodes){let inTeamSection=false;for(let index=0;index<nodes.length;index++){const node=nodes[index];if(matchesSectionLabel(node,/^equipos?\b/)){inTeamSection=true;continue;}if(inTeamSection&&matchesSectionLabel(node,teamSectionBoundary))inTeamSection=false;if(!inTeamSection)continue;const images=[...(node.matches('img')?[node]:[]),...node.querySelectorAll('img')];if(!images.length)continue;images.forEach(image=>image.remove());if(!normalize(node.textContent.trim())&&!node.querySelector('img')){node.remove();nodes.splice(index,1);index--;}}}
+  stripLegacyTeamImages(afterClean);
+  for(const el of afterClean){const text=normalize(el.textContent.trim());
   if(el.dataset.guideSection==='armado'){guideMode='armado';guideSections.armado.push(el);continue;}
   if(el.dataset.guideSection==='habilidades'){panels.habilidades.append(el);continue;}
   if(el.dataset.guideSection==='ruedas'){guideMode='ruedas';if(el.classList.contains('table-scroll'))guideSections.ruedas.push(el);continue;}
@@ -357,7 +360,7 @@ for(const item of characterEntries){
  }
  for(const el of comboNoteNodes)panels.notas.append(el);
  function enhanceCharacterTeamGallery(panel,item){
- const stopSection=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|adicional\b|¿para que funciona nuestro despertar|aptitud reforjada|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
+ const stopSection=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|ruedas\b|adicional\b|posse\b|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
  let inTeamSection=false,lastTeamNode=null;const imageNodes=[];
  for(const node of [...panel.children].slice(1)){
   const label=normalize(node.textContent.trim()),images=node.matches('img')?[node]:[...node.querySelectorAll('img')];
