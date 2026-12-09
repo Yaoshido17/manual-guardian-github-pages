@@ -361,16 +361,16 @@ for(const item of characterEntries){
  for(const el of comboNoteNodes)panels.notas.append(el);
  function enhanceCharacterTeamGallery(panel,item){
  const stopSection=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|ruedas\b|adicional\b|posse\b|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
- let inTeamSection=false,lastTeamNode=null;const imageNodes=[];
+ let inTeamSection=false,teamHeadingNode=null,lastTeamNode=null;const imageNodes=[];
  for(const node of [...panel.children].slice(1)){
   const label=normalize(node.textContent.trim()),images=node.matches('img')?[node]:[...node.querySelectorAll('img')];
-  if(/^equipos?\b/.test(label)){inTeamSection=true;lastTeamNode=node;continue;}
+  if(/^equipos?\b/.test(label)){inTeamSection=true;teamHeadingNode=node;lastTeamNode=node;continue;}
   if(inTeamSection&&stopSection.test(label))break;
   if(!inTeamSection)continue;
   lastTeamNode=node;if(images.length)imageNodes.push(node);
  }
  const block=document.createElement('section');block.className='builder-character-teams';block.setAttribute('aria-label','Equipos recomendados para '+characterNameOf(item));
- if(imageNodes.length)imageNodes[0].before(block);else if(lastTeamNode)lastTeamNode.after(block);else panel.append(block);
+ if(teamHeadingNode)teamHeadingNode.after(block);else if(imageNodes.length)imageNodes[0].before(block);else if(lastTeamNode)lastTeamNode.after(block);else panel.append(block);
  for(const node of imageNodes){const textOnly=node.cloneNode(true);textOnly.querySelectorAll('img').forEach(image=>image.remove());if(!node.matches('img')&&normalize(textOnly.textContent.trim()))node.replaceWith(textOnly);else node.remove();}
  const title=document.createElement('h4');title.className='builder-character-teams-title';title.textContent='Equipos recomendados';block.append(title);
  const grid=document.createElement('div');grid.className='builder-character-teams-grid';block.append(grid);
