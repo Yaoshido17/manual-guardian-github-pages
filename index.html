@@ -321,6 +321,7 @@ for(const item of characterEntries){
  for(const el of noteNodes)panels.notas.append(el);
  const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
  for(const el of afterClean){const text=normalize(el.textContent.trim());
+  if(el.dataset.guideSection==='armado'){guideMode='armado';guideSections.armado.push(el);continue;}
   if(el.dataset.guideSection==='habilidades'){panels.habilidades.append(el);continue;}
   if(el.dataset.guideSection==='ruedas'){guideMode='ruedas';if(el.classList.contains('table-scroll'))guideSections.ruedas.push(el);continue;}
   if(matchesSectionLabel(el,/^armado\b/))guideMode='armado';
