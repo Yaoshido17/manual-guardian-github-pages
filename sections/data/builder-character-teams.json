@@ -1,0 +1,4577 @@
+{
+  "29": {
+    "name": "Alva",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Alva",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Alva",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Alva",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Salvador",
+            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "30": {
+    "name": "Ramona",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Ramona",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ramona",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Leigh",
+            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ramona",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "31": {
+    "name": "Ramona : Bucle",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Ramona: Bucle",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ramona: Bucle",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ramona: Bucle",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "32": {
+    "name": "Pandia",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Pandia",
+        "role": "",
+        "members": [
+          {
+            "name": "Pandia",
+            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pandia",
+        "role": "",
+        "members": [
+          {
+            "name": "Pandia",
+            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pandia",
+        "role": "",
+        "members": [
+          {
+            "name": "Pandia",
+            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "33": {
+    "name": "Doll: Infierno",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Doll: Infierno",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doll: Infierno",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doll: Infierno",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "34": {
+    "name": "Mouchette",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Mouchette",
+        "role": "",
+        "members": [
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Mouchette",
+        "role": "",
+        "members": [
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Mouchette",
+        "role": "",
+        "members": [
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "35": {
+    "name": "Nymphaea",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Nymphaea",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Nymphaea",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Nymphaea",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Casiah",
+            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+          },
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "36": {
+    "name": "24",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "24",
+        "role": "",
+        "members": [
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Doll",
+            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "24",
+        "role": "",
+        "members": [
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "24",
+        "role": "",
+        "members": [
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "37": {
+    "name": "Ryker",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Ryker",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ryker",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ryker",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "39": {
+    "name": "Hameln",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Hameln",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Hameln",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Hameln",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "40": {
+    "name": "Tawil",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Tawil",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tawil",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tawil",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "41": {
+    "name": "Kathigu Ra",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Kathigu-Ra",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Karen",
+            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+          },
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Kathigu-Ra",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Kathigu-Ra",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "42": {
+    "name": "Ogier",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Ogier",
+        "role": "",
+        "members": [
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ogier",
+        "role": "",
+        "members": [
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ogier",
+        "role": "",
+        "members": [
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "43": {
+    "name": "Lotan",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Lotan",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Lotan",
+            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lotan",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Lotan",
+            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lotan",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Lotan",
+            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "44": {
+    "name": "Doll",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Doll",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll",
+            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doll",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll",
+            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doll",
+        "role": "",
+        "members": [
+          {
+            "name": "Doll",
+            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+          },
+          {
+            "name": "24",
+            "image": "assets/builder-teams/mason-B493CKVE.webp"
+          },
+          {
+            "name": "Ogier",
+            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+          },
+          {
+            "name": "Ramona: Timeworn",
+            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "45": {
+    "name": "Nautila",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Nautila",
+        "role": "",
+        "members": [
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Nautila",
+        "role": "",
+        "members": [
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          },
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Nautila",
+        "role": "",
+        "members": [
+          {
+            "name": "Nautila",
+            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "46": {
+    "name": "Karen",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Karen",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Karen",
+            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Karen",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Karen",
+            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Karen",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Karen",
+            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "47": {
+    "name": "Lily",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Lily",
+        "role": "",
+        "members": [
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lily",
+        "role": "",
+        "members": [
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          },
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lily",
+        "role": "",
+        "members": [
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "48": {
+    "name": "Lotan: Cetarchon",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Lotan: Cetarchon",
+        "role": "",
+        "members": [
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lotan: Cetarchon",
+        "role": "",
+        "members": [
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Leigh",
+            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Lotan: Cetarchon",
+        "role": "",
+        "members": [
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "49": {
+    "name": "Ogier: Oathbound",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Ogier: Oathbound",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ogier: Oathbound",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Ogier: Oathbound",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "50": {
+    "name": "Vivian",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Vivian",
+        "role": "",
+        "members": [
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Vivian",
+        "role": "",
+        "members": [
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ogier: Oathbound",
+            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Vivian",
+        "role": "",
+        "members": [
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Uvhash",
+            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "51": {
+    "name": "Murphy: Fauxborn",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Murphy: Fauxborn",
+        "role": "",
+        "members": [
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Murphy: Fauxborn",
+        "role": "",
+        "members": [
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Murphy: Fauxborn",
+        "role": "",
+        "members": [
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "52": {
+    "name": "Faros",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Faros",
+        "role": "",
+        "members": [
+          {
+            "name": "Faros",
+            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Faros",
+        "role": "",
+        "members": [
+          {
+            "name": "Faros",
+            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Faros",
+        "role": "",
+        "members": [
+          {
+            "name": "Faros",
+            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "53": {
+    "name": "Corposant",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Corposant",
+        "role": "",
+        "members": [
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Corposant",
+        "role": "",
+        "members": [
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Corposant",
+        "role": "",
+        "members": [
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "54": {
+    "name": "Vortice",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Vortice",
+        "role": "",
+        "members": [
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Vortice",
+        "role": "",
+        "members": [
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Vortice",
+        "role": "",
+        "members": [
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "55": {
+    "name": "Caecus",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Caecus",
+        "role": "",
+        "members": [
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Caecus",
+        "role": "",
+        "members": [
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Caecus",
+        "role": "",
+        "members": [
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "56": {
+    "name": "Goliat",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Goliath",
+        "role": "",
+        "members": [
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Goliath",
+        "role": "",
+        "members": [
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Goliath",
+        "role": "",
+        "members": [
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "64": {
+    "name": "Xu",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Xu",
+        "role": "",
+        "members": [
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Lily",
+            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Xu",
+        "role": "",
+        "members": [
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Nymphaea",
+            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Xu",
+        "role": "",
+        "members": [
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Faros",
+            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "66": {
+    "name": "Thais",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Thais",
+        "role": "",
+        "members": [
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Thais",
+        "role": "",
+        "members": [
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Liz",
+            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Thais",
+        "role": "",
+        "members": [
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "68": {
+    "name": "Pickman",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Pickman",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pickman",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pickman",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "71": {
+    "name": "Sorel",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Sorel",
+        "role": "",
+        "members": [
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Sorel",
+        "role": "",
+        "members": [
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Sorel",
+        "role": "",
+        "members": [
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "73": {
+    "name": "Faint",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Faint",
+        "role": "",
+        "members": [
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Faint",
+        "role": "",
+        "members": [
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Faint",
+        "role": "",
+        "members": [
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          },
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "74": {
+    "name": "Doresain",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Doresain",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doresain",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Doresain",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "75": {
+    "name": "Uvhash",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Uvhash",
+        "role": "",
+        "members": [
+          {
+            "name": "Uvhash",
+            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Uvhash",
+        "role": "",
+        "members": [
+          {
+            "name": "Uvhash",
+            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Uvhash",
+        "role": "",
+        "members": [
+          {
+            "name": "Uvhash",
+            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Winkle",
+            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "76": {
+    "name": "Salvador",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Salvador",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Salvador",
+            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Salvador",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Salvador",
+            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Salvador",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Salvador",
+            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "77": {
+    "name": "Helot: Catena",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Helot: Catena",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot: Catena",
+            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Helot: Catena",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot: Catena",
+            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Helot: Catena",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot: Catena",
+            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "78": {
+    "name": "Helot",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Helot",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Helot",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Helot",
+        "role": "",
+        "members": [
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "79": {
+    "name": "Aigis",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Aigis",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Aigis",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Aigis",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Leigh",
+            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+          },
+          {
+            "name": "Faint",
+            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "80": {
+    "name": "Agrippa",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Agrippa",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Agrippa",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Agrippa",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "81": {
+    "name": "Erica",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Erica",
+        "role": "",
+        "members": [
+          {
+            "name": "Erica",
+            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Erica",
+        "role": "",
+        "members": [
+          {
+            "name": "Erica",
+            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Erica",
+        "role": "",
+        "members": [
+          {
+            "name": "Erica",
+            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "100": {
+    "name": "Arachne",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Arachne",
+        "role": "",
+        "members": [
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Arachne",
+        "role": "",
+        "members": [
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Arachne",
+        "role": "",
+        "members": [
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "101": {
+    "name": "Saya",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Saya",
+        "role": "",
+        "members": [
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Saya",
+        "role": "",
+        "members": [
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Saya",
+        "role": "",
+        "members": [
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "102": {
+    "name": "Caraboo",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Caraboo",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Agrippa",
+            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Caraboo",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Caraboo",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "103": {
+    "name": "Castor",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Castor",
+        "role": "",
+        "members": [
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Castor",
+        "role": "",
+        "members": [
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Castor",
+        "role": "",
+        "members": [
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "104": {
+    "name": "Pollux",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Pollux",
+        "role": "",
+        "members": [
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pollux",
+        "role": "",
+        "members": [
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pollux",
+        "role": "",
+        "members": [
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "105": {
+    "name": "Daffodil",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Daffodil",
+        "role": "",
+        "members": [
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Daffodil",
+        "role": "",
+        "members": [
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Ramona",
+            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Daffodil",
+        "role": "",
+        "members": [
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "106": {
+    "name": "Tinct",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Tinct",
+        "role": "",
+        "members": [
+          {
+            "name": "Tinct",
+            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tinct",
+        "role": "",
+        "members": [
+          {
+            "name": "Tinct",
+            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tinct",
+        "role": "",
+        "members": [
+          {
+            "name": "Tinct",
+            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "107": {
+    "name": "Winkle",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Winkle",
+        "role": "",
+        "members": [
+          {
+            "name": "Winkle",
+            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+          },
+          {
+            "name": "Erica",
+            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Winkle",
+        "role": "",
+        "members": [
+          {
+            "name": "Winkle",
+            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+          },
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          }
+        ]
+      },
+      {
+        "primary": false,
+        "lead": "Kathigu-Ra",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Winkle",
+            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "108": {
+    "name": "Jenkin",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Jenkin",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Jenkin",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Jenkin",
+        "role": "DPS",
+        "members": [
+          {
+            "name": "Jenkin",
+            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "109": {
+    "name": "Casiah",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Casiah",
+        "role": "",
+        "members": [
+          {
+            "name": "Casiah",
+            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Casiah",
+        "role": "",
+        "members": [
+          {
+            "name": "Casiah",
+            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+          },
+          {
+            "name": "Mouchette",
+            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Casiah",
+        "role": "",
+        "members": [
+          {
+            "name": "Casiah",
+            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "110": {
+    "name": "Clementine",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Clementine",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Kathigu-Ra",
+            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Clementine",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Doresain",
+            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Clementine",
+        "role": "Soporte",
+        "members": [
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Tawil",
+            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "111": {
+    "name": "Liz",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Liz",
+        "role": "",
+        "members": [
+          {
+            "name": "Liz",
+            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+          },
+          {
+            "name": "Clementine",
+            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Liz",
+        "role": "",
+        "members": [
+          {
+            "name": "Liz",
+            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Liz",
+        "role": "",
+        "members": [
+          {
+            "name": "Liz",
+            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+          },
+          {
+            "name": "Pickman",
+            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "112": {
+    "name": "Horla",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Horla",
+        "role": "",
+        "members": [
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Lotan: Cetarchon",
+            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Ryker",
+            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Horla",
+        "role": "",
+        "members": [
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Horla",
+        "role": "",
+        "members": [
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Pollux",
+            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+          },
+          {
+            "name": "Castor",
+            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "113": {
+    "name": "Wanda",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Wanda",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Daffodil",
+            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Wanda",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Wanda",
+        "role": "Tanque",
+        "members": [
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Doll: Inferno",
+            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+          },
+          {
+            "name": "Horla",
+            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "116": {
+    "name": "Miryam",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Miryam",
+        "role": "",
+        "members": [
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Miryam",
+        "role": "",
+        "members": [
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Miryam",
+        "role": "",
+        "members": [
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Xu",
+            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+          },
+          {
+            "name": "Caraboo",
+            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "117": {
+    "name": "Murphy",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Murphy",
+        "role": "",
+        "members": [
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Murphy",
+        "role": "",
+        "members": [
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Murphy",
+        "role": "",
+        "members": [
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          },
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          },
+          {
+            "name": "Wanda",
+            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+          },
+          {
+            "name": "Arachne",
+            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "118": {
+    "name": "Celeste",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Celeste",
+        "role": "",
+        "members": [
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          },
+          {
+            "name": "Vortice",
+            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Caecus",
+            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Celeste",
+        "role": "",
+        "members": [
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Casiah",
+            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Celeste",
+        "role": "",
+        "members": [
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          },
+          {
+            "name": "Helot",
+            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+          },
+          {
+            "name": "Helot: Catena",
+            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+          },
+          {
+            "name": "Aigis",
+            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "119": {
+    "name": "Aurita",
+    "teams": [
+      {
+        "primary": false,
+        "lead": "Faros",
+        "role": "",
+        "members": [
+          {
+            "name": "Faros",
+            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          }
+        ]
+      },
+      {
+        "primary": false,
+        "lead": "Corposant",
+        "role": "",
+        "members": [
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Murphy",
+            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+          }
+        ]
+      },
+      {
+        "primary": false,
+        "lead": "Pontos",
+        "role": "",
+        "members": [
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-partner-lineups"
+  },
+  "120": {
+    "name": "Sanga",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Sanga",
+        "role": "",
+        "members": [
+          {
+            "name": "Sanga",
+            "image": "assets/builder-teams/sanga-BZX9yQ5w.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Salvador",
+            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Sanga",
+        "role": "",
+        "members": [
+          {
+            "name": "Sanga",
+            "image": "assets/builder-teams/sanga-BZX9yQ5w.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Sanga",
+        "role": "",
+        "members": [
+          {
+            "name": "Sanga",
+            "image": "assets/builder-teams/sanga-BZX9yQ5w.webp"
+          },
+          {
+            "name": "Alva",
+            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+          },
+          {
+            "name": "Hameln",
+            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+          },
+          {
+            "name": "Vivian",
+            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "121": {
+    "name": "Tulu",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Tulu",
+        "role": "",
+        "members": [
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tulu",
+        "role": "",
+        "members": [
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Goliath",
+            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Tulu",
+        "role": "",
+        "members": [
+          {
+            "name": "Tulu",
+            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+          },
+          {
+            "name": "Tulu: Godking",
+            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Miryam",
+            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  },
+  "122": {
+    "name": "Pontos",
+    "teams": [
+      {
+        "primary": true,
+        "lead": "Pontos",
+        "role": "",
+        "members": [
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Sorel",
+            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+          },
+          {
+            "name": "Thais",
+            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pontos",
+        "role": "",
+        "members": [
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          },
+          {
+            "name": "Corposant",
+            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+          },
+          {
+            "name": "Celeste",
+            "image": "assets/builder-teams/celeste-Czi0cCJa.webp"
+          }
+        ]
+      },
+      {
+        "primary": true,
+        "lead": "Pontos",
+        "role": "",
+        "members": [
+          {
+            "name": "Pontos",
+            "image": "assets/builder-teams/pontos-CdNcr-g3.webp"
+          },
+          {
+            "name": "Aurita",
+            "image": "assets/builder-teams/aurita-EMGrbndX.webp"
+          },
+          {
+            "name": "Saya",
+            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+          },
+          {
+            "name": "Murphy: Fauxborn",
+            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+          }
+        ]
+      }
+    ],
+    "source": "builder-recommendations"
+  }
+}
