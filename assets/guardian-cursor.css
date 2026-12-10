@@ -1,0 +1,43 @@
+/* Cursores del Manual del Guardián: ratón y otros punteros precisos. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  body {
+    cursor: url("./guardian-cursor-arrow.cur") 1 1,
+            url("./guardian-cursor-arrow.png") 1 1,
+            auto;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  [role="button"],
+  [role="tab"],
+  select,
+  label[for],
+  input[type="checkbox"],
+  input[type="radio"],
+  .filter,
+  .jump {
+    cursor: url("./guardian-cursor-hand.cur") 13 4,
+            url("./guardian-cursor-hand.png") 13 4,
+            pointer;
+  }
+
+  [aria-busy="true"],
+  .is-loading,
+  .loading {
+    cursor: url("./guardian-cursor-wait.cur") 16 16,
+            url("./guardian-cursor-wait.png") 16 16,
+            wait;
+  }
+
+  :disabled {
+    cursor: not-allowed;
+  }
+}
+@media (prefers-reduced-motion: reduce) and (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  body { cursor: auto; }
+  a[href], button:not(:disabled), summary, [role="button"], [role="tab"], select, label[for],
+  input[type="checkbox"], input[type="radio"], .filter, .jump { cursor: pointer; }
+  [aria-busy="true"], .is-loading, .loading { cursor: wait; }
+  :disabled { cursor: not-allowed; }
+}

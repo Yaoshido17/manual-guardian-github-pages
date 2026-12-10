@@ -1,0 +1,66 @@
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html.has-eldritch-cursor,
+  html.has-eldritch-cursor body,
+  html.has-eldritch-cursor body * {
+    cursor: none !important;
+  }
+
+  html.has-eldritch-cursor input:is([type="text"],[type="search"],[type="email"],[type="password"],[type="number"],[type="url"],[type="tel"],[type="date"],[type="time"]),
+  html.has-eldritch-cursor textarea,
+  html.has-eldritch-cursor [contenteditable="true"],
+  html.has-eldritch-cursor [role="textbox"] {
+    cursor: text !important;
+  }
+
+  .eldritch-cursor {
+    position: fixed;
+    inset: 0 auto auto 0;
+    z-index: 20000;
+    width: 36px;
+    height: 36px;
+    opacity: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+    transition: opacity 100ms ease-out;
+  }
+
+  .eldritch-cursor.is-visible { opacity: 1; }
+  .eldritch-cursor.is-hidden { opacity: 0 !important; }
+  .eldritch-cursor svg { display: block; width: 36px; height: 36px; overflow: visible; }
+  .eldritch-cursor__state { display: none; }
+  .eldritch-cursor[data-state="arrow"] .eldritch-cursor__arrow,
+  .eldritch-cursor[data-state="hand"] .eldritch-cursor__hand,
+  .eldritch-cursor[data-state="wait"] .eldritch-cursor__wait { display: block; }
+  .eldritch-cursor__svg { transform-origin: 50% 50%; transition: transform 120ms ease-out; }
+  .eldritch-cursor.is-pressed .eldritch-cursor__svg { transform: scale(.94); }
+  .eldritch-cursor .cursor-eye-glow { animation: eldritch-eye 2.8s ease-in-out infinite; }
+  .eldritch-cursor .cursor-tendril { transform-box: fill-box; transform-origin: center; }
+  .eldritch-cursor .cursor-tendril-a { animation: eldritch-tendril-a 4.2s ease-in-out infinite; }
+  .eldritch-cursor .cursor-tendril-b { animation: eldritch-tendril-b 5.1s ease-in-out infinite; }
+  .eldritch-cursor .cursor-mote { animation: eldritch-mote 3.4s ease-in-out infinite; }
+  .eldritch-cursor .cursor-sand { stroke-dasharray: 2 4; animation: eldritch-sand 1.4s linear infinite; }
+
+  @keyframes eldritch-eye {
+    0%, 100% { opacity: .58; }
+    50% { opacity: 1; }
+  }
+  @keyframes eldritch-tendril-a {
+    0%, 100% { transform: rotate(-1.2deg); }
+    50% { transform: rotate(1.5deg); }
+  }
+  @keyframes eldritch-tendril-b {
+    0%, 100% { transform: rotate(1.4deg); }
+    50% { transform: rotate(-1.2deg); }
+  }
+  @keyframes eldritch-mote {
+    0%, 100% { opacity: .2; transform: translateY(1px); }
+    50% { opacity: .85; transform: translateY(-2px); }
+  }
+  @keyframes eldritch-sand {
+    to { stroke-dashoffset: -12; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eldritch-cursor { display: none !important; }
+}
