@@ -41,6 +41,12 @@
   font-size: 10px;
   white-space: nowrap;
 }
+.gift-codes-expiring, .gift-codes-permanent { margin-bottom: 18px; }
+.gift-codes-expiring h3, .gift-codes-permanent h3 { margin: 0 0 10px; color: var(--gold2); font: 600 13px/1.4 var(--sans); }
+.gift-code-card--expiring { align-items: flex-start; flex-direction: column; justify-content: flex-start; gap: 9px; }
+.gift-code-countdown { color: #f1dca6; font-variant-numeric: tabular-nums; }
+.gift-code-card.is-expired { border-color: #51434a; opacity: .62; }
+.gift-code-countdown.is-expired { border-color: #76504e; color: #e6aaa3; }
 @media(max-width:800px) { .gift-codes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media(max-width:560px) {
   .gift-codes { padding-top: 16px; }
