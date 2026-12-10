@@ -1,4 +1,4 @@
-const STATIC_CACHE = "manual-guardian-shell-v29";
+const STATIC_CACHE = "manual-guardian-shell-v30";
 const IMAGE_CACHE = "manual-guardian-images-v3";
 const CONTENT_CACHE = "manual-guardian-content-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/app-icon-192.png?v=3", "./assets/app-icon-512.png?v=3", "./assets/guardian-kg.svg", "./assets/guardian-cursor.css?v=3", "./assets/eldritch-cursor.css?v=3", "./assets/gift-codes.css?v=3", "./assets/update-emoji.png", "./assets/eldritch-cursor.js?v=6", "./assets/guardian-cursor-arrow.cur", "./assets/guardian-cursor-arrow.png", "./assets/guardian-cursor-hand.cur", "./assets/guardian-cursor-hand.png", "./assets/guardian-cursor-wait.cur", "./assets/guardian-cursor-wait.png"];
