@@ -1,5 +1,6 @@
 (() => {
   const sections = [
+    { id: "mecanicas-pactos", label: "Pactos" },
     { id: "24", label: "Oraciones" },
     { id: "25", label: "Lista de estados" },
     { id: "26", label: "Atributos base y avanzados" },
