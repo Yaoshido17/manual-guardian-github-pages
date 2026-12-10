@@ -1,0 +1,53 @@
+.gift-codes { padding: 24px 0 6px; }
+.gift-codes-panel {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: linear-gradient(145deg, var(--surface), #191a20);
+}
+.gift-codes-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.gift-codes-heading h2 { margin: 0; font-size: 25px; }
+.gift-codes-heading p { margin: 0; color: var(--muted); font-size: 12px; }
+.gift-codes-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.gift-code-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 13px 14px;
+  border: 1px solid #45414a;
+  border-radius: 8px;
+  background: rgba(255,255,255,.025);
+}
+.gift-code-card code {
+  color: var(--gold2);
+  font: 700 13px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .035em;
+  overflow-wrap: anywhere;
+}
+.gift-code-validity {
+  flex: none;
+  padding: 4px 8px;
+  border: 1px solid #65563a;
+  border-radius: 999px;
+  color: #d8d0bb;
+  font-size: 10px;
+  white-space: nowrap;
+}
+body.category-page .gift-codes { display: none; }
+@media(max-width:800px) { .gift-codes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media(max-width:560px) {
+  .gift-codes { padding-top: 16px; }
+  .gift-codes-panel { padding: 14px; }
+  .gift-codes-heading { align-items: start; flex-direction: column; }
+  .gift-codes-heading h2 { font-size: 22px; }
+  .gift-codes-grid { grid-template-columns: 1fr; gap: 8px; }
+  .gift-code-card { padding: 12px; }
+}

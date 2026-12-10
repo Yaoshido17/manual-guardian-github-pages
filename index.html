@@ -6,6 +6,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="./assets/guardian-cursor.css?v=3">
 <link rel="stylesheet" href="./assets/eldritch-cursor.css?v=3">
+<link rel="stylesheet" href="./assets/gift-codes.css?v=1">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/app-icon-192.png?v=3">
 <link rel="apple-touch-icon" href="assets/app-icon-180.png?v=3">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Manual Guardián"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -55,9 +56,9 @@
 #suggested-videos-widget .sv-brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px;color:#f2d78f}
 #suggested-videos-widget .sv-youtube{width:24px;height:18px;border-radius:5px;background:#b8323d;color:white;display:grid;place-items:center;font-size:10px}
 #suggested-videos-widget .sv-close{width:36px;height:36px;border:1px solid #4a4850;border-radius:50%;background:#21222a;color:#eee;font-size:20px;cursor:pointer}
-#suggested-videos-widget .sv-tabs{display:flex;gap:6px;padding:10px 12px;overflow:auto;scrollbar-width:thin}
-#suggested-videos-widget .sv-tab{white-space:nowrap;border:1px solid #46444c;border-radius:999px;background:#22232b;color:#d1ced5;padding:8px 11px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer}
-#suggested-videos-widget .sv-tab[aria-selected="true"]{border-color:#a98543;background:#352b1e;color:#f2d78f}
+#suggested-videos-widget .sv-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 12px}
+#suggested-videos-widget .sv-tab{width:100%;min-height:36px;white-space:nowrap;border:1px solid #46444c;border-radius:999px;background:#22232b;color:#d1ced5;padding:8px 9px;font-family:inherit;font-size:12px;font-weight:600;text-align:center;cursor:pointer}
+#suggested-videos-widget .sv-tab[aria-selected="true"]{border-color:#c4a15a;background:linear-gradient(145deg,#3b3325,#30291f);color:#f5dda0;box-shadow:inset 0 0 0 1px rgba(217,184,102,.16)}
 #suggested-videos-widget .sv-content{overflow:auto;overscroll-behavior:contain;padding:4px 13px 14px;min-height:120px}
 #suggested-videos-widget .sv-empty{border:1px dashed #4a4750;border-radius:10px;padding:17px 14px;color:#c4c0c8;font-size:13px;line-height:1.5;background:#20212a}
 #suggested-videos-widget .sv-empty strong{display:block;color:#f0d89e;margin-bottom:5px}
@@ -218,7 +219,7 @@
 <script src="./assets/mechanics-gallery.js?v=4" defer></script>
 <script src="./assets/pact-gallery.js?v=1" defer></script>
 <script src="./assets/wave-tier-gallery.js?v=1" defer></script>
-<script src="./assets/eldritch-cursor.js?v=5" defer></script>
+<script src="./assets/eldritch-cursor.js?v=6" defer></script>
 
 <style>
 .search-area{position:relative;z-index:45;width:min(390px,100%)}.search-area .search-box{width:100%}.direct-search-results[hidden]{display:none}.direct-search-results{position:absolute;top:calc(100% + 8px);right:0;z-index:100;width:min(540px,calc(100vw - 30px));max-height:min(68vh,580px);overflow:auto;padding:8px;border:1px solid var(--line);border-radius:10px;background:rgba(25,26,32,.98);box-shadow:0 18px 48px rgba(0,0,0,.5);backdrop-filter:blur(14px)}.direct-search-heading{margin:5px 8px 8px;color:var(--gold2);font:600 9px var(--sans);letter-spacing:.14em;text-transform:uppercase}.direct-search-card{padding:8px;border-bottom:1px solid rgba(255,255,255,.07)}.direct-search-card:last-child{border-bottom:0}.direct-search-main{display:flex;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:8px;border:0;border-radius:7px;background:transparent;color:var(--ink);text-align:left;cursor:pointer}.direct-search-main:hover,.direct-search-main:focus-visible{outline:none;background:rgba(255,255,255,.055)}.direct-search-kind{color:var(--gold2);font:600 9px var(--sans);letter-spacing:.1em;text-transform:uppercase}.direct-search-title{font:500 17px var(--serif)}.direct-search-excerpt{display:-webkit-box;overflow:hidden;color:var(--muted);font-size:11px;line-height:1.5;-webkit-box-orient:vertical;-webkit-line-clamp:2}.direct-search-actions{display:flex;flex-wrap:wrap;gap:6px;margin:5px 8px 2px}.direct-search-action{padding:6px 9px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.025);color:var(--ink);font:500 10px var(--sans);cursor:pointer}.direct-search-action:hover,.direct-search-action:focus-visible{border-color:#806b43;color:var(--gold2);outline:none}.direct-search-facts{display:grid;gap:3px;margin:7px 8px 3px;padding:8px 10px;border-left:2px solid #806b43;background:rgba(217,184,102,.045)}.direct-search-facts p{margin:0;color:var(--muted);font-size:10px;line-height:1.5}.direct-search-facts strong{color:var(--gold2)}.direct-search-empty,.direct-search-loading{margin:10px 8px 12px;color:var(--muted);font-size:12px}.direct-search-highlight{outline:1px solid rgba(217,184,102,.65);outline-offset:5px;border-radius:4px;transition:outline-color .2s}.search-box:has(#search[aria-expanded="true"]){border-color:var(--gold)}body:not(.category-page) .search-box{display:flex}@media(max-width:600px){.search-area{width:100%}.direct-search-results{left:0;right:0;width:100%;max-height:60vh}}
@@ -248,7 +249,8 @@
 <body>
 <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">&#10022;</span>Manual del Guardián</a><div class="top-actions"><button class="install-app" id="install-app" type="button">Instalar app</button><a class="top-link" href="#biblioteca">Ir a la biblioteca &#8595;</a></div></div></header>
 <section class="hero" id="inicio"><div class="wrap hero-copy"><div class="eyebrow">Morimens · guía de la comunidad</div><h1>Manual del<br><em>Guardián.</em></h1><p class="lead">El manual de Morimens en una sola página: análisis de despertadores, ruedas del destino, olas, equipos y sistemas de juego. Busca un tema o abre una sección para explorar sus tablas, notas e ilustraciones.</p><a class="hero-manual-two" href="https://yaoshido17.github.io/manual-guardian-2/" target="_blank" rel="noopener noreferrer">Conoce el Manual del Guardián 2 <span aria-hidden="true">↗</span></a><div class="version-notice" role="note"><strong>Sitio actualizado:</strong> 9 de diciembre de 2026 <span aria-hidden="true">·</span> <strong>Documento fuente:</strong> V2.6.2</div><div class="disclaimer">Las clasificaciones y recomendaciones pueden cambiar con futuros ajustes de personajes y del juego. Consulta la fecha y versión de cada sección para entender su contexto.</div></div></section>
-<main class="wrap"><section class="contents" id="biblioteca"><div class="row-title"><div><div class="eyebrow">Guía completa</div><h2>Explora el manual</h2><p class="subtle">El contenido del Word está organizado por temas y secciones plegables.</p></div><div class="search-area"><label class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Buscar personaje, equipo, habilidad o pasiva…" aria-label="Buscar en todo el manual" aria-controls="direct-search-results" aria-expanded="false"></label><div id="direct-search-results" class="direct-search-results" role="region" aria-live="polite" hidden></div></div>
+<main class="wrap"><section class="gift-codes" aria-labelledby="gift-codes-title"><div class="gift-codes-panel"><div class="gift-codes-heading"><div><div class="eyebrow">Morimens · códigos</div><h2 id="gift-codes-title">Códigos de regalo</h2></div></div><div class="gift-codes-grid"><article class="gift-code-card"><code>HVGX-HLDX-QKKN</code><span class="gift-code-validity">No expira</span></article><article class="gift-code-card"><code>QKBQ-SSDG-JZYU</code><span class="gift-code-validity">No expira</span></article><article class="gift-code-card"><code>Catsgift</code><span class="gift-code-validity">No expira</span></article><article class="gift-code-card"><code>Dc5000</code><span class="gift-code-validity">No expira</span></article><article class="gift-code-card"><code>Silverkey</code><span class="gift-code-validity">No expira</span></article><article class="gift-code-card"><code>YouSavedMorimens</code><span class="gift-code-validity">No expira</span></article></div></div></section>
+<section class="contents" id="biblioteca"><div class="row-title"><div><div class="eyebrow">Guía completa</div><h2>Explora el manual</h2><p class="subtle">El contenido del Word está organizado por temas y secciones plegables.</p></div><div class="search-area"><label class="search-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Buscar personaje, equipo, habilidad o pasiva…" aria-label="Buscar en todo el manual" aria-controls="direct-search-results" aria-expanded="false"></label><div id="direct-search-results" class="direct-search-results" role="region" aria-live="polite" hidden></div></div>
 <div class="filters" role="group" aria-label="Filtrar secciones"><button class="filter favorites-toggle" id="favorites-toggle" type="button" aria-pressed="false">☆ Mostrar favoritos</button><button class="filter" data-filter="todos" aria-pressed="true">Categorías</button><button class="filter" data-filter="personajes" aria-pressed="false">Personajes</button><button class="filter" data-filter="ruedas" aria-pressed="false">Ruedas</button><button class="filter" data-filter="mecanicas" aria-pressed="false">Pactos y mecánicas</button><button class="filter" data-filter="modos" aria-pressed="false">Modos de juego</button><button class="filter" data-filter="extra" aria-pressed="false">Información extra</button><button class="filter" data-filter="favoritos" aria-pressed="false">Favoritos</button></div><div class="realm-tabs" id="realm-tabs" role="group" aria-label="Filtrar personajes por reino" hidden><button type="button" data-realm="todos" aria-pressed="true">Introducción</button><button type="button" data-realm="chaos" aria-pressed="false"><span class="realm-chaos">Caos</span></button><button type="button" data-realm="aequor" aria-pressed="false"><span class="realm-aequor">Aequor</span></button><button type="button" data-realm="caro" aria-pressed="false"><span class="realm-caro">Caro</span></button><button type="button" data-realm="ultra" aria-pressed="false"><span class="realm-ultra">Ultra</span></button></div><div class="jump-grid"><a class="jump" href="#cat-tier"><span>Personajes</span><small>Índices y guías individuales</small></a><a class="jump" href="#cat-ruedas"><span>Ruedas</span><small>Glosario y catálogos</small></a><a class="jump" href="#cat-mecanicas"><span>Pactos y mecánicas</span><small>Posses, estados y atributos</small></a><a class="jump" href="#cat-olas"><span>Modos de juego</span><small>Olas actuales y análisis</small></a><a class="jump" href="#cat-equipos"><span>Información extra</span><small>Equipos y recursos</small></a><a class="jump community-ranking-jump" href="#cat-favoritos"><span>Favoritos de la comunidad</span><small>Ranking y votaciones</small></a></div>
 <div class="presentation-divider" aria-hidden="true"></div>
 <section class="entry presentation-entry" data-category="personajes" data-index="1" data-search="Presentación del manual Bienvenidos a la guía de Morimens OctekG Este sitio basado en el documento original alternativa de consulta unidades habilidades roles fortalezas debilidades recomendaciones mecánicas Posse equipos inversiones">
@@ -507,11 +509,11 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
   <section class="sv-panel" id="sv-panel" aria-label="Videos sugeridos" hidden>
     <div class="sv-head"><div class="sv-brand"><span class="sv-youtube" aria-hidden="true">▶</span><span>Videos sugeridos</span></div><button class="sv-close" type="button" aria-label="Cerrar videos" data-sv-close>×</button></div>
     <div class="sv-tabs" role="tablist" aria-label="Categorías de videos">
-      <button class="sv-tab" type="button" role="tab" aria-selected="true" data-sv-tab="guias">Guías</button>
+      <button class="sv-tab" type="button" role="tab" aria-selected="true" data-sv-tab="guias" aria-controls="sv-content">Guías de personajes</button>
       
-      <button class="sv-tab" type="button" role="tab" aria-selected="false" data-sv-tab="novedades">Novedades</button>
+      <button class="sv-tab" type="button" role="tab" aria-selected="false" data-sv-tab="novedades" aria-controls="sv-content">Novedades y otros</button>
     </div>
-    <div class="sv-content" role="tabpanel" aria-live="polite" data-sv-content>
+    <div class="sv-content" id="sv-content" role="tabpanel" aria-live="polite" data-sv-content>
       <div class="sv-empty"><strong>Guías de personajes</strong>Aquí aparecerán los videos sugeridos para esta categoría.</div>
     </div>
   </section>
@@ -527,20 +529,15 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
   const tabs=[...root.querySelectorAll('[data-sv-tab]')];
   const content=root.querySelector('[data-sv-content]');
   const videos={
-    guias:{title:'Guías del canal OctekG',items:[
+    guias:{title:'Guías de personajes del canal OctekG',items:[
       {title:'Guía Morimens - Guía Tulu Godking',id:'lvBQre_S808',meta:'3 dic 2026 · Guía de personaje'},
-      {title:'Los 4 modos de Morimens que no debes ignorar - Guía',id:'KJcdTbhzSbs',meta:'2 dic 2026 · Modos de juego'},
-      {title:'En qué gastar tus 300 tiradas en Morimens? Guía para no desperdiciarlas.',id:'r5Iu8HJqBxw',meta:'29 nov 2026 · Recursos y tiradas'},
-      {title:'Habilidades Tulu Godking - Morimens',id:'KWr8YzmhrbQ',meta:'20 nov 2026 · Habilidades de personaje'},
       {title:'Guía Morimens: Guía Goliath',id:'GIkH-YhV1lQ',meta:'4 nov 2026 · Guía de personaje'},
       {title:'Guía Morimens: Vivian',id:'7NtPox6ZqtY',meta:'25 oct 2026 · Guía de personaje'},
-      {title:'Habilidades Vivian - Morimens V2.6.2',id:'uoaZ4w4SlJU',meta:'Habilidades y pasivas'},
       {title:'Guía Morimens: Ogier: Oathbound',id:'IopNNjvS2Yw',meta:'Guía de personaje'},
       {title:'Guía Morimens: Faint',id:'4M6361d9BU4',meta:'Guía de personaje'},
       {title:'Guía Morimens: Caraboo',id:'c2DlAmqqQXM',meta:'Guía de personaje'}
     ]},
-    novedades:{title:'Videos recientes del canal OctekG',items:[
-      {title:'Guía Morimens - Guía Tulu Godking',id:'lvBQre_S808',meta:'3 dic 2026 · Guía de personaje'},
+    novedades:{title:'Novedades y otros videos del canal OctekG',items:[
       {title:'Los 4 modos de Morimens que no debes ignorar - Guía',id:'KJcdTbhzSbs',meta:'2 dic 2026 · Modos de juego'},
       {title:'En qué gastar tus 300 tiradas en Morimens? Guía para no desperdiciarlas.',id:'r5Iu8HJqBxw',meta:'29 nov 2026 · Recursos y tiradas'},
       {title:'Morimens ┊3er Aniversario - Avance de la versión 2.7.0 – Parte III',id:'yE5jCkOf3x8',meta:'26 nov 2026 · Aniversario y versión 2.7.0'},
@@ -548,7 +545,8 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
       {title:'Morimens┊3er Aniversario - Avances de la versión 2.7.0 – Parte I',id:'-iF03LFcVpY',meta:'25 nov 2026 · Aniversario y versión 2.7.0'},
       {title:'Dia 10 Últimos equipos con ruleta - Morimens',id:'EeU2F9EDE0A',meta:'24 nov 2026 · Equipos con ruleta'},
       {title:'Dia 9 equipos con ruleta - Morimens',id:'HNrIJjpkfAQ',meta:'21 nov 2026 · Equipos con ruleta'},
-      {title:'Habilidades Tulu Godking - Morimens',id:'KWr8YzmhrbQ',meta:'20 nov 2026 · Habilidades de personaje'}
+      {title:'Habilidades Tulu Godking - Morimens',id:'KWr8YzmhrbQ',meta:'20 nov 2026 · Habilidades de personaje'},
+      {title:'Habilidades Vivian - Morimens V2.6.2',id:'uoaZ4w4SlJU',meta:'Habilidades y pasivas'}
     ]}
   };
   function setOpen(value){panel.hidden=!value;open.hidden=value;open.setAttribute('aria-expanded',String(value));if(value)close.focus();else open.focus()}

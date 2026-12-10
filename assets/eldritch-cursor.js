@@ -23,7 +23,13 @@
     const hotspot = hotspots[currentState];
     cursor.style.transform = "translate3d(" + Math.round(pointerX - hotspot[0]) + "px," + Math.round(pointerY - hotspot[1]) + "px,0)";
   }
+  function syncLayer(target) {
+    const dialog = target instanceof Element ? target.closest("dialog[open]") : null;
+    const destination = dialog || document.body;
+    if (cursor.parentElement !== destination) destination.appendChild(cursor);
+  }
   function setState(target) {
+    syncLayer(target);
     if (target.closest(editable)) {
       cursor.classList.add("is-hidden");
       return;
@@ -39,6 +45,12 @@
   document.body.appendChild(cursor);
   document.documentElement.classList.add("has-eldritch-cursor");
 
+  const dialogObserver = new MutationObserver(() => {
+    const openDialogs = document.querySelectorAll("dialog[open]");
+    const destination = openDialogs[openDialogs.length - 1] || document.body;
+    if (cursor.parentElement !== destination) destination.appendChild(cursor);
+  });
+  dialogObserver.observe(document.body, { attributes: true, attributeFilter: ["open"], subtree: true });
   document.addEventListener("pointermove", event => {
     if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
     pointerX = event.clientX;
