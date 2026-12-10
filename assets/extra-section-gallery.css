@@ -1,0 +1,34 @@
+.beginner-teams-gallery,.silver-prime-gallery{display:grid;gap:15px}
+.beginner-teams-intro,.silver-prime-intro{padding:13px 16px;border:1px solid rgba(217,184,102,.26);border-left:3px solid #b89b5d;border-radius:8px;background:linear-gradient(115deg,rgba(217,184,102,.07),rgba(255,255,255,.015))}
+.beginner-teams-intro>:first-child,.silver-prime-intro>:first-child{margin-top:0}
+.beginner-teams-intro>:last-child,.silver-prime-intro>:last-child{margin-bottom:0}
+.beginner-teams-heading,.silver-prime-toolbar__heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.beginner-teams-heading>div{display:grid;gap:2px}
+.beginner-teams-heading span,.silver-prime-toolbar__heading>span{color:var(--gold2,#f0dca8);font:700 9px var(--sans,Arial,sans-serif);letter-spacing:.13em;text-transform:uppercase}
+.beginner-teams-heading h3{margin:0;color:var(--ink,#f0eee9);font:500 21px/1.25 var(--serif,Georgia,serif)}
+.beginner-teams-heading small,.silver-prime-toolbar__heading small{color:var(--muted,#aaa8b1);font:500 10px var(--sans,Arial,sans-serif)}
+.beginner-teams-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:12px;align-items:stretch}
+.beginner-team-card{min-width:0;overflow:hidden;border:1px solid var(--line,#383943);border-radius:9px;background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012))}
+.beginner-team-card__heading{display:flex;align-items:center;gap:8px;padding:9px 11px;border-bottom:1px solid var(--line,#383943);color:var(--ink,#f0eee9);font:600 12px var(--sans,Arial,sans-serif)}
+.beginner-team-card__heading span{display:grid;place-items:center;width:22px;height:22px;border:1px solid #65563a;border-radius:50%;color:var(--gold2,#f0dca8);font-size:9px}
+.beginner-team-card__media{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:7px;align-items:center;padding:10px}
+.beginner-team-card__media img.manual-image{width:100%;height:185px;max-width:100%;max-height:230px;margin:0;padding:4px;border:1px solid rgba(255,255,255,.09);border-radius:6px;background:#14151b;object-fit:contain}
+.beginner-team-card--single .beginner-team-card__media{display:flex;justify-content:center}
+.beginner-team-card--single .beginner-team-card__media img.manual-image{width:auto;max-width:100%;height:auto;max-height:250px}
+.silver-prime-toolbar{position:sticky;top:74px;z-index:8;display:grid;gap:10px;padding:12px;border:1px solid var(--line,#383943);border-radius:10px;background:rgba(25,26,32,.96);box-shadow:0 8px 24px rgba(0,0,0,.22);backdrop-filter:blur(12px)}
+.silver-prime-toolbar__heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.silver-prime-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:7px}
+.silver-prime-filter{min-height:38px;padding:7px 10px;border:1px solid var(--line,#383943);border-radius:8px;background:#1d1e25;color:var(--ink,#f0eee9);font:600 11px/1.35 var(--sans,Arial,sans-serif);cursor:pointer;transition:background .16s ease,border-color .16s ease}
+.silver-prime-filter:hover,.silver-prime-filter:focus-visible{border-color:var(--gold,#c5a55f);background:rgba(217,184,102,.09);outline:none}
+.silver-prime-filter[aria-pressed=true]{border-color:var(--gold,#c5a55f);background:linear-gradient(135deg,rgba(217,184,102,.18),rgba(217,184,102,.07));color:var(--gold2,#f0dca8)}
+.silver-prime-panel{min-width:0;padding:16px;border:1px solid var(--line,#383943);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.025),rgba(255,255,255,.008))}
+.silver-prime-panel[hidden]{display:none!important}
+.silver-prime-panel__heading{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line,#383943)}
+.silver-prime-panel__heading span{color:var(--gold2,#f0dca8);font:700 9px var(--sans,Arial,sans-serif);letter-spacing:.13em;text-transform:uppercase}
+.silver-prime-panel__heading h3{margin:0;color:var(--ink,#f0eee9);font:500 21px/1.25 var(--serif,Georgia,serif)}
+.silver-prime-panel__title-media{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.silver-prime-panel__title-media img.manual-image{width:auto;max-width:min(100%,360px);max-height:230px;margin:0;object-fit:contain}
+.silver-prime-panel>p{margin-block:10px}
+.silver-prime-panel .image-frame{margin:12px auto}
+.silver-prime-panel .image-frame .manual-image{max-height:280px;max-width:100%}
+@media(max-width:600px){.beginner-teams-intro,.silver-prime-intro{padding:12px}.beginner-teams-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px}.beginner-team-card__media img.manual-image{height:160px}.silver-prime-toolbar{top:64px;padding:10px}.silver-prime-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.silver-prime-filter{padding:6px}.silver-prime-panel{padding:12px}.silver-prime-panel__heading h3,.beginner-teams-heading h3{font-size:19px}}
