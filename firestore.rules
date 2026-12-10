@@ -7,7 +7,7 @@ service cloud.firestore {
         && request.query.limit <= 50;
       allow create: if request.auth != null
         && request.auth.token.firebase.sign_in_provider == 'anonymous'
-        && request.resource.data.keys().hasOnly(['name', 'text', 'status', 'authorId', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['name', 'text', 'status', 'authorId', 'createdAt', 'parentId'])
         && request.resource.data.keys().hasAll(['name', 'text', 'status', 'authorId', 'createdAt'])
         && request.resource.data.name is string
         && request.resource.data.name.size() >= 2
@@ -17,7 +17,13 @@ service cloud.firestore {
         && request.resource.data.text.size() <= 500
         && request.resource.data.status == 'pending'
         && request.resource.data.authorId == request.auth.uid
-        && request.resource.data.createdAt == request.time;
+        && request.resource.data.createdAt == request.time
+        && (!request.resource.data.keys().hasAny(['parentId'])
+          || (request.resource.data.parentId is string
+            && request.resource.data.parentId.size() <= 128
+            && exists(/databases/$(database)/documents/comments/$(request.resource.data.parentId))
+            && get(/databases/$(database)/documents/comments/$(request.resource.data.parentId)).data.status == 'approved'
+            && !get(/databases/$(database)/documents/comments/$(request.resource.data.parentId)).data.keys().hasAny(['parentId'])));
       allow update, delete: if false;
     }
 
