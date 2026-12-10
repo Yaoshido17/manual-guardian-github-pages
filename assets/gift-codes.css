@@ -41,7 +41,6 @@
   font-size: 10px;
   white-space: nowrap;
 }
-body.category-page .gift-codes { display: none; }
 @media(max-width:800px) { .gift-codes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media(max-width:560px) {
   .gift-codes { padding-top: 16px; }
