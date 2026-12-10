@@ -70,6 +70,7 @@
           body.innerHTML = await response.text();
           if (entry.dataset.category === "mecanicas") window.initMechanicsContentGallery?.(entry);
           if (entry.dataset.index === "19") window.initWaveTierGallery?.(entry);
+          if (entry.dataset.index === "20" || entry.dataset.index === "21") window.initCurrentWavesGallery?.(entry);
           body.querySelectorAll("img").forEach(image => {
             image.loading = "lazy";
             image.decoding = "async";
