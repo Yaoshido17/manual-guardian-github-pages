@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./wheel-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-wheels.json?v=14", scriptUrl);
+  const dataUrl = new URL("./data/manual-wheels.json?v=15", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const tierOrder = { SSR: 0, SR: 1, R: 2, N: 3, Especial: 3 };
   const realmOrder = { Caos: 0, Aequor: 1, Caro: 2, Ultra: 3, "": 4 };
@@ -13,6 +13,23 @@
   ];
   const statText = wheel => [wheel.stat || "Atributo principal", wheel.range || wheel.value].filter(Boolean).join(" · ");
 
+  function splitWheelDescription(description) {
+    const text = String(description || "").trim().replace(/^Efecto único de equipo:\s*/i, "");
+    const nonStacking = /no\s+se\s+(?:acumula(?:n)?|puede(?:n)?\s+acumular)|no\s+pueden\s+acumularse/i.exec(text);
+    if (!nonStacking) return { effect: "", information: text };
+
+    const afterMarker = nonStacking.index + nonStacking[0].length;
+    const sentenceEnd = /[.!?]["'’”\)\]]*(?=\s|$)/.exec(text.slice(afterMarker));
+    const paragraphEnd = text.indexOf("\n", afterMarker);
+    const effectEnd = sentenceEnd
+      ? afterMarker + sentenceEnd.index + sentenceEnd[0].length
+      : paragraphEnd >= 0 ? paragraphEnd : text.length;
+    return {
+      effect: text.slice(0, effectEnd).trim(),
+      information: text.slice(effectEnd).replace(/^[\s.;:]+/, "").trim()
+    };
+  }
+
   window.initWheelGallery = async root => {
     if (!root || root.dataset.galleryReady === "true" || root.dataset.galleryLoading === "true") return;
     root.dataset.galleryLoading = "true";
@@ -21,7 +38,7 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       const wheels = data.wheels || [];
-      root.innerHTML = '<p class="wheel-gallery__intro">Consulta las ruedas del Constructor de equipos del Manual del Guardián II. Filtra por reino o atributo y abre una tarjeta para ver su efecto único y el resto de la información.</p>' +
+      root.innerHTML = '<p class="wheel-gallery__intro">Consulta las ruedas del Constructor de equipos del Manual del Guardián II. Filtra por reino o atributo y abre una tarjeta para ver la información y, cuando exista, el efecto único.</p>' +
         '<div class="wheel-gallery__realms" role="group" aria-label="Filtrar ruedas por reino" data-wheel-realms></div>' +
         '<div class="wheel-gallery__toolbar"><label class="wheel-gallery__control">Buscar rueda<input type="search" data-wheel-search placeholder="Escribe un nombre o atributo…" autocomplete="off"></label>' +
         '<label class="wheel-gallery__control">Rareza<select data-wheel-tier><option value="">Todas</option></select></label></div>' +
@@ -145,15 +162,7 @@
         root.querySelector("[data-wheel-dialog-tier]").textContent = wheel.tier;
         root.querySelector("[data-wheel-dialog-type]").textContent = statText(wheel);
 
-        const description = String(wheel.description || "").trim();
-        const uniquePrefix = /^Efecto único de equipo:\s*/i;
-        let effect = "";
-        let information = description;
-        if (uniquePrefix.test(description)) {
-          const lines = description.replace(uniquePrefix, "").split(/\r?\n/);
-          effect = (lines.shift() || "").trim();
-          information = lines.join("\n").trim();
-        }
+        const { effect, information } = splitWheelDescription(wheel.description);
         uniqueText.textContent = effect;
         uniqueSection.hidden = !effect;
         infoText.textContent = information;

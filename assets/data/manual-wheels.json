@@ -11,7 +11,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C01-CST1iG6s.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: Siempre que se juega una de las cartas del portador, hay un 30 / 40 / 50 / 60% de probabilidad de devolverla a la mano desde la pila de descarte. Este efecto se activa solo una vez por turno.",
+      "description": "Siempre que se juega una de las cartas del portador, hay un 30 / 40 / 50 / 60% de probabilidad de devolverla a la mano desde la pila de descarte. Este efecto se activa solo una vez por turno.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -24,7 +24,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C02-DdfAt6Cr.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: Recuperación de PS +13 / 17 / 21 / 25% de la carta de comando del portador.\nAntes que el portador use Exaltación, concede a todos los demás Despertadores 5 / 6 / 7 / 8 Aliemus. Si los Despertados tienen vulnerabilidad, Aliemus concedido se duplica.",
+      "description": "Recuperación de PS +13 / 17 / 21 / 25% de la carta de comando del portador.\nAntes que el portador use Exaltación, concede a todos los demás Despertadores 5 / 6 / 7 / 8 Aliemus. Si los Despertados tienen vulnerabilidad, Aliemus concedido se duplica.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -37,7 +37,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C02EX-CnB6axfJ.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: Veneno infligido, Generación de Aliemus y recuperación de PS cada uno +4 / 6 / 8 / 10%. Después de la Exaltación, obtienen Aliemus equivalente al 11 / 14 / 17 / 20% del Aliemus consumido por esa Exaltación. (Los bonos de generación de Aliemus, como esta Rueda, pueden afectar esta cantidad.)",
+      "description": "Veneno infligido, Generación de Aliemus y recuperación de PS cada uno +4 / 6 / 8 / 10%. Después de la Exaltación, obtienen Aliemus equivalente al 11 / 14 / 17 / 20% del Aliemus consumido por esa Exaltación. (Los bonos de generación de Aliemus, como esta Rueda, pueden afectar esta cantidad.)",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -50,7 +50,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C03-s7tOm9Zm.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Generación de escudos de la Exaltación del portador +13 / 17 / 21 / 25%.\nDespués de que el portador use Exaltación, obtiene poder temporal igual al 13 / 17 / 21 / 25% de la DEF del portador. Si se tiene Frágil antes de que se lanzara la Exaltación, el Poder ganado de esta manera se duplica.",
+      "description": "Generación de escudos de la Exaltación del portador +13 / 17 / 21 / 25%.\nDespués de que el portador use Exaltación, obtiene poder temporal igual al 13 / 17 / 21 / 25% de la DEF del portador. Si se tiene Frágil antes de que se lanzara la Exaltación, el Poder ganado de esta manera se duplica.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -63,7 +63,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C04-uxErV0FM.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: El daño base de La Exaltación y \"Golpe\" del portador aumenta 26 / 34 / 42 / 50%.\nSiempre que se juegue uno de sus \"Golpes\", la Probabilidad crítica del portador +5% este turno. Este efecto se acumula hasta 3 veces, y cuando las acumulaciones llegan a 3, el Daño crítico del portador +15% este turno.",
+      "description": "El daño base de La Exaltación y \"Golpe\" del portador aumenta 26 / 34 / 42 / 50%.\nSiempre que se juegue uno de sus \"Golpes\", la Probabilidad crítica del portador +5% este turno. Este efecto se acumula hasta 3 veces, y cuando las acumulaciones llegan a 3, el Daño crítico del portador +15% este turno.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -76,7 +76,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C05-D1QnaRhj.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Al inicio de la batalla, la Probabilidad crítica de las Cartas Comando del portador +4% por cada Reliquia adquirida.\nDespués de que el portador use Exaltación, tira un dado de 4 caras; gana +X% de Daño crítico temporal & X de Aliemus, donde X es 3 / 5 / 6 / 8 veces el resultado. Si el resultado es 4 o superior, otorga también a otros Despertados la mitad de este efecto.",
+      "description": "Al inicio de la batalla, la Probabilidad crítica de las Cartas Comando del portador +4% por cada Reliquia adquirida.\nDespués de que el portador use Exaltación, tira un dado de 4 caras; gana +X% de Daño crítico temporal & X de Aliemus, donde X es 3 / 5 / 6 / 8 veces el resultado. Si el resultado es 4 o superior, otorga también a otros Despertados la mitad de este efecto.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -89,7 +89,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C06-8CplzON-.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: El daño base de la Exaltación del portador +60%.\nAl comienzo de la investigación, el portador obtiene \"Persona Erudita\". Después de que el portador use Exaltación, cambia entre Erudito y Bufón.\nErudito: El portador gana 11 / 14 / 17 / 20 de Aliemus al final de cada turno.\nBufón: La Probabilidad crítica del portador & Daño crítico +4 / 5 / 6 / 7% al final de cada turno.",
+      "description": "El daño base de la Exaltación del portador +60%.\nAl comienzo de la investigación, el portador obtiene \"Persona Erudita\". Después de que el portador use Exaltación, cambia entre Erudito y Bufón.\nErudito: El portador gana 11 / 14 / 17 / 20 de Aliemus al final de cada turno.\nBufón: La Probabilidad crítica del portador & Daño crítico +4 / 5 / 6 / 7% al final de cada turno.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -102,7 +102,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C07-cxkcemz1.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: Generación de escudos del portador +11 / 14 / 17 / 20%. Al inicio del turno, se recupera el 35 / 40 / 45 / 50% del escudo intacto, hasta el 11 / 14 / 17 / 20% del PS máximo.",
+      "description": "Generación de escudos del portador +11 / 14 / 17 / 20%. Al inicio del turno, se recupera el 35 / 40 / 45 / 50% del escudo intacto, hasta el 11 / 14 / 17 / 20% del PS máximo.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -115,7 +115,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C08-BeQe3etU.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Veneno infligido del portador +13 / 17 / 21 / 25%.\nComo parte de la Exaltación del portador, primero inflige Veneno igual al 15 / 20 / 25 / 30% del ATQ del portador a todos los enemigos; luego resuelve los efectos de la Exaltación.\nSiempre que se desata Pose, el portador gana 5 / 6 / 7 / 8 de Aliemus.",
+      "description": "Veneno infligido del portador +13 / 17 / 21 / 25%.\nComo parte de la Exaltación del portador, primero inflige Veneno igual al 15 / 20 / 25 / 30% del ATQ del portador a todos los enemigos; luego resuelve los efectos de la Exaltación.\nSiempre que se desata Pose, el portador gana 5 / 6 / 7 / 8 de Aliemus.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -128,7 +128,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C09-BSJYBiCS.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Generación de Contraataque del portador +13 / 17 / 21 / 25%. Siempre que un enemigo inflige Daño activo o Daño de tentáculo, obtiene Poder temporal igual al 7 / 8 / 9 / 10% del ATQ del portador por cada golpe. Después de que el portador use Exaltación, obtiene Contraataque igual al 9 / 13 / 16 / 20% del ATQ del portador.",
+      "description": "Generación de Contraataque del portador +13 / 17 / 21 / 25%. Siempre que un enemigo inflige Daño activo o Daño de tentáculo, obtiene Poder temporal igual al 7 / 8 / 9 / 10% del ATQ del portador por cada golpe. Después de que el portador use Exaltación, obtiene Contraataque igual al 9 / 13 / 16 / 20% del ATQ del portador.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -141,7 +141,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C10-CwpUqdp3.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: Veneno infligido y generación de escudos del portador +9 / 11 / 13 / 15%, y Probabilidad crítica & Daño crítico del \"Golpe\" del portador +20 / 25 / 30 / 35%. La primera vez que se juega uno de sus \"Golpes\" en cada turno, obtienes un escudo equivalente al 4 / 5 / 6 / 7% del PS máximo.",
+      "description": "Veneno infligido y generación de escudos del portador +9 / 11 / 13 / 15%, y Probabilidad crítica & Daño crítico del \"Golpe\" del portador +20 / 25 / 30 / 35%. La primera vez que se juega uno de sus \"Golpes\" en cada turno, obtienes un escudo equivalente al 4 / 5 / 6 / 7% del PS máximo.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -154,7 +154,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C11-CyULR_rJ.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: El daño base del portador y generación de escudos +9 / 11 / 13 / 15%. Al comienzo de la investigación, agrega 1 de Golpe básico del portador y 1 de su Defensa básica al mazo. Cada vez que se juega uno de sus \"Golpes\", el Escudo obtenido de su siguiente \"Defensa\" +15%; cada vez que se juega una de sus \"Defensas\", la Probabilidad crítica & Daño crítico de su próximo \"Golpe\" +15%. Estos efectos pueden acumularse hasta 3 veces y persistir entre batallas.",
+      "description": "El daño base del portador y generación de escudos +9 / 11 / 13 / 15%. Al comienzo de la investigación, agrega 1 de Golpe básico del portador y 1 de su Defensa básica al mazo. Cada vez que se juega uno de sus \"Golpes\", el Escudo obtenido de su siguiente \"Defensa\" +15%; cada vez que se juega una de sus \"Defensas\", la Probabilidad crítica & Daño crítico de su próximo \"Golpe\" +15%. Estos efectos pueden acumularse hasta 3 veces y persistir entre batallas.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -167,7 +167,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C12-CXJGwwFq.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: Veneno infligido del portador +9 / 11 / 13 / 15%. Después de que el portador use Exaltación, recupera PS igual al 11 / 14 / 17 / 20% de su CON, más otro 2 / 3 / 4 / 5% de su CON por cada Aritmética no gastada.",
+      "description": "Veneno infligido del portador +9 / 11 / 13 / 15%. Después de que el portador use Exaltación, recupera PS igual al 11 / 14 / 17 / 20% de su CON, más otro 2 / 3 / 4 / 5% de su CON por cada Aritmética no gastada.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -180,7 +180,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C15-j76esIFf.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: límite de mano +2. (No se acumula con otras ruedas.)\nLímite de Llave de plata +100%.\nRegeneración de Llave de plata del portador +13 / 17 / 21 / 25%.\nDespués de jugar una de las cartas del portador, la Probabilidad crítica y el Daño crítico, Aliemus generado, el Escudo y el Poder obtenidos de las Cartas de Comando del portador aumentan 3 / 4 / 5 / 6% este turno.\n(Este efecto se acumula hasta 5 veces).",
+      "description": "límite de mano +2. (No se acumula con otras ruedas.)\nLímite de Llave de plata +100%.\nRegeneración de Llave de plata del portador +13 / 17 / 21 / 25%.\nDespués de jugar una de las cartas del portador, la Probabilidad crítica y el Daño crítico, Aliemus generado, el Escudo y el Poder obtenidos de las Cartas de Comando del portador aumentan 3 / 4 / 5 / 6% este turno.\n(Este efecto se acumula hasta 5 veces).",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -193,7 +193,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C16-BHbywFlN.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: El daño base del portador +20 / 25 / 30 / 35%, y Generación de Poder +6 / 8 / 10 / 12%. Siempre que se juega una de las Cartas de Comando del portador, obtiene Poder temporal igual al 11 / 14 / 17 / 20% de su ATQ. (Este efecto se acumula hasta 5 veces).",
+      "description": "El daño base del portador +20 / 25 / 30 / 35%, y Generación de Poder +6 / 8 / 10 / 12%. Siempre que se juega una de las Cartas de Comando del portador, obtiene Poder temporal igual al 11 / 14 / 17 / 20% de su ATQ. (Este efecto se acumula hasta 5 veces).",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -206,7 +206,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C17-BtaydcYs.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: El daño base de la Exaltación y Persecución del portador aumenta 30 / 40 / 50 / 60%.\nDespués de jugar cualquier \"Golpe\" de Despertador, el daño infligido por los \"Golpes\" del portador este turno aumenta en un 13 / 17 / 21 / 25% del ATQ del portador.\n(Este efecto se acumula hasta 8 veces).",
+      "description": "El daño base de la Exaltación y Persecución del portador aumenta 30 / 40 / 50 / 60%.\nDespués de jugar cualquier \"Golpe\" de Despertador, el daño infligido por los \"Golpes\" del portador este turno aumenta en un 13 / 17 / 21 / 25% del ATQ del portador.\n(Este efecto se acumula hasta 8 veces).",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -219,7 +219,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D12-Cn66Tn_V.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: Al inicio de la exploración, agregue 1 derivado:Amanecer de Llave de plata con Destruir a la mano.\nSiempre que se desata Pose, el Daño crítico del portador +2 / 3 / 4 / 5%.\nSiempre que el portador inflige daño activo, su Probabilidad crítica +5 / 6 / 7 / 8% este turno, y el equipo gana Llave de plata igual al 50 / 60 / 70 / 80% de su Regeneración de Llave de plata, hasta 5 veces por turno.",
+      "description": "Al inicio de la exploración, agregue 1 derivado:Amanecer de Llave de plata con Destruir a la mano.\nSiempre que se desata Pose, el Daño crítico del portador +2 / 3 / 4 / 5%.\nSiempre que el portador inflige daño activo, su Probabilidad crítica +5 / 6 / 7 / 8% este turno, y el equipo gana Llave de plata igual al 50 / 60 / 70 / 80% de su Regeneración de Llave de plata, hasta 5 veces por turno.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -232,7 +232,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C04EX-BLhwzvh_.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Daño crítico de \"Golpe\" del portador +30 / 45 / 60 / 75%. Al final de cada turno, el Daño crítico de la siguiente Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base, acumulándose hasta 5 veces.",
+      "description": "Daño crítico de \"Golpe\" del portador +30 / 45 / 60 / 75%. Al final de cada turno, el Daño crítico de la siguiente Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base, acumulándose hasta 5 veces.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -245,7 +245,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C03EX-BJXhg86_.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: La \"Exaltación\" del portador genera +15 / 20 / 25 / 30% de Escudo base y Poder fijo. La \"Defensa\" del portador genera +20 / 30 / 40 / 50% de Escudo base. Después de que el portador juegue \"Defensa\", obtiene Poder igual al 2 / 3 / 4 / 5% del ATQ del portador.",
+      "description": "La \"Exaltación\" del portador genera +15 / 20 / 25 / 30% de Escudo base y Poder fijo. La \"Defensa\" del portador genera +20 / 30 / 40 / 50% de Escudo base. Después de que el portador juegue \"Defensa\", obtiene Poder igual al 2 / 3 / 4 / 5% del ATQ del portador.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -258,7 +258,7 @@
       "image": "assets/builder-wheels/Weapon_Full_C20-CrK_H2o_.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Efectos de Corrosión fija del portador +30 / 40 / 50 / 60%, y Recuperación de PS fija de Exaltación +15 / 20 / 25 / 30%. Después de que el portador libere Exaltación, obtiene un Poder temporal equivalente al 13 / 17 / 21 / 25% de su Poder permanente actual. Enfriamiento de 3 turnos.",
+      "description": "Efectos de Corrosión fija del portador +30 / 40 / 50 / 60%, y Recuperación de PS fija de Exaltación +15 / 20 / 25 / 30%. Después de que el portador libere Exaltación, obtiene un Poder temporal equivalente al 13 / 17 / 21 / 25% de su Poder permanente actual. Enfriamiento de 3 turnos.",
       "cardImages": [],
       "realm": "Caos"
     },
@@ -271,7 +271,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O01-0n2L139e.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: El efecto de Tentáculo de comando del portador aumenta en un 10 / 15 / 20 / 25% y obtiene 25 / 30 / 35 / 40 de Aliemus al comienzo de la batalla. Cada vez que otro Despertador desata Exaltación, el portador gana 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Aequor después de que el portador desata Exaltación, inflige Daño de tentáculo igual al 2 / 3 / 4 / 5% de su ATQ.",
+      "description": "El efecto de Tentáculo de comando del portador aumenta en un 10 / 15 / 20 / 25% y obtiene 25 / 30 / 35 / 40 de Aliemus al comienzo de la batalla. Cada vez que otro Despertador desata Exaltación, el portador gana 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Aequor después de que el portador desata Exaltación, inflige Daño de tentáculo igual al 2 / 3 / 4 / 5% de su ATQ.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -284,7 +284,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O02-D5hUeQDa.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: Generación de escudos del portador +9 / 11 / 13 / 15%. Siempre que el portador genera Escudo, todos los Despertadores obtienen +5 / 6 / 7 / 8% de Probabilidad crítica temporal, y el equipo gana Llave de plata igual a 90 / 110 / 130 / 150% de la Regeneración de Llave de plata del portador, hasta 2 veces por turno. Si el Reino actual es Aequor, cada vez que un Tentáculo ataca, el portador gana 1 de Aliemus (hasta 4 / 6 / 8 / 10 por turno).",
+      "description": "Generación de escudos del portador +9 / 11 / 13 / 15%. Siempre que el portador genera Escudo, todos los Despertadores obtienen +5 / 6 / 7 / 8% de Probabilidad crítica temporal, y el equipo gana Llave de plata igual a 90 / 110 / 130 / 150% de la Regeneración de Llave de plata del portador, hasta 2 veces por turno. Si el Reino actual es Aequor, cada vez que un Tentáculo ataca, el portador gana 1 de Aliemus (hasta 4 / 6 / 8 / 10 por turno).",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -297,7 +297,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O03-CK_bMZe-.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Los \"Golpe\" del portador tienen un 55 / 70 / 85 / 100% de probabilidad de generar 1 Arithmetica y activar el 10% del Veneno de cada enemigo. Si el Reino actual es Aequor, ordena 1 Tentáculo para atacar a un enemigo cuando se activa este efecto. Este efecto sólo puede activarse una vez por turno.",
+      "description": "Los \"Golpe\" del portador tienen un 55 / 70 / 85 / 100% de probabilidad de generar 1 Arithmetica y activar el 10% del Veneno de cada enemigo. Si el Reino actual es Aequor, ordena 1 Tentáculo para atacar a un enemigo cuando se activa este efecto. Este efecto sólo puede activarse una vez por turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -310,7 +310,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O04-C0_cPnzY.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: La generación de escudos y la recuperación de PS del portador aumentan cada una en un 2.5 / 3 / 3.5 / 4% de la CON del portador, y la Generación de Contraataque +9 / 11 / 13 / 15%.\nSiempre que se juegue una de las \"Defensas\" del portador, se gana Contraataque igual al 11 / 14 / 17 / 20% de la DEF del portador.\nAl comienzo de la batalla, obtienes Poder igual al 6 / 8 / 10 / 12% de la CON del portador. Si el Reino actual es Aequor, también gana una cantidad igual de Daño de tentáculo.",
+      "description": "La generación de escudos y la recuperación de PS del portador aumentan cada una en un 2.5 / 3 / 3.5 / 4% de la CON del portador, y la Generación de Contraataque +9 / 11 / 13 / 15%.\nSiempre que se juegue una de las \"Defensas\" del portador, se gana Contraataque igual al 11 / 14 / 17 / 20% de la DEF del portador.\nAl comienzo de la batalla, obtienes Poder igual al 6 / 8 / 10 / 12% de la CON del portador. Si el Reino actual es Aequor, también gana una cantidad igual de Daño de tentáculo.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -323,7 +323,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O05-CsBVpSM-.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Después de jugar una carta, el portador gana 1 de Aliemus. Al inicio del turno, gana Poder igual al 6 / 7 / 8 / 9% del ATQ del portador. En el reino Aequor, también gana la misma cantidad de Daño de tentáculo.",
+      "description": "Después de jugar una carta, el portador gana 1 de Aliemus. Al inicio del turno, gana Poder igual al 6 / 7 / 8 / 9% del ATQ del portador. En el reino Aequor, también gana la misma cantidad de Daño de tentáculo.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -336,7 +336,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O06-B7cu8cD6.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Después de que el portador se exalta, su Daño crítico +30 / 40 / 50 / 60% este turno, y cada una de sus cartas en mano tiene un 20 / 25 / 30 / 35% de probabilidad de que su Costo de Aritmética se reduzca en 1 hasta el final del turno.",
+      "description": "Después de que el portador se exalta, su Daño crítico +30 / 40 / 50 / 60% este turno, y cada una de sus cartas en mano tiene un 20 / 25 / 30 / 35% de probabilidad de que su Costo de Aritmética se reduzca en 1 hasta el final del turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -349,7 +349,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O07-DN0ZGQhf.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: Generación de Aliemus +7 / 8 / 9 / 10% del portador y Veneno infligido +9 / 11 / 13 / 15%.\nDespués de que el portador inflige daño activo, todos los Despertadores obtienen Daño crítico temporal igual al 11 / 14 / 17 / 20% del Daño crítico base del portador, hasta 1 vez por turno.\nSi el Reino incluye Aequor, Límite de tentáculos +1 y genera 1 tentáculo al comienzo de la batalla.",
+      "description": "Generación de Aliemus +7 / 8 / 9 / 10% del portador y Veneno infligido +9 / 11 / 13 / 15%.\nDespués de que el portador inflige daño activo, todos los Despertadores obtienen Daño crítico temporal igual al 11 / 14 / 17 / 20% del Daño crítico base del portador, hasta 1 vez por turno.\nSi el Reino incluye Aequor, Límite de tentáculos +1 y genera 1 tentáculo al comienzo de la batalla.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -362,7 +362,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O08-BeK2XOjk.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: Cada vez que se juega una de las cartas del portador, gana un Escudo igual al 6 / 12 / 18 / 24% de la DEF del portador, más otro 1.5 / 3 / 4.5 / 6% de su DEF por cada Tentáculo.\nEste efecto se activa solo una vez por turno.",
+      "description": "Cada vez que se juega una de las cartas del portador, gana un Escudo igual al 6 / 12 / 18 / 24% de la DEF del portador, más otro 1.5 / 3 / 4.5 / 6% de su DEF por cada Tentáculo.\nEste efecto se activa solo una vez por turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -375,7 +375,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O09-HJQpDQcx.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: La recuperación de PS del portador +4 / 6 / 8 / 10%.\nCuando el portador se exalta, recupera el 4 / 6 / 8 / 10% del PS faltante al comienzo del siguiente turno.",
+      "description": "La recuperación de PS del portador +4 / 6 / 8 / 10%.\nCuando el portador se exalta, recupera el 4 / 6 / 8 / 10% del PS faltante al comienzo del siguiente turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -388,7 +388,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O10-CO6ruhtw.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: Escudo obtenido de la Exaltación del portador +15 / 20 / 25 / 30%.\nDespués de que el portador se exalta, todos los Despertadores obtienen +11 / 14 / 17 / 20% de Daño crítico temporal y otro +1% por cada Tentáculo.\nLa primera vez que Resistencia a la muerte se activa en cada investigación, recupera el 13 / 17 / 21 / 25% del PS máximo al comienzo de tu siguiente turno.",
+      "description": "Escudo obtenido de la Exaltación del portador +15 / 20 / 25 / 30%.\nDespués de que el portador se exalta, todos los Despertadores obtienen +11 / 14 / 17 / 20% de Daño crítico temporal y otro +1% por cada Tentáculo.\nLa primera vez que Resistencia a la muerte se activa en cada investigación, recupera el 13 / 17 / 21 / 25% del PS máximo al comienzo de tu siguiente turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -401,7 +401,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O11-D16RTbgI.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: Al comienzo de cada batalla, el portador gana Aliemus igual al 13 / 17 / 21 / 25% de su Aliemus base.\nEl daño final infligido por la Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base.\nCarga de oleaje furioso: gana Maestría del Reino temporal igual al 20 / 25 / 30 / 35% de la Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento.",
+      "description": "Al comienzo de cada batalla, el portador gana Aliemus igual al 13 / 17 / 21 / 25% de su Aliemus base.\nEl daño final infligido por la Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base.\nCarga de oleaje furioso: gana Maestría del Reino temporal igual al 20 / 25 / 30 / 35% de la Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -414,7 +414,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O02EX-CqGLLKql.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: límite de mano +2. (No se acumula con otras ruedas.)\nLa Regeneración de Llave de plata del portador y el daño final & generación de escudos de su Exaltación +11 / 14 / 17 / 20%.\nCarga del mar sereno: el portador gana 15 / 20 / 25 / 30 de Aliemus.\nCarga de oleaje furioso: inflige 4 / 6 / 8 / 10 acumulaciones de Ritual de nacimiento a todos los enemigos.",
+      "description": "límite de mano +2. (No se acumula con otras ruedas.)\nLa Regeneración de Llave de plata del portador y el daño final & generación de escudos de su Exaltación +11 / 14 / 17 / 20%.\nCarga del mar sereno: el portador gana 15 / 20 / 25 / 30 de Aliemus.\nCarga de oleaje furioso: inflige 4 / 6 / 8 / 10 acumulaciones de Ritual de nacimiento a todos los enemigos.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -427,7 +427,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O13-Dbq8ZNtS.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: Inflicción de Poder reducido del portador +20 / 25 / 30 / 35%. Para la exploración actual, cada muerte aumenta la recuperación fija de Aliemus del portador al final del turno en 2, acumulándose hasta 4 / 6 / 8 / 10 veces. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 20 / 25 / 30 / 35% del Daño crítico base del portador.",
+      "description": "Inflicción de Poder reducido del portador +20 / 25 / 30 / 35%. Para la exploración actual, cada muerte aumenta la recuperación fija de Aliemus del portador al final del turno en 2, acumulándose hasta 4 / 6 / 8 / 10 veces. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 20 / 25 / 30 / 35% del Daño crítico base del portador.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -440,7 +440,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O01EX-DrAtWlAD.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: Límite aritmético +1. Los efectos del mismo tipo no se pueden acumular. El Daño fijo del portador aumenta en un 20 / 30 / 40 / 50%, y el efecto de comandar Tentáculos aumenta en un 20 / 25 / 30 / 35%. El multiplicador de daño de los ataques automáticos de Tentáculo aumenta en un 20 / 30 / 40 / 50%.",
+      "description": "Límite aritmético +1. Los efectos del mismo tipo no se pueden acumular. El Daño fijo del portador aumenta en un 20 / 30 / 40 / 50%, y el efecto de comandar Tentáculos aumenta en un 20 / 25 / 30 / 35%. El multiplicador de daño de los ataques automáticos de Tentáculo aumenta en un 20 / 30 / 40 / 50%.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -453,7 +453,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B01-Cgb8ckwM.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: límite de mano +2. Al final del turno, obtienes una Llave de plata igual al 150 / 200 / 250 / 300% de la Regeneración de Llave de plata del portador. Después de desatar cada Pose, todos los Despertadores obtienen 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Caro, también activa Fusión de embriones +13% / 17% / 21% / 25%.",
+      "description": "límite de mano +2. Al final del turno, obtienes una Llave de plata igual al 150 / 200 / 250 / 300% de la Regeneración de Llave de plata del portador. Después de desatar cada Pose, todos los Despertadores obtienen 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Caro, también activa Fusión de embriones +13% / 17% / 21% / 25%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -466,7 +466,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B02-DGbn-n7z.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Generación de escudos del portador +9 / 11 / 13 / 15%, y recuperación de PS +9 / 11 / 13 / 15%. Al final de turnos impares, la Probabilidad crítica del portador +3 / 4 / 5 / 6%, ganando 5 / 6 / 7 / 8 de Aliemus; al final de turnos pares, el Daño crítico del portador +3 / 4 / 5 / 6%, ganando 60 / 80 / 100 / 120 de Llave de plata. Si el reino actual es Caro, la acumulación máxima del Horno carmesí +22 / 28 / 34 / 40%.",
+      "description": "Generación de escudos del portador +9 / 11 / 13 / 15%, y recuperación de PS +9 / 11 / 13 / 15%. Al final de turnos impares, la Probabilidad crítica del portador +3 / 4 / 5 / 6%, ganando 5 / 6 / 7 / 8 de Aliemus; al final de turnos pares, el Daño crítico del portador +3 / 4 / 5 / 6%, ganando 60 / 80 / 100 / 120 de Llave de plata. Si el reino actual es Caro, la acumulación máxima del Horno carmesí +22 / 28 / 34 / 40%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -479,7 +479,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B03-DUzRHWku.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, inflige 2 acumulaciones de Vulnerable a los enemigos de la primera fila. Al comienzo de cada turno, los enemigos en estado Vulnerable pierden Poder temporal equivalente al 6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, luego de que el portador desate \"Exaltación\", Fusión de embriones +9% / 11% / 13% / 15%.",
+      "description": "Al comienzo de la batalla, inflige 2 acumulaciones de Vulnerable a los enemigos de la primera fila. Al comienzo de cada turno, los enemigos en estado Vulnerable pierden Poder temporal equivalente al 6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, luego de que el portador desate \"Exaltación\", Fusión de embriones +9% / 11% / 13% / 15%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -492,7 +492,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B04-BdqlmKKV.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Por cada instancia de daño infligido por el portador, hay un 40 / 60 / 80 / 100% de probabilidad de que el portador gane un 2% de Daño crítico temporal. Después de que el portador libera Exaltación, inflige daño activo 3 veces a un enemigo aleatorio igual al 15 / 30 / 45 / 60% del ATQ del portador. Si el reino actual es Caro, cada Embrión devorado otorga Fusión de embriones igual al 16 / 19 / 22 / 25% de su máximo.",
+      "description": "Por cada instancia de daño infligido por el portador, hay un 40 / 60 / 80 / 100% de probabilidad de que el portador gane un 2% de Daño crítico temporal. Después de que el portador libera Exaltación, inflige daño activo 3 veces a un enemigo aleatorio igual al 15 / 30 / 45 / 60% del ATQ del portador. Si el reino actual es Caro, cada Embrión devorado otorga Fusión de embriones igual al 16 / 19 / 22 / 25% de su máximo.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -505,7 +505,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B05-RY8GN8Bg.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: El daño base de las cartas del portador +22 / 28 / 34 / 40%.\nAl comienzo de cada turno, hay un 15 / 20 / 25 / 30% de probabilidad de crear una Copia básica de una Carta de Comando no derivada aleatoria del portador; la copia tiene Agotar.\nSi el Reino actual es Caro, siempre que se juegue un Embrión apuntando al portador, la Probabilidad crítica de su próximo \"Golpe\" este turno +20 / 25 / 30 / 35%.",
+      "description": "El daño base de las cartas del portador +22 / 28 / 34 / 40%.\nAl comienzo de cada turno, hay un 15 / 20 / 25 / 30% de probabilidad de crear una Copia básica de una Carta de Comando no derivada aleatoria del portador; la copia tiene Agotar.\nSi el Reino actual es Caro, siempre que se juegue un Embrión apuntando al portador, la Probabilidad crítica de su próximo \"Golpe\" este turno +20 / 25 / 30 / 35%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -518,7 +518,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B05EX-DG9sHPaQ.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: El daño base del portador +22 / 28 / 34 / 40%. Antes de que el portador suelte Exaltación, tamaño de mano temporal +1 y roba 1 de las Cartas de Comando del portador. Si el reino actual es Caro, cuando el portador activa Devorar, Daño crítico temporal +22 / 28 / 34 / 40%, hasta 1 vez por turno.",
+      "description": "El daño base del portador +22 / 28 / 34 / 40%. Antes de que el portador suelte Exaltación, tamaño de mano temporal +1 y roba 1 de las Cartas de Comando del portador. Si el reino actual es Caro, cuando el portador activa Devorar, Daño crítico temporal +22 / 28 / 34 / 40%, hasta 1 vez por turno.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -531,7 +531,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B06-DqJiTlnn.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%. Las \"Defensas\" del portador infligen Veneno igual al 12 / 32 / 52 / 72% de su DEF en el enemigo con el PS más alto. Si el Reino actual es Caro, cada vez que Veneno sea infligido a un enemigo, aumenta Fusión de embriones en +6% / 8% / 10% / 12%, hasta 3 veces por turno. Aumenta la generación de Fusión de embriones del portador en un 10%.",
+      "description": "Generación de escudos del portador +4 / 6 / 8 / 10%. Las \"Defensas\" del portador infligen Veneno igual al 12 / 32 / 52 / 72% de su DEF en el enemigo con el PS más alto. Si el Reino actual es Caro, cada vez que Veneno sea infligido a un enemigo, aumenta Fusión de embriones en +6% / 8% / 10% / 12%, hasta 3 veces por turno. Aumenta la generación de Fusión de embriones del portador en un 10%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -544,7 +544,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B07-DQ8TJs3U.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: La Probabilidad crítica & Daño crítico de la Exaltación del portador aumenta 9 / 11 / 13 / 15%.\nDespués de que el portador se exalta, obtiene Poder igual al 6 / 8 / 10 / 12% de su CON. Si se activó Devorar, gana Poder una vez más. El portador también gana 1% de Probabilidad crítica y Daño crítico.",
+      "description": "La Probabilidad crítica & Daño crítico de la Exaltación del portador aumenta 9 / 11 / 13 / 15%.\nDespués de que el portador se exalta, obtiene Poder igual al 6 / 8 / 10 / 12% de su CON. Si se activó Devorar, gana Poder una vez más. El portador también gana 1% de Probabilidad crítica y Daño crítico.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -557,7 +557,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B08-47wndznY.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: La recuperación de PS del portador +9 / 11 / 13 / 15%.\nAl comienzo de cada turno, obtienes Poder temporal y Escudo equivalentes al 9 / 11 / 13 / 15% de la cantidad total de PS perdidos en el último turno.",
+      "description": "La recuperación de PS del portador +9 / 11 / 13 / 15%.\nAl comienzo de cada turno, obtienes Poder temporal y Escudo equivalentes al 9 / 11 / 13 / 15% de la cantidad total de PS perdidos en el último turno.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -570,7 +570,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B09-EjYrIQGg.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, obtienes Contraataque igual al 26 / 34 / 42 / 50% de la DEF del portador. Después de activar Resistencia a la muerte, obtienes hasta 2 acumulaciones de \"Cuna\" en total: escudo ganado y PS recuperados por todos los aliados +15 / 20 / 25 / 30%, elimina 1 acumulación al final del turno. Si el Reino actual es Caro, luego de activar Resistencia a la muerte, Fusión de embriones +13% / 17% / 21% / 25%.",
+      "description": "Al comienzo de la batalla, obtienes Contraataque igual al 26 / 34 / 42 / 50% de la DEF del portador. Después de activar Resistencia a la muerte, obtienes hasta 2 acumulaciones de \"Cuna\" en total: escudo ganado y PS recuperados por todos los aliados +15 / 20 / 25 / 30%, elimina 1 acumulación al final del turno. Si el Reino actual es Caro, luego de activar Resistencia a la muerte, Fusión de embriones +13% / 17% / 21% / 25%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -583,7 +583,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B10-BxM3JYPR.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: El daño base del portador +10 / 15 / 20 / 25%. Durante esta exploración, cada vez que el portador mata a un enemigo, su Probabilidad crítica +2% y daño base de Exaltación +2 / 3 / 4 / 5%, hasta 10 veces. Si el Reino actual es Caro, el portador gana 15 / 20 / 25 / 30 de Aliemus adicional cuando consume directamente un Embrión. Enfriamiento de 3 turnos.",
+      "description": "El daño base del portador +10 / 15 / 20 / 25%. Durante esta exploración, cada vez que el portador mata a un enemigo, su Probabilidad crítica +2% y daño base de Exaltación +2 / 3 / 4 / 5%, hasta 10 veces. Si el Reino actual es Caro, el portador gana 15 / 20 / 25 / 30 de Aliemus adicional cuando consume directamente un Embrión. Enfriamiento de 3 turnos.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -596,7 +596,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B12-Dr4zXfF_.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: Generación de Aliemus y Generación de Poder del portador +6 / 8 / 10 / 12%. Después de desatar Exaltación, el daño final, Escudo y recuperación de PS de Exaltaciones lanzadas por otros Despertadores este turno +9 / 11 / 13 / 15%. Si esta Exaltación provocó Devorar, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
+      "description": "Generación de Aliemus y Generación de Poder del portador +6 / 8 / 10 / 12%. Después de desatar Exaltación, el daño final, Escudo y recuperación de PS de Exaltaciones lanzadas por otros Despertadores este turno +9 / 11 / 13 / 15%. Si esta Exaltación provocó Devorar, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -609,7 +609,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B14-0Yyt1Wui.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Inflicción de Veneno fija y Disparador de Veneno +15 / 20 / 25 / 30% del portador, y Fusión de embriones automática de Reino Caro +15 / 20 / 25 / 30%. Cuando el portador activa Resonancia por primera vez en cada turno, otros Despertadores obtienen 4 / 6 / 8 / 10 de Aliemus.",
+      "description": "Inflicción de Veneno fija y Disparador de Veneno +15 / 20 / 25 / 30% del portador, y Fusión de embriones automática de Reino Caro +15 / 20 / 25 / 30%. Cuando el portador activa Resonancia por primera vez en cada turno, otros Despertadores obtienen 4 / 6 / 8 / 10 de Aliemus.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -622,7 +622,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B15-Dq5hJloy.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Límite de Aritmética +1. Los efectos del mismo tipo no se pueden acumular.\nPor cada 10 puntos de Aliemus base que tenga el portador, aplica un 2%/3%/4%/5% adicional de acumulaciones de Corrosión y provoca un 0,9%/1,1%/1,3%/1,5% adicional de Fusión de embriones.",
+      "description": "Límite de Aritmética +1. Los efectos del mismo tipo no se pueden acumular.\nPor cada 10 puntos de Aliemus base que tenga el portador, aplica un 2%/3%/4%/5% adicional de acumulaciones de Corrosión y provoca un 0,9%/1,1%/1,3%/1,5% adicional de Fusión de embriones.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -635,7 +635,7 @@
       "image": "assets/builder-wheels/honeyed-deceit-B9H4LlvO.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: La Exaltación del portador genera +22 / 28 / 34 / 40% de Escudo base. Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando genera +22 / 28 / 34 / 40% de Escudo base. Carga del horno: roba la Carta de Habilidad del portador con mayor Costo de Aritmética y Fusión de embriones +22% / 28% / 34% / 40%.",
+      "description": "La Exaltación del portador genera +22 / 28 / 34 / 40% de Escudo base. Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando genera +22 / 28 / 34 / 40% de Escudo base. Carga del horno: roba la Carta de Habilidad del portador con mayor Costo de Aritmética y Fusión de embriones +22% / 28% / 34% / 40%.",
       "cardImages": [],
       "realm": "Caro"
     },
@@ -648,7 +648,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D01-D75nv7Eu.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: El daño activo del portador +una cantidad igual al ATQ del portador ×11 / 14 / 17 / 20%. Después de jugar o descartar 1 de las Cartas de Comando del portador, reparte Veneno igual al ATQ del portador ×7.5 / 13 / 18.5 / 24% a todos los enemigos una vez. Al final de Ronda Ultra, activa el 125 / 150 / 175 / 200% del Veneno de todos los enemigos.",
+      "description": "El daño activo del portador +una cantidad igual al ATQ del portador ×11 / 14 / 17 / 20%. Después de jugar o descartar 1 de las Cartas de Comando del portador, reparte Veneno igual al ATQ del portador ×7.5 / 13 / 18.5 / 24% a todos los enemigos una vez. Al final de Ronda Ultra, activa el 125 / 150 / 175 / 200% del Veneno de todos los enemigos.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -661,7 +661,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D02-C-ag-W6u.webp",
       "stat": "Daño crítico",
       "range": "21.6%–43.2%",
-      "description": "Efecto único de equipo: Gana 2 Sigilos Negros cada vez que muere un enemigo. Después de que el portador mata a un enemigo, el Daño crítico del portador en esta etapa permanentemente +4 / 6 / 8 / 10%, acumulando hasta 5 acumulaciones. Efecto único del turno: después de que el portador active el efecto Salto, aumenta el daño final infligido por el portador este turno en un 6 / 9 / 12 / 15%.",
+      "description": "Gana 2 Sigilos Negros cada vez que muere un enemigo. Después de que el portador mata a un enemigo, el Daño crítico del portador en esta etapa permanentemente +4 / 6 / 8 / 10%, acumulando hasta 5 acumulaciones. Efecto único del turno: después de que el portador active el efecto Salto, aumenta el daño final infligido por el portador este turno en un 6 / 9 / 12 / 15%.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -674,7 +674,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D03-RWNrXgme.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Al inicio de la exploración, agrega un derivado: Perspicacia y el \"Golpe\" del portador al mazo. El daño base de \"Golpe\" del portador +15 / 20 / 25 / 30%, y después de jugar, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 carta. Este efecto puede activarse un máximo de una vez por turno. Si el Reino actual es Ultra y durante la Ronda Ultra, el \"Golpe\" colocará 1 derivado: Perspicacia en la mano, activándose un máximo de una vez durante ese turno.",
+      "description": "Al inicio de la exploración, agrega un derivado: Perspicacia y el \"Golpe\" del portador al mazo. El daño base de \"Golpe\" del portador +15 / 20 / 25 / 30%, y después de jugar, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 carta. Este efecto puede activarse un máximo de una vez por turno. Si el Reino actual es Ultra y durante la Ronda Ultra, el \"Golpe\" colocará 1 derivado: Perspicacia en la mano, activándose un máximo de una vez durante ese turno.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -687,7 +687,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D04-D16-dxl-.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Generación de Contraataque del portador +13 / 19 / 24 / 30%. Después de que el portador juegue una carta, obtiene Contraataque igual al 5 / 6 / 7 / 8% de la DEF del portador, hasta 2 veces por turno. Si la carta jugada ingresa al Espacio Ultra, el portador también gana 6 / 8 / 10 / 12 de Aliemus. Después de liberar Exaltación, todos los enemigos pierden Poder temporal equivalente al 9 / 13 / 16 / 20% de la DEF del portador.",
+      "description": "Generación de Contraataque del portador +13 / 19 / 24 / 30%. Después de que el portador juegue una carta, obtiene Contraataque igual al 5 / 6 / 7 / 8% de la DEF del portador, hasta 2 veces por turno. Si la carta jugada ingresa al Espacio Ultra, el portador también gana 6 / 8 / 10 / 12 de Aliemus. Después de liberar Exaltación, todos los enemigos pierden Poder temporal equivalente al 9 / 13 / 16 / 20% de la DEF del portador.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -700,7 +700,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D05-DmEvpJ6T.webp",
       "stat": "Aliemus",
       "range": "7.2–14.4",
-      "description": "Efecto único de equipo: El Aliemus generado por el portador +9 / 11 / 13 / 15%. El portador gana 140 / 160 / 180 / 200 de Llave de plata después de liberar Exaltación.",
+      "description": "El Aliemus generado por el portador +9 / 11 / 13 / 15%. El portador gana 140 / 160 / 180 / 200 de Llave de plata después de liberar Exaltación.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -713,7 +713,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D06-DC5K6nD3.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Efecto único de equipo: La Probabilidad crítica y Daño crítico de la Carta de Comando del portador, generación de escudos, recuperación de PS, Aliemus y Poder +11 / 14 / 17 / 20%. Si el reino actual es Ultra, gana 110 / 140 / 170 / 200 de Llave de plata después de liberar Aniquilación. Después de ingresar a la Ronda Ultra, la siguiente Pose se lanza dos veces este turno.",
+      "description": "La Probabilidad crítica y Daño crítico de la Carta de Comando del portador, generación de escudos, recuperación de PS, Aliemus y Poder +11 / 14 / 17 / 20%. Si el reino actual es Ultra, gana 110 / 140 / 170 / 200 de Llave de plata después de liberar Aniquilación. Después de ingresar a la Ronda Ultra, la siguiente Pose se lanza dos veces este turno.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -726,7 +726,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D07-D-o7bK2F.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Después de que el portador inflige daño activo, sus Cartas de Comando obtienen 2 / 3 / 4 / 5% de daño base este turno, hasta 10 acumulaciones. Cada uno de esos golpes también tiene un 15 / 20 / 25 / 30% de probabilidad de robar 1 de sus Cartas de Comando y reducir su Costo de Aritmética en 1. El robo y la reducción de costo pueden activarse una vez por turno.",
+      "description": "Después de que el portador inflige daño activo, sus Cartas de Comando obtienen 2 / 3 / 4 / 5% de daño base este turno, hasta 10 acumulaciones. Cada uno de esos golpes también tiene un 15 / 20 / 25 / 30% de probabilidad de robar 1 de sus Cartas de Comando y reducir su Costo de Aritmética en 1. El robo y la reducción de costo pueden activarse una vez por turno.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -739,7 +739,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D08-U1-7qnJ9.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: El daño base del \"Golpe\" del portador +25%, y el Escudo base de \"Defensa\" +25%. Al jugar el \"Golpe\" del portador, obtienes Poder temporal igual al 6 / 9 / 12 / 15% del ATQ del portador, y al jugar la \"Defensa\" del portador, obtienes Alerta temporal igual al 2 / 3 / 4 / 5% de la DEF del portador. Si el Reino actual es Ultra, gana Poder temporal y Alerta temporal una vez al ingresar a la Ronda Ultra.",
+      "description": "El daño base del \"Golpe\" del portador +25%, y el Escudo base de \"Defensa\" +25%. Al jugar el \"Golpe\" del portador, obtienes Poder temporal igual al 6 / 9 / 12 / 15% del ATQ del portador, y al jugar la \"Defensa\" del portador, obtienes Alerta temporal igual al 2 / 3 / 4 / 5% de la DEF del portador. Si el Reino actual es Ultra, gana Poder temporal y Alerta temporal una vez al ingresar a la Ronda Ultra.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -752,7 +752,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D09-Cu-cvIdW.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: Después de que el portador suelta Exaltación, obtiene 3 / 4 / 5 / 6 de Aliemus y 35 / 40 / 45 / 50 de Llave de plata, repitiendo una vez por cada 4 cartas en la mano. Si el Reino actual es Ultra, después de que las cartas del portador ingresen al Espacio Ultra, obtiene Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador, activándose hasta 2 veces por turno.",
+      "description": "Después de que el portador suelta Exaltación, obtiene 3 / 4 / 5 / 6 de Aliemus y 35 / 40 / 45 / 50 de Llave de plata, repitiendo una vez por cada 4 cartas en la mano. Si el Reino actual es Ultra, después de que las cartas del portador ingresen al Espacio Ultra, obtiene Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador, activándose hasta 2 veces por turno.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -765,7 +765,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D11-De40iQkx.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: límite de mano +2. Los efectos del mismo tipo no se pueden acumular. El daño base del portador y generación de escudos +9 / 11 / 13 / 15%.\nObtén 35 / 50 / 65 / 80 de Aliemus al ingresar a la Ronda Ultra.\nCarga de aniquilación: otorga a todos los Despertadores Daño crítico temporal +13 / 17 / 21 / 25%.",
+      "description": "límite de mano +2. Los efectos del mismo tipo no se pueden acumular. El daño base del portador y generación de escudos +9 / 11 / 13 / 15%.\nObtén 35 / 50 / 65 / 80 de Aliemus al ingresar a la Ronda Ultra.\nCarga de aniquilación: otorga a todos los Despertadores Daño crítico temporal +13 / 17 / 21 / 25%.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -778,7 +778,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D13-BQnZabXR.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Efecto único de equipo: Daño base de Exaltación del portador +35 / 40 / 45 / 50%, y Regeneración de Llave de plata +15 / 20 / 25 / 30%. Luego de ingresar a Ronda Ultra, todos los Despertadores obtienen 11 / 14 / 17 / 20 de Aliemus. Después de liberar Aniquilación, el portador obtiene 11 / 14 / 17 / 20 de Aliemus.",
+      "description": "Daño base de Exaltación del portador +35 / 40 / 45 / 50%, y Regeneración de Llave de plata +15 / 20 / 25 / 30%. Luego de ingresar a Ronda Ultra, todos los Despertadores obtienen 11 / 14 / 17 / 20 de Aliemus. Después de liberar Aniquilación, el portador obtiene 11 / 14 / 17 / 20 de Aliemus.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -791,7 +791,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D14-CJ1XUsIK.webp",
       "stat": "Probabilidad crítica",
       "range": "14.4%–28.8%",
-      "description": "Efecto único de equipo: Las cartas del portador ganan +20 / 25 / 30 / 35% de daño base y Daño crítico. Al comienzo de tu turno y después de usar la Exaltación del portador, gana 1 acumulación de Encendido. Cuando se juega la Carta de Comando del portador, consume 1 acumulación para aumentar su daño final y Escudo en un 9 / 11 / 13 / 15%. Durante una Ronda Ultra, obtienes En llamas (efecto duplicado).",
+      "description": "Las cartas del portador ganan +20 / 25 / 30 / 35% de daño base y Daño crítico. Al comienzo de tu turno y después de usar la Exaltación del portador, gana 1 acumulación de Encendido. Cuando se juega la Carta de Comando del portador, consume 1 acumulación para aumentar su daño final y Escudo en un 9 / 11 / 13 / 15%. Durante una Ronda Ultra, obtienes En llamas (efecto duplicado).",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -804,7 +804,7 @@
       "image": "assets/builder-wheels/Weapon_Full_D10-9LlT13i6.webp",
       "stat": "Maestría de reino",
       "range": "36–72",
-      "description": "Efecto único de equipo: Generación de escudos del portador +13 / 17 / 21 / 25%, y cuando el portador usa Persecución, Amplificación temporal +25 / 30 / 35 / 40%, hasta 5 veces por turno. Siempre que se activa el Transbordador dimensional, el portador gana 4 / 6 / 8 / 10 de Aliemus.",
+      "description": "Generación de escudos del portador +13 / 17 / 21 / 25%, y cuando el portador usa Persecución, Amplificación temporal +25 / 30 / 35 / 40%, hasta 5 veces por turno. Siempre que se activa el Transbordador dimensional, el portador gana 4 / 6 / 8 / 10 de Aliemus.",
       "cardImages": [],
       "realm": "Ultra"
     },
@@ -1103,7 +1103,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR01-TpmWFyQ8.webp",
       "stat": "Maestría de reino",
       "range": "18–36",
-      "description": "Efecto único de equipo: Después de que el portador activa Exaltación, todos los aliados obtienen 2 / 3 / 4 / 5 de Aliemus.",
+      "description": "Después de que el portador activa Exaltación, todos los aliados obtienen 2 / 3 / 4 / 5 de Aliemus.",
       "cardImages": [],
       "realm": ""
     },
@@ -1116,7 +1116,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR02-BXz71n4I.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Después de activar Pose, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
+      "description": "Después de activar Pose, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
       "cardImages": [],
       "realm": ""
     },
@@ -1129,7 +1129,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR03-B01lGV5-.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Veneno infligido del portador +6 / 8 / 10 / 12%. \"Golpe\" inflige Veneno igual al 9 / 11 / 13 / 15% del ATQ del portador en el enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno.",
+      "description": "Veneno infligido del portador +6 / 8 / 10 / 12%. \"Golpe\" inflige Veneno igual al 9 / 11 / 13 / 15% del ATQ del portador en el enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -1142,7 +1142,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR04-CJx_72m5.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: El \"Golpe\" del portador hace que el enemigo objetivo pierda Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador. Este efecto puede activarse un máximo de 3 veces por turno.",
+      "description": "El \"Golpe\" del portador hace que el enemigo objetivo pierda Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador. Este efecto puede activarse un máximo de 3 veces por turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -1155,7 +1155,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR05-DoKgM_nJ.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Generación de Contraataque del portador +6 / 8 / 10 / 12%. \"Defensa\" otorga Contraataque temporal igual al 15 / 20 / 25 / 30% de la DEF del portador. En batallas contra jefes, esto se convierte en 3 veces el Contraataque temporal. Después de que se active Resistencia a la muerte, activa 40 / 60 / 80 / 100% de Contraataque contra todos los enemigos.",
+      "description": "Generación de Contraataque del portador +6 / 8 / 10 / 12%. \"Defensa\" otorga Contraataque temporal igual al 15 / 20 / 25 / 30% de la DEF del portador. En batallas contra jefes, esto se convierte en 3 veces el Contraataque temporal. Después de que se active Resistencia a la muerte, activa 40 / 60 / 80 / 100% de Contraataque contra todos los enemigos.",
       "cardImages": [],
       "realm": ""
     },
@@ -1168,7 +1168,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR06-351tRYOH.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Después de jugar la \"Defensa\" del portador, obtienes Poder temporal igual al 9 / 12 / 15 / 18% del ATQ del portador.",
+      "description": "Después de jugar la \"Defensa\" del portador, obtienes Poder temporal igual al 9 / 12 / 15 / 18% del ATQ del portador.",
       "cardImages": [],
       "realm": ""
     },
@@ -1181,7 +1181,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR07-BxJRPTSp.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Después de matar a un enemigo, el portador gana 11 / 14 / 17 / 20 de Aliemus y 1% de Daño crítico, efectivo durante toda la exploración.",
+      "description": "Después de matar a un enemigo, el portador gana 11 / 14 / 17 / 20 de Aliemus y 1% de Daño crítico, efectivo durante toda la exploración.",
       "cardImages": [],
       "realm": ""
     },
@@ -1194,7 +1194,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR08-et8hSlc6.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, la Probabilidad crítica de todos los aliados + 13 / 17 / 21 / 25% este turno.",
+      "description": "Después de que el portador libera Exaltación, la Probabilidad crítica de todos los aliados + 13 / 17 / 21 / 25% este turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -1207,7 +1207,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR09-BBEinPfE.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Después de jugar una Carta de Síntoma, el portador gana 9 / 10 / 11 / 12 de Aliemus. Este efecto se activa hasta 2 veces por turno. Después de jugar una Carta de Comando, el portador gana 1 de Aliemus.",
+      "description": "Después de jugar una Carta de Síntoma, el portador gana 9 / 10 / 11 / 12 de Aliemus. Este efecto se activa hasta 2 veces por turno. Después de jugar una Carta de Comando, el portador gana 1 de Aliemus.",
       "cardImages": [],
       "realm": ""
     },
@@ -1220,7 +1220,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR10-DQL-7Ucs.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, obtiene un escudo igual al 16 / 19 / 22 / 25% de la DEF del portador.",
+      "description": "Después de que el portador libera Exaltación, obtiene un escudo igual al 16 / 19 / 22 / 25% de la DEF del portador.",
       "cardImages": [],
       "realm": ""
     },
@@ -1233,7 +1233,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR11-DzFX9plb.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Después de infligir daño activo, la Probabilidad crítica del portador + 4 / 6 / 8 / 10%. Después de un golpe crítico, la Probabilidad crítica obtenida por este efecto se reinicia.",
+      "description": "Después de infligir daño activo, la Probabilidad crítica del portador + 4 / 6 / 8 / 10%. Después de un golpe crítico, la Probabilidad crítica obtenida por este efecto se reinicia.",
       "cardImages": [],
       "realm": ""
     },
@@ -1246,7 +1246,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR12-Cm8lLrc_.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Daño base de Exaltación del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
+      "description": "Daño base de Exaltación del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
       "cardImages": [],
       "realm": ""
     },
@@ -1259,7 +1259,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR13-YyBvOqFQ.webp",
       "stat": "Maestría de reino",
       "range": "18–36",
-      "description": "Efecto único de equipo: Daño base de la Carta de Comando del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
+      "description": "Daño base de la Carta de Comando del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
       "cardImages": [],
       "realm": ""
     },
@@ -1272,7 +1272,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR14-BBtwhBJT.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Cada vez que se juega una carta del portador, gana 20 / 30 / 40 / 50 de Llave de plata. Este efecto puede activarse hasta 3 veces por turno.",
+      "description": "Cada vez que se juega una carta del portador, gana 20 / 30 / 40 / 50 de Llave de plata. Este efecto puede activarse hasta 3 veces por turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -1285,7 +1285,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR15-DNEqWBeG.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Al inicio de la exploración, agrega una \"Defensa\" del portador al mazo, aumentando el Escudo de la \"Defensa\" del portador en un 22 / 28 / 34 / 40%.",
+      "description": "Al inicio de la exploración, agrega una \"Defensa\" del portador al mazo, aumentando el Escudo de la \"Defensa\" del portador en un 22 / 28 / 34 / 40%.",
       "cardImages": [],
       "realm": ""
     },
@@ -1298,7 +1298,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR16-BhyOIC3n.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Al inicio de la exploración, agrega un \"Golpe\" del portador al mazo, aumentando el daño base del \"Golpe\" del portador en un 22 / 28 / 34 / 40%.",
+      "description": "Al inicio de la exploración, agrega un \"Golpe\" del portador al mazo, aumentando el daño base del \"Golpe\" del portador en un 22 / 28 / 34 / 40%.",
       "cardImages": [],
       "realm": ""
     },
@@ -1311,7 +1311,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR17-Bncfl_PY.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Generación de escudos y Veneno infligido del portador +4 / 6 / 8 / 10%. Al activar Resistencia a la muerte, todos los Despertadores ganan 9 / 11 / 13 / 15% de Probabilidad crítica temporal y Daño crítico temporal. Si Lily lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La magia de las historias\".",
+      "description": "Generación de escudos y Veneno infligido del portador +4 / 6 / 8 / 10%. Al activar Resistencia a la muerte, todos los Despertadores ganan 9 / 11 / 13 / 15% de Probabilidad crítica temporal y Daño crítico temporal. Si Lily lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La magia de las historias\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1324,7 +1324,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR18-CtgnnYMK.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Generación de escudos del portador y Generación de Contraataque +4 / 6 / 8 / 10%. Cuando son atacados, hay un 70 / 80 / 90 / 100% de probabilidad de que todos los Despertadores ganen 1 de Aliemus. Si Wanda lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Feast of Flames\".",
+      "description": "Generación de escudos del portador y Generación de Contraataque +4 / 6 / 8 / 10%. Cuando son atacados, hay un 70 / 80 / 90 / 100% de probabilidad de que todos los Despertadores ganen 1 de Aliemus. Si Wanda lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Feast of Flames\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1337,7 +1337,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR19-DxAyLEwg.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Al final del turno, el portador gana 5 de Aliemus. Al recibir Daño activo y Daño de tentáculo, obtienes un Escudo igual al 1.5 / 2 / 2.5 / 3% del daño al inicio del siguiente turno. Si el Reino actual es Caro, gana Horno carmesí igual al 1.5 / 2 / 2.5 / 3% del daño. Si Salvador lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Soul Shepherd\".",
+      "description": "Al final del turno, el portador gana 5 de Aliemus. Al recibir Daño activo y Daño de tentáculo, obtienes un Escudo igual al 1.5 / 2 / 2.5 / 3% del daño al inicio del siguiente turno. Si el Reino actual es Caro, gana Horno carmesí igual al 1.5 / 2 / 2.5 / 3% del daño. Si Salvador lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Soul Shepherd\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1350,7 +1350,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR20-CJbDGfSN.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: El portador cambia a Persona Bacalao de Plata después de que comienza la exploración. Cambiará entre Persona Bacalao de Plata y Persona Gato después de usar Exaltación.\nBacalao de Plata: Gana 25 / 30 / 35 / 40 de Llave de plata después de infligir daño activo. Gato: Obtienes un aumento temporal de Daño crítico de +1 / 2 / 3 / 4% después de infligir daño activo. Estos efectos comparten un máximo de 5 activaciones por turno. Si está equipado en 24, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Curación múltiple\".",
+      "description": "El portador cambia a Persona Bacalao de Plata después de que comienza la exploración. Cambiará entre Persona Bacalao de Plata y Persona Gato después de usar Exaltación.\nBacalao de Plata: Gana 25 / 30 / 35 / 40 de Llave de plata después de infligir daño activo. Gato: Obtienes un aumento temporal de Daño crítico de +1 / 2 / 3 / 4% después de infligir daño activo. Estos efectos comparten un máximo de 5 activaciones por turno. Si está equipado en 24, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Curación múltiple\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1363,7 +1363,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR21-Bsx3SQ3h.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Al comienzo de la batalla, el portador gana 25 acumulaciones de \"Nieve\". Jugar una carta otorga 2 de Aliemus y elimina 1 acumulación. Una vez que se eliminan todas las acumulaciones de \"Nieve\", el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica. Si está equipado en Helot: Catena, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Hasta que se derrita la nieve\".",
+      "description": "El daño base del portador +9 / 11 / 13 / 15%. Al comienzo de la batalla, el portador gana 25 acumulaciones de \"Nieve\". Jugar una carta otorga 2 de Aliemus y elimina 1 acumulación. Una vez que se eliminan todas las acumulaciones de \"Nieve\", el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica. Si está equipado en Helot: Catena, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Hasta que se derrita la nieve\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1376,7 +1376,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR22-DWQhNFeP.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Después del inicio de la batalla, obtienes Poder igual al 5 / 6 / 7 / 8% del ATQ del portador. Si el reino actual es Aequor, también aumenta el Daño de tentáculo en un 5 / 6 / 7 / 8% del ATQ del portador. Si Miryam lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacrificio del Abismo\".",
+      "description": "Después del inicio de la batalla, obtienes Poder igual al 5 / 6 / 7 / 8% del ATQ del portador. Si el reino actual es Aequor, también aumenta el Daño de tentáculo en un 5 / 6 / 7 / 8% del ATQ del portador. Si Miryam lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacrificio del Abismo\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1389,7 +1389,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR23-DOKqYa_R.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, obtiene Poder igual al 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si el Reino actual es Caro, luego de lanzar Exaltación, Fusión de embriones +4% / 6% / 8% / 10%. Si lo equipa Thais, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Deseos carnales\".",
+      "description": "Después de que el portador libera Exaltación, obtiene Poder igual al 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si el Reino actual es Caro, luego de lanzar Exaltación, Fusión de embriones +4% / 6% / 8% / 10%. Si lo equipa Thais, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Deseos carnales\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1402,7 +1402,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR24-DFJpWXvK.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, roba 1 Carta de Comando del portador y tiene un 40 / 60 / 80 / 100% de probabilidad de reducir su Costo de Aritmética en 1. Cada vez que se activa Resistencia a la muerte, este efecto se repite una vez. Si Horla lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Antes de que la primavera se desvanezca\".",
+      "description": "Al comienzo de la batalla, roba 1 Carta de Comando del portador y tiene un 40 / 60 / 80 / 100% de probabilidad de reducir su Costo de Aritmética en 1. Cada vez que se activa Resistencia a la muerte, este efecto se repite una vez. Si Horla lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Antes de que la primavera se desvanezca\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1415,7 +1415,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR25-CflF7Fnf.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: El daño infligido por el portador +6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, cada vez que se activa Devorar, el daño infligido por el portador aumenta aún más en un 3% del ATQ del portador. Si Sorel lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Epístola a la Rosa\".",
+      "description": "El daño infligido por el portador +6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, cada vez que se activa Devorar, el daño infligido por el portador aumenta aún más en un 3% del ATQ del portador. Si Sorel lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Epístola a la Rosa\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1428,7 +1428,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR26-Bito2Sq0.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%. Después de desatar Pose, todos los Despertadores ganan 4 / 6 / 8 / 10% de Probabilidad crítica temporal y Daño crítico temporal, pero incurren en un Sacrificio del 3% de PS máximo. Si el Reino actual es Aequor, desatar Pose también aumenta el Daño de tentáculo en un 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si Murphy lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Las estrellas son propicias\".",
+      "description": "Generación de escudos del portador +4 / 6 / 8 / 10%. Después de desatar Pose, todos los Despertadores ganan 4 / 6 / 8 / 10% de Probabilidad crítica temporal y Daño crítico temporal, pero incurren en un Sacrificio del 3% de PS máximo. Si el Reino actual es Aequor, desatar Pose también aumenta el Daño de tentáculo en un 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si Murphy lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Las estrellas son propicias\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1441,7 +1441,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR27-BoH46fAe.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Incrementa la Probabilidad crítica del portador en un 5 / 6 / 7 / 8%. Gana 3 / 4 / 5 / 6 Sigilos Negros al matar a un enemigo, hasta 3 veces durante la exploración. Luego de 3 activaciones, la Probabilidad crítica del portador permanentemente +3 / 4 / 5 / 6% para el resto de la exploración. Si Ryker lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Manual del detective\".",
+      "description": "Incrementa la Probabilidad crítica del portador en un 5 / 6 / 7 / 8%. Gana 3 / 4 / 5 / 6 Sigilos Negros al matar a un enemigo, hasta 3 veces durante la exploración. Luego de 3 activaciones, la Probabilidad crítica del portador permanentemente +3 / 4 / 5 / 6% para el resto de la exploración. Si Ryker lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Manual del detective\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1454,7 +1454,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR28-D0xuX-X2.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Después de que comience la batalla, obtienes Llave de plata equivalente al 200 / 300 / 400 / 500% de la Regeneración de Llave de plata del portador. Después de la primera vez que lanzas una Pose en cada batalla, este efecto se activa nuevamente. Si Tawil lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Portal de todos los reinos\".",
+      "description": "Después de que comience la batalla, obtienes Llave de plata equivalente al 200 / 300 / 400 / 500% de la Regeneración de Llave de plata del portador. Después de la primera vez que lanzas una Pose en cada batalla, este efecto se activa nuevamente. Si Tawil lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Portal de todos los reinos\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1467,7 +1467,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR29-QJ1aWbcY.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Al final del turno, el portador gana 5 de Aliemus. Después de que el portador libera Exaltación, la siguiente Carta de Comando jugada por el portador en este turno aumenta su Probabilidad crítica, Daño crítico, Escudo y recuperación de salud en un 11 / 14 / 17 / 20%. Si Hameln lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sinfonía invisible\".",
+      "description": "Al final del turno, el portador gana 5 de Aliemus. Después de que el portador libera Exaltación, la siguiente Carta de Comando jugada por el portador en este turno aumenta su Probabilidad crítica, Daño crítico, Escudo y recuperación de salud en un 11 / 14 / 17 / 20%. Si Hameln lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sinfonía invisible\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1480,7 +1480,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR30-MeWFvOZL.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, el portador gana Aliemus igual al 70 / 80 / 90 / 100% de la regeneración de Aliemus del portador. Después de que el portador libera Exaltación por primera vez en cada batalla, este efecto se repite una vez. Si está equipado en Doll: Inferno, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"A medio paso\".",
+      "description": "Al comienzo de la batalla, el portador gana Aliemus igual al 70 / 80 / 90 / 100% de la regeneración de Aliemus del portador. Después de que el portador libera Exaltación por primera vez en cada batalla, este efecto se repite una vez. Si está equipado en Doll: Inferno, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"A medio paso\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1493,7 +1493,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR31-uCx0p4Yo.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, otorga el efecto \"Reinado imperecedero\" a todas las Cartas de Comando en la Pila de Robo con un consumo de Aritmética mayor o igual a 3. Esta carta tiene el efecto Retener. Después de jugarse, todos los Despertadores aumentan temporalmente su Probabilidad crítica en un 4 / 6 / 8 / 10% y eliminan \"Reinado imperecedero\". Si el Reino actual es Aequor, gana 1 de Aritmética después de que se elimine \"Reinado imperecedero\". Si está equipado en Tulu, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El regreso del soberano\".",
+      "description": "Al comienzo de la batalla, otorga el efecto \"Reinado imperecedero\" a todas las Cartas de Comando en la Pila de Robo con un consumo de Aritmética mayor o igual a 3. Esta carta tiene el efecto Retener. Después de jugarse, todos los Despertadores aumentan temporalmente su Probabilidad crítica en un 4 / 6 / 8 / 10% y eliminan \"Reinado imperecedero\". Si el Reino actual es Aequor, gana 1 de Aritmética después de que se elimine \"Reinado imperecedero\". Si está equipado en Tulu, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El regreso del soberano\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1506,7 +1506,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR33-Cal9go0p.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Si el Reino actual es Caro, siempre que el portador mate a un enemigo, acumula Horno carmesí igual al 8 / 12 / 16 / 20% del ATQ del portador. Si Doresain lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Estética necrótica\".",
+      "description": "El daño base del portador +9 / 11 / 13 / 15%. Si el Reino actual es Caro, siempre que el portador mate a un enemigo, acumula Horno carmesí igual al 8 / 12 / 16 / 20% del ATQ del portador. Si Doresain lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Estética necrótica\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1519,7 +1519,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR34-CblJpWwQ.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: La base de daño infligida por la primera Carta de Comando utilizada por el portador en cada turno +30 / 40 / 50 / 60%. Si ingresan al Espacio Ultra, el portador gana 5 / 6 / 7 / 8 de Aliemus. Si está equipado en Daffodil, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El fantasma de la ciudad lluviosa\".",
+      "description": "La base de daño infligida por la primera Carta de Comando utilizada por el portador en cada turno +30 / 40 / 50 / 60%. Si ingresan al Espacio Ultra, el portador gana 5 / 6 / 7 / 8 de Aliemus. Si está equipado en Daffodil, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El fantasma de la ciudad lluviosa\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1532,7 +1532,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR35-tJNV91B1.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Regeneración de Llave de plata, daño final de Exaltación & Escudo del portador +5 / 6 / 7 / 8%. Si está equipado en Murphy: Fauxborn, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante los \"Ritos del Nacimiento Divino\".",
+      "description": "Regeneración de Llave de plata, daño final de Exaltación & Escudo del portador +5 / 6 / 7 / 8%. Si está equipado en Murphy: Fauxborn, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante los \"Ritos del Nacimiento Divino\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1545,7 +1545,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR39-R0gRED-K.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Generación de escudos del portador +6 / 8 / 10 / 12%. Al final del turno, obtienes un escudo igual al 4 / 6 / 8 / 10% de la DEF del portador, que es +2% de la DEF del portador por turno. Si Castor lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Prisionero reflejado\".",
+      "description": "Generación de escudos del portador +6 / 8 / 10 / 12%. Al final del turno, obtienes un escudo igual al 4 / 6 / 8 / 10% de la DEF del portador, que es +2% de la DEF del portador por turno. Si Castor lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Prisionero reflejado\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1558,7 +1558,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR40-B6nQ5IQJ.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: En la Ronda Ultra: Gana 3 acumulaciones de Encendido. Cuando el portador juega una Carta de Comando, consume 1 acumulación para aumentar su daño final y generación de escudos en un 9 / 11 / 13 / 15%. Si está equipado en Pollux, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Everbright Nightfall\".",
+      "description": "En la Ronda Ultra: Gana 3 acumulaciones de Encendido. Cuando el portador juega una Carta de Comando, consume 1 acumulación para aumentar su daño final y generación de escudos en un 9 / 11 / 13 / 15%. Si está equipado en Pollux, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Everbright Nightfall\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1571,7 +1571,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR41-CeW6SnST.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Al comienzo de la batalla, obtienes un escudo equivalente al 15 / 20 / 25 / 30% de la DEF del portador. Después de activar Resistencia a la muerte, activa este efecto nuevamente al inicio del siguiente turno. Si está equipado en Corposant, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Bajo la tempestad\".",
+      "description": "Al comienzo de la batalla, obtienes un escudo equivalente al 15 / 20 / 25 / 30% de la DEF del portador. Después de activar Resistencia a la muerte, activa este efecto nuevamente al inicio del siguiente turno. Si está equipado en Corposant, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Bajo la tempestad\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1584,7 +1584,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR42-DQt4BUFN.webp",
       "stat": "Aliemus",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Después de que el portador desata Exaltación, obtiene 1 acumulación de Colaboración. La próxima Exaltación de otros Despertadores en este turno puede consumir Colaboración, aumentando su Probabilidad crítica en un 13 / 17 / 21 / 25%, y el Despertador que consume Colaboración gana un Aliemus igual al 13 / 17 / 21 / 25% de la Regeneración de Aliemus del portador. Si está equipado en Pickman, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El lado oscuro del lienzo\".",
+      "description": "Después de que el portador desata Exaltación, obtiene 1 acumulación de Colaboración. La próxima Exaltación de otros Despertadores en este turno puede consumir Colaboración, aumentando su Probabilidad crítica en un 13 / 17 / 21 / 25%, y el Despertador que consume Colaboración gana un Aliemus igual al 13 / 17 / 21 / 25% de la Regeneración de Aliemus del portador. Si está equipado en Pickman, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El lado oscuro del lienzo\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1597,7 +1597,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR43-BrO1J1TK.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Después de jugar 5 de las Cartas de Comando del portador, el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica temporal. Este efecto sólo puede activarse una vez por turno. Si está equipado en Kathigu-Ra, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Un millón de soles descienden\".",
+      "description": "El daño base del portador +9 / 11 / 13 / 15%. Después de jugar 5 de las Cartas de Comando del portador, el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica temporal. Este efecto sólo puede activarse una vez por turno. Si está equipado en Kathigu-Ra, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Un millón de soles descienden\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1610,7 +1610,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR44-AtXqrxzQ.webp",
       "stat": "Resistencia a la Muerte",
       "range": "25.2%–50.4%",
-      "description": "Efecto único de equipo: Después del primer lanzamiento de Pose en cada turno, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 \"Golpe\" del portador. Si está equipado en Mouchette, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacramento envuelto en niebla\".",
+      "description": "Después del primer lanzamiento de Pose en cada turno, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 \"Golpe\" del portador. Si está equipado en Mouchette, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacramento envuelto en niebla\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1623,7 +1623,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR45-Df_SOl8t.webp",
       "stat": "Amplificación de daño",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Inflicción de Veneno fija y Disparador de Veneno del portador +4 / 6 / 8 / 10%. El portador gana 4 / 6 / 8 / 10 de Aliemus la primera vez que activa Resonancia en cada turno. Si Xu lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Susurros de Huangpu\".",
+      "description": "Inflicción de Veneno fija y Disparador de Veneno del portador +4 / 6 / 8 / 10%. El portador gana 4 / 6 / 8 / 10 de Aliemus la primera vez que activa Resonancia en cada turno. Si Xu lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Susurros de Huangpu\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1636,7 +1636,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR46-BoOYMFgN.webp",
       "stat": "Maestría de reino",
       "range": "18–36",
-      "description": "Efecto único de equipo: Carga de oleaje furioso: gana Maestría del Reino temporal igual al 11 / 14 / 17 / 20% de tu Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento. Si está equipado en Vortice, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La llamada de Moskstraumen\".",
+      "description": "Carga de oleaje furioso: gana Maestría del Reino temporal igual al 11 / 14 / 17 / 20% de tu Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento. Si está equipado en Vortice, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La llamada de Moskstraumen\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1649,7 +1649,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR36-BUXtZMsC.webp",
       "stat": "Maestría de reino",
       "range": "18–36",
-      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%, y cuando el portador usa Persecución, Amplificación temporal +9 / 11 / 13 / 15%, hasta 5 veces por turno. Si está equipado en Arachne, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Tejedora de ataduras\".",
+      "description": "Generación de escudos del portador +4 / 6 / 8 / 10%, y cuando el portador usa Persecución, Amplificación temporal +9 / 11 / 13 / 15%, hasta 5 veces por turno. Si está equipado en Arachne, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Tejedora de ataduras\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1662,7 +1662,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR32-Dv48xjUy.webp",
       "stat": "Llave de Plata",
       "range": "10.8–21.6",
-      "description": "Efecto único de equipo: Aumenta la regeneración de Llave de plata del portador en un 4 / 6 / 8 / 10%. Al comienzo de la primera batalla, inflige 1 acumulación de Debilidad y Vulnerable a todos los enemigos. Si está equipado en Clementine, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Enterrado en la memoria\".",
+      "description": "Aumenta la regeneración de Llave de plata del portador en un 4 / 6 / 8 / 10%. Al comienzo de la primera batalla, inflige 1 acumulación de Debilidad y Vulnerable a todos los enemigos. Si está equipado en Clementine, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Enterrado en la memoria\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1675,7 +1675,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR49-tJ1CXOCN.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Carga del horno: el portador gana Aliemus igual al 4 / 6 / 8 / 10% del Aliemus base. Si Saya lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Renacimiento invertido\".",
+      "description": "Carga del horno: el portador gana Aliemus igual al 4 / 6 / 8 / 10% del Aliemus base. Si Saya lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Renacimiento invertido\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1688,7 +1688,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR50-Cu18QQOs.webp",
       "stat": "Daño crítico",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Efecto de Poder reducido del portador +9 / 11 / 13 / 15%. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 9 / 11 / 13 / 15% del Daño crítico base del portador. Si está equipado en Pontos, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Ebwynnos por siempre\".",
+      "description": "Efecto de Poder reducido del portador +9 / 11 / 13 / 15%. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 9 / 11 / 13 / 15% del Daño crítico base del portador. Si está equipado en Pontos, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Ebwynnos por siempre\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1701,7 +1701,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR47-B-iCMmEk.webp",
       "stat": "Sigilo Negro",
       "range": "5.4%–10.8%",
-      "description": "Efecto único de equipo: Daño crítico del \"Golpe\" del portador +20 / 30 / 40 / 50%. Si está equipado en Lotan: Cetarchon, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Juego de Leviatán\".",
+      "description": "Daño crítico del \"Golpe\" del portador +20 / 30 / 40 / 50%. Si está equipado en Lotan: Cetarchon, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Juego de Leviatán\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1714,7 +1714,7 @@
       "image": "assets/builder-wheels/serene-truth-Bp0r5Z5w.webp",
       "stat": "Maestría de reino",
       "range": "18–36",
-      "description": "Efecto único de equipo: Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando obtendrá Escudo base +22 / 28 / 34 / 40%. Si está equipado en Caraboo, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Luna nueva y nieve profunda\".",
+      "description": "Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando obtendrá Escudo base +22 / 28 / 34 / 40%. Si está equipado en Caraboo, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Luna nueva y nieve profunda\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1727,7 +1727,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR51-BVOr4DxT.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: La \"Exaltación\" del portador genera +9 / 11 / 13 / 15% de Escudo base y Poder fijo. Si está equipado en Ogier: Oathbound, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Si la gloria se desvanece\".",
+      "description": "La \"Exaltación\" del portador genera +9 / 11 / 13 / 15% de Escudo base y Poder fijo. Si está equipado en Ogier: Oathbound, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Si la gloria se desvanece\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1740,7 +1740,7 @@
       "image": "assets/builder-wheels/Weapon_Full_SR52-I6GEoXqk.webp",
       "stat": "Probabilidad crítica",
       "range": "7.2%–14.4%",
-      "description": "Efecto único de equipo: Efectos de Corrosión fija del portador +15 / 20 / 25 / 30%, y Recuperación de PS fija de Exaltación +9 / 11 / 13 / 15%. Si Vivian lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Y luego no hubo ninguno\".",
+      "description": "Efectos de Corrosión fija del portador +15 / 20 / 25 / 30%, y Recuperación de PS fija de Exaltación +9 / 11 / 13 / 15%. Si Vivian lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Y luego no hubo ninguno\".",
       "cardImages": [],
       "realm": ""
     },
@@ -1766,7 +1766,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P01-DiGM9Hto.webp",
       "stat": "Aliemus",
       "range": "1.2–2.4",
-      "description": "Efecto único de equipo: Después de una batalla normal, puedes optar por renunciar a una Oración y aumentar el PS máximo en un 11 / 14 / 17 / 20%. Tiene efecto hasta 2 veces. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Origen en 1.",
+      "description": "Después de una batalla normal, puedes optar por renunciar a una Oración y aumentar el PS máximo en un 11 / 14 / 17 / 20%. Tiene efecto hasta 2 veces. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Origen en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1779,7 +1779,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P02-CkXLtPA9.webp",
       "stat": "Llave de Plata",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: El número de espacios para reliquias pasa a ser 3, siendo uno de ellos un espacio para reliquias malditas. Comprar una Reliquia maldita otorga 9 / 11 / 13 / 15 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Supremacía en 1.",
+      "description": "El número de espacios para reliquias pasa a ser 3, siendo uno de ellos un espacio para reliquias malditas. Comprar una Reliquia maldita otorga 9 / 11 / 13 / 15 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Supremacía en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1792,7 +1792,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P03-BH18qH5r.webp",
       "stat": "Probabilidad crítica",
       "range": "2.4%–4.8%",
-      "description": "Efecto único de equipo: Después de que comienza cada etapa, todos los Despertadores ganan 11 / 14 / 17 / 20 de Aliemus. Al comienzo de una batalla contra jefes, roba 2 cartas. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Potencial en 1.",
+      "description": "Después de que comienza cada etapa, todos los Despertadores ganan 11 / 14 / 17 / 20 de Aliemus. Al comienzo de una batalla contra jefes, roba 2 cartas. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Potencial en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1805,7 +1805,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P04-J0eEUE5B.webp",
       "stat": "Sigilo Negro",
       "range": "1.8%–3.6%",
-      "description": "Efecto único de equipo: Intentos de actualización de la tienda D-Mark +1, costo de actualización reducido por 2 / 3 / 4 / 5 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Dominio en 1.",
+      "description": "Intentos de actualización de la tienda D-Mark +1, costo de actualización reducido por 2 / 3 / 4 / 5 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Dominio en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1818,7 +1818,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P05-AJazX4DS.webp",
       "stat": "Amplificación de daño",
       "range": "2.4%–4.8%",
-      "description": "Efecto único de equipo: Reducir el costo de las Cartas de Despertar en la Tienda D-Mark de 9 / 11 / 13 / 15 de Sigilos Negros. La Carta de Despertar del portador gana Innato. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Ejecución en 1.",
+      "description": "Reducir el costo de las Cartas de Despertar en la Tienda D-Mark de 9 / 11 / 13 / 15 de Sigilos Negros. La Carta de Despertar del portador gana Innato. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Ejecución en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1831,7 +1831,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P06-CpiXsyxe.webp",
       "stat": "Resistencia a la Muerte",
       "range": "8.4%–16.8%",
-      "description": "Efecto único de equipo: Después de que termina cada batalla, el Despertador con el Aliemus más bajo gana 35 / 40 / 45 / 50 de Aliemus. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Corrosión en 1.",
+      "description": "Después de que termina cada batalla, el Despertador con el Aliemus más bajo gana 35 / 40 / 45 / 50 de Aliemus. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Corrosión en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1844,7 +1844,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P07-CcdhTH2C.webp",
       "stat": "Probabilidad crítica",
       "range": "2.4%–4.8%",
-      "description": "Efecto único de equipo: Recupera el 2 / 3 / 4 / 5% de PS perdido después de recorrer una nueva casilla. Después de usar una Gnosis de Emergencia, aumenta la Probabilidad crítica y el Daño crítico de todos los Despertadores en un 100%. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Discernimiento en 1.",
+      "description": "Recupera el 2 / 3 / 4 / 5% de PS perdido después de recorrer una nueva casilla. Después de usar una Gnosis de Emergencia, aumenta la Probabilidad crítica y el Daño crítico de todos los Despertadores en un 100%. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Discernimiento en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1857,7 +1857,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P08-BTkeuu3F.webp",
       "stat": "Maestría de reino",
       "range": "6–12",
-      "description": "Efecto único de equipo: Después de que comience cada etapa, obtiene 400 / 600 / 800 / 1000 de Llave de plata. Al comienzo de una batalla contra jefes, gana 2 de Aritmética. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Decadencia en 1.",
+      "description": "Después de que comience cada etapa, obtiene 400 / 600 / 800 / 1000 de Llave de plata. Al comienzo de una batalla contra jefes, gana 2 de Aritmética. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Decadencia en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1870,7 +1870,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P09-C2PM0cUs.webp",
       "stat": "Resistencia a la Muerte",
       "range": "8.4%–16.8%",
-      "description": "Efecto único de equipo: Después de que comience la Batalla contra el jefe, consume hasta 50 de Sigilos Negros, y cada punto de Sigilo Negro consumido otorga 2 / 3 / 4 / 5% de Resistencia a la muerte. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Sacrificio de Sangre en 1.",
+      "description": "Después de que comience la Batalla contra el jefe, consume hasta 50 de Sigilos Negros, y cada punto de Sigilo Negro consumido otorga 2 / 3 / 4 / 5% de Resistencia a la muerte. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Sacrificio de Sangre en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1883,7 +1883,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P10-Cq13IQhL.webp",
       "stat": "Amplificación de daño",
       "range": "2.4%–4.8%",
-      "description": "Efecto único de equipo: Después de que termina una batalla normal, la cantidad de Oraciones disponibles se convierte en 4. Las Oraciones en las cartas del portador tienen un 15 / 20 / 25 / 30% de probabilidad de actualizarse a Avanzado. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Argenta en 1.",
+      "description": "Después de que termina una batalla normal, la cantidad de Oraciones disponibles se convierte en 4. Las Oraciones en las cartas del portador tienen un 15 / 20 / 25 / 30% de probabilidad de actualizarse a Avanzado. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Argenta en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1896,7 +1896,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P11-D0_l0QbE.webp",
       "stat": "Llave de Plata",
       "range": "3.6–7.2",
-      "description": "Efecto único de equipo: Las áreas de descanso brindan una opción adicional: Destruir hasta 3 Cartas de Síntomas, obtener 11 / 14 / 17 / 20 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Desbordamiento en 1.",
+      "description": "Las áreas de descanso brindan una opción adicional: Destruir hasta 3 Cartas de Síntomas, obtener 11 / 14 / 17 / 20 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Desbordamiento en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1909,7 +1909,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P12-DvZKC4W4.webp",
       "stat": "Maestría de reino",
       "range": "6–12",
-      "description": "Efecto único de equipo: Las Cartas de Síntomas se pueden vender por 13 / 17 / 21 / 25 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Confluencia en 1.",
+      "description": "Las Cartas de Síntomas se pueden vender por 13 / 17 / 21 / 25 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Confluencia en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1922,7 +1922,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P13-jBM-uhDI.webp",
       "stat": "Daño crítico",
       "range": "3.6%–7.2%",
-      "description": "Efecto único de equipo: Incrementa la recuperación de PS en Áreas de descanso en un 22 / 28 / 34 / 40%. Después de elegir recuperar PS, agrega 2 cartas derivadas: Perspicacia al mazo. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Entrelazar en 1.",
+      "description": "Incrementa la recuperación de PS en Áreas de descanso en un 22 / 28 / 34 / 40%. Después de elegir recuperar PS, agrega 2 cartas derivadas: Perspicacia al mazo. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Entrelazar en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1935,7 +1935,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P14-t9U1LhPl.webp",
       "stat": "Daño crítico",
       "range": "3.6%–7.2%",
-      "description": "Efecto único de equipo: Después de que termine cada batalla, gana 400 / 600 / 800 / 1000 de Llave de plata. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el número del conjunto Ultra en 1.",
+      "description": "Después de que termine cada batalla, gana 400 / 600 / 800 / 1000 de Llave de plata. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el número del conjunto Ultra en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1948,7 +1948,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P16-DZbBG72k.webp",
       "stat": "Sigilo Negro",
       "range": "1.8%–3.6%",
-      "description": "Efecto único de equipo: Visión +1 durante la exploración, gana 15 / 20 / 25 / 30 de Sigilos Negros después de que el mapa se revele por completo. Al inicio de las batallas contra jefes, inflige Debilidad y Vulnerable a todos los enemigos durante 1 turno. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Aequor en 1.",
+      "description": "Visión +1 durante la exploración, gana 15 / 20 / 25 / 30 de Sigilos Negros después de que el mapa se revele por completo. Al inicio de las batallas contra jefes, inflige Debilidad y Vulnerable a todos los enemigos durante 1 turno. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Aequor en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1961,7 +1961,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P15-BtXN80ul.webp",
       "stat": "Aliemus",
       "range": "1.2–2.4",
-      "description": "Efecto único de equipo: Después de que comience cada etapa, gana 15 / 20 / 25 / 30 de Sigilos Negros. Capacidad de reliquias +2. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Caro en 1.",
+      "description": "Después de que comience cada etapa, gana 15 / 20 / 25 / 30 de Sigilos Negros. Capacidad de reliquias +2. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Caro en 1.",
       "cardImages": [],
       "realm": ""
     },
@@ -1975,7 +1975,7 @@
       "stat": "Llave de Plata",
       "range": "",
       "value": "5.4",
-      "description": "Efecto único de equipo: Si el portador es \"Ramona\", la afinidad obtenida de investigaciones exitosas +50%.",
+      "description": "Si el portador es \"Ramona\", la afinidad obtenida de investigaciones exitosas +50%.",
       "cardImages": [],
       "realm": ""
     },
@@ -1989,7 +1989,7 @@
       "stat": "Llave de Plata",
       "range": "",
       "value": "5.4",
-      "description": "Efecto único de equipo: Si el portador es \"Ramona: Timeworn\", la afinidad obtenida por otros Despertadores de investigaciones exitosas +50%, pero el portador no gana ninguna afinidad.",
+      "description": "Si el portador es \"Ramona: Timeworn\", la afinidad obtenida por otros Despertadores de investigaciones exitosas +50%, pero el portador no gana ninguna afinidad.",
       "cardImages": [],
       "realm": ""
     }
