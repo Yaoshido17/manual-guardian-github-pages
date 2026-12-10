@@ -2,6 +2,11 @@
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const key = value => normalize(value).replace(/[^a-z0-9]/g, "");
   const realms = { chaos: "Caos", aequor: "Aequor", caro: "Caro", ultra: "Ultra" };
+  const arco2Characters = new Set([
+    "Doll: Inferno", "Kathigu-Ra", "Mouchette", "Lotan: Cetarchon", "Ogier: Oathbound",
+    "Vivian", "Corposant", "Murphy: Fauxborn", "Vortice", "Pontos", "Doresain", "Pickman",
+    "Xu", "Saya", "Caraboo", "Clementine", "Castor", "Pollux", "Arachne"
+  ].map(key));
   let galleryRoot = null;
   let galleryGrid = null;
   let galleryEmpty = null;
@@ -12,12 +17,18 @@
   let dialog = null;
   let dialogBody = null;
   let dialogTitle = null;
+  let dialogArc = null;
   let cards = [];
 
   function guideName(entry) {
     return (entry.querySelector("summary .entry-title")?.textContent || "")
       .replace(/\s*[·-]\s*(?:guía del personaje|continuación).*$/i, "")
       .trim();
+  }
+
+  function characterArc(name) {
+    const normalizedName = key(name) === "dollinfierno" ? "dollinferno" : key(name);
+    return arco2Characters.has(normalizedName) ? "Arco 2" : "Arco 1";
   }
 
   function portraitName(name) {
@@ -42,7 +53,9 @@
     eyebrow.textContent = "Guía individual";
     dialogTitle = document.createElement("h2");
     dialogTitle.id = "character-gallery-dialog-title";
-    heading.append(eyebrow, dialogTitle);
+    dialogArc = document.createElement("span");
+    dialogArc.className = "character-gallery__dialog-arc";
+    heading.append(eyebrow, dialogTitle, dialogArc);
     const close = document.createElement("button");
     close.type = "button";
     close.className = "character-gallery__close";
@@ -120,6 +133,7 @@
     currentGuide = entry;
     currentBody = body;
     dialogTitle.textContent = guideName(entry);
+    dialogArc.textContent = characterArc(guideName(entry));
     dialog.className = `character-gallery__dialog character-entry realm-${entry.dataset.realm || ""}`;
     dialogBody.replaceChildren(body);
     if (!dialog.open) {
@@ -169,7 +183,13 @@
     const realm = document.createElement("span");
     realm.className = `character-gallery__realm realm-${entry.dataset.realm || ""}`;
     realm.textContent = realms[entry.dataset.realm] || "Personaje";
-    open.append(art, label, realm);
+    const arc = document.createElement("span");
+    arc.className = "character-gallery__arc";
+    arc.textContent = characterArc(name);
+    const metadata = document.createElement("span");
+    metadata.className = "character-gallery__metadata";
+    metadata.append(realm, arc);
+    open.append(art, label, metadata);
 
     const favorite = document.createElement("button");
     favorite.type = "button";
