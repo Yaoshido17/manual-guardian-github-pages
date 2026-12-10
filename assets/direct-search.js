@@ -8,7 +8,6 @@
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const categoryNames = {
     personajes: "Personajes",
-    "tier-general": "Tier lists generales",
     ruedas: "Ruedas",
     mecanicas: "Pactos y mecánicas",
     modos: "Modos de juego",

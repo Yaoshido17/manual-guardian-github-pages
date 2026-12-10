@@ -6,7 +6,6 @@
   const appUrl = path => new URL(path, appRoot).href;
 
   const sectionFiles = {
-    "tier-general": ["sections/cat-inicio.html"],
     personajes: ["sections/cat-tier.html", "sections/cat-personajes.html", "sections/cat-ajustes.html"],
     ruedas: ["sections/cat-ruedas.html"],
     mecanicas: ["sections/cat-mecanicas.html"],
