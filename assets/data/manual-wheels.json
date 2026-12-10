@@ -1,1070 +1,1842 @@
 {
-  "source": "Manual del Guardián",
-  "count": 78,
+  "source": "Constructor de equipos · Manual del Guardián II",
+  "count": 153,
   "wheels": [
     {
       "id": 1,
-      "name": "Special Training",
-      "type": "Rueda Atacante",
-      "tier": "C",
-      "image": "assets/image105.webp",
-      "description": "Especializada en maximizar la probabilidad crítica a través de su estadística principal y su pasiva. Al no ofrecer utilidad adicional o efectos secundarios, funciona simplemente como una alternativa genérica para cualquier DPS.",
-      "cardImages": [
-        "assets/image104.webp",
-        "assets/image108.webp",
-        "assets/image107.webp",
-        "assets/image106.webp"
-      ]
+      "name": "Rebobinando el tiempo",
+      "originalName": "Rewinding Time",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C01-CST1iG6s.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Siempre que se juega una de las cartas del portador, hay un 30 / 40 / 50 / 60% de probabilidad de devolverla a la mano desde la pila de descarte. Este efecto se activa solo una vez por turno.",
+      "cardImages": []
     },
     {
       "id": 2,
-      "name": "School Day",
-      "type": "Rueda Soporte",
-      "tier": "C",
-      "image": "assets/image112.webp",
-      "description": "Genera energía para el portador fuera de combate al actualizar la tienda. Más allá de esta mecánica nicho, su valor real radica en su aporte de Sigilo Negro para el equipo.",
-      "cardImages": [
-        "assets/image109.webp",
-        "assets/image111.webp",
-        "assets/image110.webp"
-      ]
+      "name": "Ascensión inmortal",
+      "originalName": "Deathless Ascent",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C02-DdfAt6Cr.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Recuperación de PS +13 / 17 / 21 / 25% de la carta de comando del portador.\nAntes que el portador use Exaltación, concede a todos los demás Despertadores 5 / 6 / 7 / 8 Aliemus. Si los Despertados tienen vulnerabilidad, Aliemus concedido se duplica.",
+      "cardImages": []
     },
     {
       "id": 3,
-      "name": "Dear Papa Noel",
-      "type": "Rueda Soporte",
-      "tier": "C",
-      "image": "assets/image114.webp",
-      "description": "Su pasiva te deja comprar un objeto en la tienda de manera gratuita una vez por investigación. Fuera de esta bonificación de economía, su único aporte relevante es la resistencia a la muerte para el equipo.",
-      "cardImages": [
-        "assets/image113.webp",
-        "assets/image118.webp",
-        "assets/image119.webp",
-        "assets/image120.webp"
-      ]
+      "name": "Maniquí del olvido",
+      "originalName": "Manikin of Oblivion",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C02EX-CnB6axfJ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Veneno infligido, Generación de Aliemus y recuperación de PS cada uno +4 / 6 / 8 / 10%. Después de la Exaltación, obtienen Aliemus equivalente al 11 / 14 / 17 / 20% del Aliemus consumido por esa Exaltación. (Los bonos de generación de Aliemus, como esta Rueda, pueden afectar esta cantidad.)",
+      "cardImages": []
     },
     {
       "id": 4,
-      "name": "Countdown Moment",
-      "type": "Rueda Soporte",
-      "tier": "B",
-      "image": "assets/image121.webp",
-      "description": "Una fuente decente de Llave de Plata que brilla en composiciones de descarte, donde activa y evoluciona su pasiva con rapidez. Pierde valor en otros arquetipos debido a la dificultad para acumular cargas; no obstante, su carta final compensa esto al ofrecer efectos de gran utilidad.",
-      "cardImages": [
-        "assets/image117.webp",
-        "assets/image116.webp",
-        "assets/image115.webp"
-      ]
+      "name": "Juramento de un caballero",
+      "originalName": "A Knight's Vow",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C03-s7tOm9Zm.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos de la Exaltación del portador +13 / 17 / 21 / 25%.\nDespués de que el portador use Exaltación, obtiene poder temporal igual al 13 / 17 / 21 / 25% de la DEF del portador. Si se tiene Frágil antes de que se lanzara la Exaltación, el Poder ganado de esta manera se duplica.",
+      "cardImages": []
     },
     {
       "id": 5,
-      "name": "Stakes of Wisdom",
-      "type": "Rueda Atacante",
-      "tier": "E",
-      "image": "assets/image123.webp",
-      "description": "Aumenta significativamente el daño crítico del portador mediante su estadística principal. Aunque su carta especial permite duplicar el efecto de los descartes que genera, se destruye tras el primer uso y su baja probabilidad de activación la vuelve demasiado inconsistente en cualquier equipo.",
-      "cardImages": [
-        "assets/image122.webp"
-      ]
+      "name": "Bestia celestial",
+      "originalName": "Celestial Beast",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C04-uxErV0FM.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base de La Exaltación y \"Golpe\" del portador aumenta 26 / 34 / 42 / 50%.\nSiempre que se juegue uno de sus \"Golpes\", la Probabilidad crítica del portador +5% este turno. Este efecto se acumula hasta 3 veces, y cuando las acumulaciones llegan a 3, el Daño crítico del portador +15% este turno.",
+      "cardImages": []
     },
     {
       "id": 6,
-      "name": "Spring in Yakutsk",
-      "type": "Rueda Soporte",
-      "tier": "SS",
-      "image": "assets/image124.webp",
-      "description": "Excelente opción de autorrecarga que asegura energía para el portador en cada turno, además de regenerar pasivamente Llave de Plata en función de las estadísticas totales del usuario. Su único contra es que se mantiene como una pieza exclusiva del Pase de Batalla.",
-      "cardImages": [
-        "assets/image129.webp",
-        "assets/image128.webp",
-        "assets/image125.webp",
-        "assets/image127.webp",
-        "assets/image117.webp",
-        "assets/image126.webp"
-      ]
+      "name": "Hora de la fortuna",
+      "originalName": "Hour of Fortune",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C05-D1QnaRhj.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al inicio de la batalla, la Probabilidad crítica de las Cartas Comando del portador +4% por cada Reliquia adquirida.\nDespués de que el portador use Exaltación, tira un dado de 4 caras; gana +X% de Daño crítico temporal & X de Aliemus, donde X es 3 / 5 / 6 / 8 veces el resultado. Si el resultado es 4 o superior, otorga también a otros Despertados la mitad de este efecto.",
+      "cardImages": []
     },
     {
       "id": 7,
-      "name": "Sunfall",
-      "type": "Rueda Atacante",
-      "tier": "S",
-      "image": "assets/image136.webp",
-      "description": "Una fuente sobresaliente de daño amplificado que incrementa daño base, la probabilidad y el daño crítico, potenciando además los efectos de veneno y counter del portador. Es una opción sumamente completa para cualquier DPS, condicionada únicamente por su exclusividad en el Pase de Batalla. ”",
-      "cardImages": [
-        "assets/image135.webp",
-        "assets/image132.webp",
-        "assets/image131.webp",
-        "assets/image130.webp",
-        "assets/image133.webp",
-        "assets/image104.webp",
-        "assets/image134.webp"
-      ]
+      "name": "Devoración aberrante",
+      "originalName": "Aberrant Devour",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C06-8CplzON-.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base de la Exaltación del portador +60%.\nAl comienzo de la investigación, el portador obtiene \"Persona Erudita\". Después de que el portador use Exaltación, cambia entre Erudito y Bufón.\nErudito: El portador gana 11 / 14 / 17 / 20 de Aliemus al final de cada turno.\nBufón: La Probabilidad crítica del portador & Daño crítico +4 / 5 / 6 / 7% al final de cada turno.",
+      "cardImages": []
     },
     {
       "id": 8,
-      "name": "Birth of a Soul",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "SS",
-      "image": "assets/image138.webp",
-      "description": "Excepcional en cualquier escenario. Incrementa de forma permanente la vida máxima del equipo, aporta Maestría de Reino y optimiza notablemente las curaciones y escudos del portador. Su capacidad para generar mitigación y sustento basados en el Strike y la Defensa del usuario la convierte en una de las herramientas más versátiles para soportes, limitada solo por ser exclusiva del Pase de Batalla.",
-      "cardImages": [
-        "assets/image137.webp"
-      ]
+      "name": "Espiral de recuerdos",
+      "originalName": "Memory Spiral",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C07-cxkcemz1.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +11 / 14 / 17 / 20%. Al inicio del turno, se recupera el 35 / 40 / 45 / 50% del escudo intacto, hasta el 11 / 14 / 17 / 20% del PS máximo.",
+      "cardImages": []
     },
     {
       "id": 9,
-      "name": "Dusk and Dawn",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "SS",
-      "image": "assets/image140.webp",
-      "description": "Destaca como una excelente fuente pasiva de Llave de Plata, independiente de los atributos del usuario. Su estadística principal otorga Resistencia a la Muerte, cualidad que al activarse genera una gran cantidad de Llave de Plata y Aritmética para todo el grupo. Esta sólida sinergia la convierte en una opción sumamente versátil y recomendable para cualquier soporte.",
-      "cardImages": [
-        "assets/image139.webp"
-      ]
+      "name": "Don de la decadencia",
+      "originalName": "Gift of Decay",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C08-BeQe3etU.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Veneno infligido del portador +13 / 17 / 21 / 25%.\nComo parte de la Exaltación del portador, primero inflige Veneno igual al 15 / 20 / 25 / 30% del ATQ del portador a todos los enemigos; luego resuelve los efectos de la Exaltación.\nSiempre que se desata Pose, el portador gana 5 / 6 / 7 / 8 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 10,
-      "name": "Heart of Silver",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "A",
-      "image": "assets/image144.webp",
-      "description": "Especializada en la generación de Poder y en la creación de escudos menores que escalan en función de la Alerta. Aunque su utilidad general en combate es más bien discreta, su valor principal radica en el valioso aporte de Llave de Plata que concede al portador.",
-      "cardImages": [
-        "assets/image129.webp",
-        "assets/image142.webp",
-        "assets/image117.webp",
-        "assets/image143.webp",
-        "assets/image125.webp",
-        "assets/image141.webp"
-      ]
+      "name": "A la deriva del deseo",
+      "originalName": "Drifting in Desire",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C09-BSJYBiCS.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de Contraataque del portador +13 / 17 / 21 / 25%. Siempre que un enemigo inflige Daño activo o Daño de tentáculo, obtiene Poder temporal igual al 7 / 8 / 9 / 10% del ATQ del portador por cada golpe. Después de que el portador use Exaltación, obtiene Contraataque igual al 9 / 13 / 16 / 20% del ATQ del portador.",
+      "cardImages": []
     },
     {
       "id": 11,
-      "name": "Annihilated Rebirth",
-      "type": "Rueda Atacante, Soporte y Defensa",
-      "tier": "E",
-      "image": "assets/image146.webp",
-      "description": "Funciona como una fuente de Aliemus y permite acumular bonificaciones de daño, mitigación y curación para la habilidad definitiva . No obstante, su viabilidad general es menor, quedando relegada a generación de Afinidad del usuario.",
-      "cardImages": [
-        "assets/image145.webp"
-      ]
+      "name": "Gracia a través del dolor",
+      "originalName": "Grace Through Pain",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C10-CwpUqdp3.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Veneno infligido y generación de escudos del portador +9 / 11 / 13 / 15%, y Probabilidad crítica & Daño crítico del \"Golpe\" del portador +20 / 25 / 30 / 35%. La primera vez que se juega uno de sus \"Golpes\" en cada turno, obtienes un escudo equivalente al 4 / 5 / 6 / 7% del PS máximo.",
+      "cardImages": []
     },
     {
       "id": 12,
-      "name": "We Will Meet Again",
-      "type": "Rueda Soporte",
-      "tier": "D",
-      "image": "assets/image148.webp",
-      "description": "Se enfoca en la generación de Afinidad; aunque este atributo reduce su impacto directo en el combate, resulta muy valioso para la obtención gratuita de deseos. Complementa su perfil con un aporte a la Maestría de Reino y una pasiva multirreino que agiliza notablemente la rotación de cartas del portador.",
-      "cardImages": [
-        "assets/image115.webp",
-        "assets/image130.webp",
-        "assets/image119.webp",
-        "assets/image147.webp"
-      ]
+      "name": "Voluntad inquebrantable",
+      "originalName": "Will Unyielding",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C11-CyULR_rJ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador y generación de escudos +9 / 11 / 13 / 15%. Al comienzo de la investigación, agrega 1 de Golpe básico del portador y 1 de su Defensa básica al mazo. Cada vez que se juega uno de sus \"Golpes\", el Escudo obtenido de su siguiente \"Defensa\" +15%; cada vez que se juega una de sus \"Defensas\", la Probabilidad crítica & Daño crítico de su próximo \"Golpe\" +15%. Estos efectos pueden acumularse hasta 3 veces y persistir entre batallas.",
+      "cardImages": []
     },
     {
       "id": 13,
-      "name": "Private Afternoon",
-      "type": "Rueda Atacante",
-      "tier": "A",
-      "image": "assets/image153.webp",
-      "description": "Diseñada exclusivamente para maximizar el daño crítico mediante su atributo principal y una poderosa carta especial que se consume tras su única activación por combate. Al carecer de efectos secundarios de aumentos o utilidad extendida, su propósito es solo para oneshotear todo lo que se te ponga enfrente en un único turno.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image150.webp",
-        "assets/image104.webp",
-        "assets/image149.webp",
-        "assets/image151.webp",
-        "assets/image152.webp"
-      ]
+      "name": "Banquete silencioso",
+      "originalName": "Silent Banquet",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C12-CXJGwwFq.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Veneno infligido del portador +9 / 11 / 13 / 15%. Después de que el portador use Exaltación, recupera PS igual al 11 / 14 / 17 / 20% de su CON, más otro 2 / 3 / 4 / 5% de su CON por cada Aritmética no gastada.",
+      "cardImages": []
     },
     {
       "id": 14,
-      "name": "Sakura Reveries",
-      "type": "Rueda Soporte",
-      "tier": "S",
-      "image": "assets/image155.webp",
-      "description": "A pesar de no incluir Llave de Plata de forma base, destaca como una de las mejores herramientas de generación de llave sin requerir inversión previa en ese atributo. Al no destruirse tras el uso y contar con múltiples fases de evolución ascendente, asegura un flujo excelente tanto de llave como de Maestría de Reino.",
-      "cardImages": [
-        "assets/image154.webp"
-      ]
+      "name": "Rueda invisible",
+      "originalName": "Wheel Unseen",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C15-j76esIFf.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: límite de mano +2. (No se acumula con otras ruedas.)\nLímite de Llave de plata +100%.\nRegeneración de Llave de plata del portador +13 / 17 / 21 / 25%.\nDespués de jugar una de las cartas del portador, la Probabilidad crítica y el Daño crítico, Aliemus generado, el Escudo y el Poder obtenidos de las Cartas de Comando del portador aumentan 3 / 4 / 5 / 6% este turno.\n(Este efecto se acumula hasta 5 veces).",
+      "cardImages": []
     },
     {
       "id": 15,
-      "name": "To the Stars",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "S",
-      "image": "assets/image156.webp",
-      "description": "Provee una excelente ventana de curación pasiva al concluir combates o superar oleadas enemigas. Es una opción ideal para personajes que escala con Sigilo Negro, una sólida herramienta de mitigación de daño para cualquier escenario.",
-      "cardImages": [
-        "assets/image109.webp",
-        "assets/image111.webp",
-        "assets/image132.webp",
-        "assets/image142.webp",
-        "assets/image110.webp",
-        "assets/wheel-card-fragrant-morphogenesis.png"
-      ]
+      "name": "Muerte teñida de ámbar",
+      "originalName": "Amber-Tinted Death",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C16-BHbywFlN.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +20 / 25 / 30 / 35%, y Generación de Poder +6 / 8 / 10 / 12%. Siempre que se juega una de las Cartas de Comando del portador, obtiene Poder temporal igual al 11 / 14 / 17 / 20% de su ATQ. (Este efecto se acumula hasta 5 veces).",
+      "cardImages": []
     },
     {
       "id": 16,
-      "name": "Dreaming of Wonderland",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "E",
-      "image": "assets/image159.webp",
-      "description": "Puedes utilizar el OE incluso sin poseerlo, pero a cambio debes esperar 3 turnos con el personaje deshabilitado, lo que resulta bastante limitante. Además, son pocos los personajes que realmente pueden aprovecharlo. Su único punto realmente destacable es el alto valor que aporta a la Amplificación de daño.",
-      "cardImages": [
-        "assets/image158.webp",
-        "assets/image160.webp"
-      ]
+      "name": "Furia del juicio final",
+      "originalName": "Doomsday Rampage",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C17-BtaydcYs.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base de la Exaltación y Persecución del portador aumenta 30 / 40 / 50 / 60%.\nDespués de jugar cualquier \"Golpe\" de Despertador, el daño infligido por los \"Golpes\" del portador este turno aumenta en un 13 / 17 / 21 / 25% del ATQ del portador.\n(Este efecto se acumula hasta 8 veces).",
+      "cardImages": []
     },
     {
       "id": 17,
-      "name": "Falling Upward",
-      "type": "Rueda Soporte",
-      "tier": "A",
-      "image": "assets/image162.webp",
-      "description": "Excelente fuente de Aliemus a un precio bastante simple. Aunque el coste puede parecer muy perjudicial a primera vista, en realidad es un efecto momentáneo. La enorme cantidad de energía que proporciona, sumada a toda la Maestría de Reino que aporta, la convierte en una muy buena opción para personajes con Ultimates de coste elevado o que simplemente quieran obtenerla rápidamente.",
-      "cardImages": [
-        "assets/image161.webp"
-      ]
+      "name": "Réquiem eterno",
+      "originalName": "Eternal Requiem",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D12-Cn66Tn_V.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al inicio de la exploración, agregue 1 derivado:Amanecer de Llave de plata con Destruir a la mano.\nSiempre que se desata Pose, el Daño crítico del portador +2 / 3 / 4 / 5%.\nSiempre que el portador inflige daño activo, su Probabilidad crítica +5 / 6 / 7 / 8% este turno, y el equipo gana Llave de plata igual al 50 / 60 / 70 / 80% de su Regeneración de Llave de plata, hasta 5 veces por turno.",
+      "cardImages": []
     },
     {
       "id": 18,
-      "name": "Soul Synchronization",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "S",
-      "image": "assets/image163.webp",
-      "description": "Proporciona una opción adicional de supervivencia al equipo y puede equiparse en cualquier soporte o tanque, ya que su mayor valor está en permitirle sobrevivir a situaciones que normalmente resultarían en una muerte segura 1 vez .",
-      "cardImages": [
-        "assets/image164.webp"
-      ]
+      "name": "Ocaso de Cetus",
+      "originalName": "Cetus Occasus",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C04EX-BLhwzvh_.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Daño crítico de \"Golpe\" del portador +30 / 45 / 60 / 75%. Al final de cada turno, el Daño crítico de la siguiente Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base, acumulándose hasta 5 veces.",
+      "cardImages": []
     },
     {
       "id": 19,
-      "name": "Will Unyielding",
-      "type": "Rueda Defensa y Atacante",
-      "tier": "B",
-      "image": "assets/image170.webp",
-      "description": "Esta rueda estándar para tanques. Aumenta los escudos generados por el portador de cualquier fuente. También sirve en equipos enfocados a golpes, ya que amplifica el daño de estos y sus estadísticas críticas.",
-      "cardImages": [
-        "assets/image166.webp",
-        "assets/image167.webp",
-        "assets/image168.webp",
-        "assets/image169.webp"
-      ]
+      "name": "Siempre hacia el sol",
+      "originalName": "Ever Sunward",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C03EX-BJXhg86_.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La \"Exaltación\" del portador genera +15 / 20 / 25 / 30% de Escudo base y Poder fijo. La \"Defensa\" del portador genera +20 / 30 / 40 / 50% de Escudo base. Después de que el portador juegue \"Defensa\", obtiene Poder igual al 2 / 3 / 4 / 5% del ATQ del portador.",
+      "cardImages": []
     },
     {
       "id": 20,
-      "name": "Rewinding Time",
-      "type": "Rueda Soporte",
-      "tier": "S",
-      "image": "assets/image178.webp",
-      "description": "Rueda general de llave de plata, le sirve a cualquier soporte. Aporta una gran cantidad de llave de plata, y permite básicamente reutilizar cartas del portador a gusto. También rinde en personajes de ataque, pero más que todo aquellos que escalan con llave de plata.",
-      "cardImages": [
-        "assets/image173.webp",
-        "assets/image174.webp",
-        "assets/image119.webp",
-        "assets/image171.webp",
-        "assets/image147.webp",
-        "assets/image172.webp",
-        "assets/image176.webp",
-        "assets/image175.webp",
-        "assets/image177.webp",
-        "assets/image179.webp"
-      ]
+      "name": "El enigma del vidente",
+      "originalName": "The Seer's Riddle",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_C20-CrK_H2o_.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Efectos de Corrosión fija del portador +30 / 40 / 50 / 60%, y Recuperación de PS fija de Exaltación +15 / 20 / 25 / 30%. Después de que el portador libere Exaltación, obtiene un Poder temporal equivalente al 13 / 17 / 21 / 25% de su Poder permanente actual. Enfriamiento de 3 turnos.",
+      "cardImages": []
     },
     {
       "id": 21,
-      "name": "Drifting in Desire",
-      "type": "Rueda Atacante",
-      "tier": "E",
-      "image": "assets/image182.webp",
-      "description": "Es una rueda que se enfoca en la generación de counter, sin embargo, su valor es realmente bajo ya que existen mejores opciones . Solo sirve en personajes de counter y pero su única rentabilidad real es con pandia.",
-      "cardImages": [
-        "assets/image181.webp",
-        "assets/image133.webp",
-        "assets/image134.webp",
-        "assets/image180.webp"
-      ]
+      "name": "Himno del soberano",
+      "originalName": "Hymn of the Sovereign",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O01-0n2L139e.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El efecto de Tentáculo de comando del portador aumenta en un 10 / 15 / 20 / 25% y obtiene 25 / 30 / 35 / 40 de Aliemus al comienzo de la batalla. Cada vez que otro Despertador desata Exaltación, el portador gana 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Aequor después de que el portador desata Exaltación, inflige Daño de tentáculo igual al 2 / 3 / 4 / 5% de su ATQ.",
+      "cardImages": []
     },
     {
       "id": 22,
-      "name": "Mannikin of Oblivion",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "S",
-      "image": "assets/image184.webp",
-      "description": "Provee una buena generación de aliemus de base. Aumenta la curación y veneno del portador. Su uso principal es devolver aliemus a quien la tenga equipada, lo cual puede servir a cualquier soporte que dependen de tirar ulti para aportar beneficios a su equipo.",
-      "cardImages": [
-        "assets/image143.webp",
-        "assets/image183.webp",
-        "assets/image117.webp",
-        "assets/image147.webp",
-        "assets/image185.webp"
-      ]
+      "name": "Nacimiento velado",
+      "originalName": "Shrouded Birth",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O02-D5hUeQDa.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +9 / 11 / 13 / 15%. Siempre que el portador genera Escudo, todos los Despertadores obtienen +5 / 6 / 7 / 8% de Probabilidad crítica temporal, y el equipo gana Llave de plata igual a 90 / 110 / 130 / 150% de la Regeneración de Llave de plata del portador, hasta 2 veces por turno. Si el Reino actual es Aequor, cada vez que un Tentáculo ataca, el portador gana 1 de Aliemus (hasta 4 / 6 / 8 / 10 por turno).",
+      "cardImages": []
     },
     {
       "id": 23,
-      "name": "Doomsday Rampage",
-      "type": "Rueda Atacante",
-      "tier": "C",
-      "image": "assets/image187.webp",
-      "description": "Rueda enfocada en aumentar de gran manera el daño de las persecuciones, daño de la definitiva y los golpes del portador. Como concepto, amplifica bastante el daño, pero, por cómo está hecha, solo le sirve a Mouchette.",
-      "cardImages": [
-        "assets/wheel-card-grace-through-pain-2.png"
-      ]
+      "name": "En medio del aguacero",
+      "originalName": "Amidst the Downpour",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O03-CK_bMZe-.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Los \"Golpe\" del portador tienen un 55 / 70 / 85 / 100% de probabilidad de generar 1 Arithmetica y activar el 10% del Veneno de cada enemigo. Si el Reino actual es Aequor, ordena 1 Tentáculo para atacar a un enemigo cuando se activa este efecto. Este efecto sólo puede activarse una vez por turno.",
+      "cardImages": []
     },
     {
       "id": 24,
-      "name": "Gift of Decay",
-      "type": "Rueda Atacante",
-      "tier": "B",
-      "image": "assets/image191.webp",
-      "description": "Esta rueda es muy general. Le sirve a cualquier personaje de veneno, pues aplica y amplifica este efecto de manera pasiva y también provee daño amplificado.",
-      "cardImages": [
-        "assets/image190.webp",
-        "assets/image189.webp",
-        "assets/image188.webp",
-        "assets/wheel-card-gift-of-decay-last.png"
-      ]
+      "name": "Aleta del pesar",
+      "originalName": "Fin of Sorrow",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O04-C0_cPnzY.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La generación de escudos y la recuperación de PS del portador aumentan cada una en un 2.5 / 3 / 3.5 / 4% de la CON del portador, y la Generación de Contraataque +9 / 11 / 13 / 15%.\nSiempre que se juegue una de las \"Defensas\" del portador, se gana Contraataque igual al 11 / 14 / 17 / 20% de la DEF del portador.\nAl comienzo de la batalla, obtienes Poder igual al 6 / 8 / 10 / 12% de la CON del portador. Si el Reino actual es Aequor, también gana una cantidad igual de Daño de tentáculo.",
+      "cardImages": []
     },
     {
       "id": 25,
-      "name": "Aberrant Devour",
-      "type": "Rueda Atacante",
-      "tier": "B",
-      "image": "assets/image195.webp",
-      "description": "Aumenta el daño que hace la ulti un 60%, además de brindar otras pasivas como daño crítico y energía. Útil y versátil para cualquier dps. Sin embargo, su estadística principal es aliemus, lo que la pone bastante por debajo a diferencia de otras opciones de dps.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image194.webp",
-        "assets/image104.webp",
-        "assets/image151.webp",
-        "assets/wheel-card-faraway-eden.png"
-      ]
+      "name": "Sueño del mar",
+      "originalName": "Dream of the Sea",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O05-CsBVpSM-.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de jugar una carta, el portador gana 1 de Aliemus. Al inicio del turno, gana Poder igual al 6 / 7 / 8 / 9% del ATQ del portador. En el reino Aequor, también gana la misma cantidad de Daño de tentáculo.",
+      "cardImages": []
     },
     {
       "id": 26,
-      "name": "Hour of Fortune",
-      "type": "Rueda Soporte",
-      "tier": "C",
-      "image": "assets/image197.webp",
-      "description": "Posee una mecánica interna de dados aleatorios donde pueden o no dar beneficios a todo el equipo como daño crítico o aliemus. Tecnicamente, puedes ponersela a cualquier soporte, pero su estadistica principal es sigilo negro y casi ningun soporte escala o se beneficiade esta.",
-      "cardImages": [
-        "assets/image196.webp",
-        "assets/image110.webp"
-      ]
+      "name": "Espada del titán",
+      "originalName": "Blade of the Titan",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O06-B7cu8cD6.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador se exalta, su Daño crítico +30 / 40 / 50 / 60% este turno, y cada una de sus cartas en mano tiene un 20 / 25 / 30 / 35% de probabilidad de que su Costo de Aritmética se reduzca en 1 hasta el final del turno.",
+      "cardImages": []
     },
     {
       "id": 27,
-      "name": "Eternal Requiem",
-      "type": "Rueda Atacante y Soporte",
-      "tier": "B",
-      "image": "assets/image198.webp",
-      "description": "Está hecha para utilizarla en soportes dps . Brinda llave de plata de base y varios beneficios (criticos), pero sus pasivas se activan solo si el portador da muchos golpes y si tu equipo puede activar la pose varias veces en un turno, siendo que casi nadie le saca provecho.",
-      "cardImages": [
-        "assets/image147.webp",
-        "assets/image177.webp",
-        "assets/image143.webp"
-      ]
+      "name": "Poder de los devotos",
+      "originalName": "Power of the Pious",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O07-DN0ZGQhf.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de Aliemus +7 / 8 / 9 / 10% del portador y Veneno infligido +9 / 11 / 13 / 15%.\nDespués de que el portador inflige daño activo, todos los Despertadores obtienen Daño crítico temporal igual al 11 / 14 / 17 / 20% del Daño crítico base del portador, hasta 1 vez por turno.\nSi el Reino incluye Aequor, Límite de tentáculos +1 y genera 1 tentáculo al comienzo de la batalla.",
+      "cardImages": []
     },
     {
       "id": 28,
-      "name": "Wheel Unseen",
-      "type": "Rueda Atacante, Defensa y Soporte",
-      "tier": "SS",
-      "image": "assets/image199.webp",
-      "description": "Esta rueda brinda una cantidad exagerada de beneficios. Aumento del límite del mazo, aumento del límite de llave que puedes tener, escudos, ganancia de fuerza, crítico, etc, solo por usar las cartas del portador. De base, la aprovechan mejor los dps que escalan con llave de plata, pero le sirve prácticamente a cualquier personaje.",
-      "cardImages": [
-        "assets/image108.webp",
-        "assets/image177.webp",
-        "assets/image147.webp",
-        "assets/image169.webp",
-        "assets/image143.webp"
-      ]
+      "name": "Muerte de la señorita Coral",
+      "originalName": "Death of Ms. Coral",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O08-BeK2XOjk.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Cada vez que se juega una de las cartas del portador, gana un Escudo igual al 6 / 12 / 18 / 24% de la DEF del portador, más otro 1.5 / 3 / 4.5 / 6% de su DEF por cada Tentáculo.\nEste efecto se activa solo una vez por turno.",
+      "cardImages": []
     },
     {
       "id": 29,
-      "name": "Amber-Tinted Death",
-      "type": "Rueda Atacante",
-      "tier": "S",
-      "image": "assets/image200.webp",
-      "description": "De las mejores ruedas de dps del juego. Aumenta la generación de fuerza del portador, el daño base y como estadística principal tiene daño crítico. Su pasiva se acumula muy fácil, pues solo es usar las cartas de quien la tiene equipada, lo que la hace demasiado versátil. Puedes ponerla incluso a un soporte que use muchas cartas y darle fuerza al equipo entero.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image169.webp",
-        "assets/image147.webp",
-        "assets/image143.webp"
-      ]
+      "name": "Vela de la providencia",
+      "originalName": "Sail of Providence",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O09-HJQpDQcx.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La recuperación de PS del portador +4 / 6 / 8 / 10%.\nCuando el portador se exalta, recupera el 4 / 6 / 8 / 10% del PS faltante al comienzo del siguiente turno.",
+      "cardImages": []
     },
     {
       "id": 30,
-      "name": "Heart of a Knight",
-      "type": "Rueda Defensa",
-      "tier": "C",
-      "image": "assets/image201.webp",
-      "description": "Aumenta la generación de escudo del portador de su definitiva. Tambien aumenta la fuerza, pero esta es en base al sigilo negro que tiene el portador, por lo que casi ningun personaje aprovecha esta pasiva. Útil para cualquier portador que ponga escudos con su ulti.",
-      "cardImages": [
-        "assets/image109.webp",
-        "assets/image142.webp",
-        "assets/image202.webp",
-        "assets/image110.webp"
-      ]
+      "name": "Navegante ligado a las llamas",
+      "originalName": "Flamebound Navigator",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O10-CO6ruhtw.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Escudo obtenido de la Exaltación del portador +15 / 20 / 25 / 30%.\nDespués de que el portador se exalta, todos los Despertadores obtienen +11 / 14 / 17 / 20% de Daño crítico temporal y otro +1% por cada Tentáculo.\nLa primera vez que Resistencia a la muerte se activa en cada investigación, recupera el 13 / 17 / 21 / 25% del PS máximo al comienzo de tu siguiente turno.",
+      "cardImages": []
     },
     {
       "id": 31,
-      "name": "Celestial Beast",
-      "type": "Rueda Atacante",
-      "tier": "S",
-      "image": "assets/image206.webp",
-      "description": "Rueda de dps enfocada principalmente a equipos que dependen de dar golpes. Aun así, tiene varias pasivas y un buen set de beneficios que le sirve prácticamente a cualquier dps. Daño de ulti, probabilidad crítica, su stat principal es daño crítico y la puedes subir fácilmente se encuentra en la tienda mensual. Muy versátil y buena en general .",
-      "cardImages": [
-        "assets/image152.webp",
-        "assets/image106.webp",
-        "assets/image203.webp",
-        "assets/wheel-card-faraway-eden.png",
-        "assets/image104.webp",
-        "assets/image194.webp",
-        "assets/image151.webp",
-        "assets/image167.webp",
-        "assets/image150.webp",
-        "assets/wheel-card-grace-through-pain-2.png"
-      ]
+      "name": "El Edén lejano",
+      "originalName": "The Faraway Eden",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O11-D16RTbgI.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de cada batalla, el portador gana Aliemus igual al 13 / 17 / 21 / 25% de su Aliemus base.\nEl daño final infligido por la Exaltación del portador aumenta en un porcentaje igual al 11 / 14 / 17 / 20% de su Aliemus base.\nCarga de oleaje furioso: gana Maestría del Reino temporal igual al 20 / 25 / 30 / 35% de la Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento.",
+      "cardImages": []
     },
     {
       "id": 32,
-      "name": "Deathless Ascent",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "A",
-      "image": "assets/image207.webp",
-      "description": "Rueda generadora de energía, tanto para el portador, como para el resto del equipo. También aumenta la curación que genera el portador con sus cartas. A su vez, puedes subirse fácilmente, pues está en la tienda mensual, y le sirve a cualquier soporte que genere energía o cure .",
-      "cardImages": [
-        "assets/image183.webp",
-        "assets/image204.webp",
-        "assets/image205.webp",
-        "assets/image185.webp",
-        "assets/image117.webp"
-      ]
+      "name": "Sueños del útero",
+      "originalName": "Uteri Somnia",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O02EX-CqGLLKql.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: límite de mano +2. (No se acumula con otras ruedas.)\nLa Regeneración de Llave de plata del portador y el daño final & generación de escudos de su Exaltación +11 / 14 / 17 / 20%.\nCarga del mar sereno: el portador gana 15 / 20 / 25 / 30 de Aliemus.\nCarga de oleaje furioso: inflige 4 / 6 / 8 / 10 acumulaciones de Ritual de nacimiento a todos los enemigos.",
+      "cardImages": []
     },
     {
       "id": 33,
-      "name": "Memory Spiral",
-      "type": "Rueda Defensa",
-      "tier": "B",
-      "image": "assets/image211.webp",
-      "description": "Esta rueda se enfoca en aumentar los escudos que pone el portador, también, solo por tenerla puesta, el equipo entero retiene hasta el 50% de escudo que les quedó restante del turno anterior. Es muy buena, se la puedes poner a cualquier personaje que pone escudos y es útil.",
-      "cardImages": [
-        "assets/image209.webp",
-        "assets/image111.webp",
-        "assets/image210.webp",
-        "assets/image208.webp",
-        "assets/image109.webp"
-      ]
+      "name": "Jaula viviente",
+      "originalName": "Living Cage",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O13-Dbq8ZNtS.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Inflicción de Poder reducido del portador +20 / 25 / 30 / 35%. Para la exploración actual, cada muerte aumenta la recuperación fija de Aliemus del portador al final del turno en 2, acumulándose hasta 4 / 6 / 8 / 10 veces. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 20 / 25 / 30 / 35% del Daño crítico base del portador.",
+      "cardImages": []
     },
     {
       "id": 34,
-      "name": "Silent Banquet",
-      "type": "Rueda Soporte",
-      "tier": "E",
-      "image": "assets/image213.webp",
-      "description": "Cura en base a la cantidad de aritmética restante que tienes, aunque esta te obliga a tener altos puntos de vida para que sea útil su pasiva . Si está +12, sirve como rueda genérica para soportes de aliemus, pues ese es su estadística principal, pero más allá de eso, no hace nada.",
-      "cardImages": [
-        "assets/image205.webp",
-        "assets/image212.webp",
-        "assets/image183.webp"
-      ]
+      "name": "Un deseo insomne",
+      "originalName": "A Sleepless Wish",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_O01EX-DrAtWlAD.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Límite aritmético +1. Los efectos del mismo tipo no se pueden acumular. El Daño fijo del portador aumenta en un 20 / 30 / 40 / 50%, y el efecto de comandar Tentáculos aumenta en un 20 / 25 / 30 / 35%. El multiplicador de daño de los ataques automáticos de Tentáculo aumenta en un 20 / 30 / 40 / 50%.",
+      "cardImages": []
     },
     {
       "id": 35,
-      "name": "Grace Through Pain",
-      "type": "Rueda Atacante y Defensa",
-      "tier": "A",
-      "image": "assets/image214.webp",
-      "description": "Aunque parezca una rueda de soporte de veneno, da varios beneficios de crítico y daño amplificado para los strikes, lo que le sirve a cualquier personaje enfocado en este arquetipo. Más que todo a Mouchette, pues la estadística principal es resistencia a la muerte y ella escala con eso. Fuera de ahí, solo la usa Lily.",
-      "cardImages": [
-        "assets/image168.webp",
-        "assets/wheel-card-grace-through-pain-2.png"
-      ]
+      "name": "Crianza misericordiosa",
+      "originalName": "Merciful Nurturing",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B01-Cgb8ckwM.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: límite de mano +2. Al final del turno, obtienes una Llave de plata igual al 150 / 200 / 250 / 300% de la Regeneración de Llave de plata del portador. Después de desatar cada Pose, todos los Despertadores obtienen 3 / 4 / 5 / 6 de Aliemus. Si el Reino actual es Caro, también activa Fusión de embriones +13% / 17% / 21% / 25%.",
+      "cardImages": []
     },
     {
       "id": 36,
-      "name": "Cetus Occasus",
-      "type": "Rueda Atacante",
-      "tier": "C",
-      "image": "assets/image215.webp",
-      "description": "Es increíblemente buena para aumentar las estadísticas de daño crítico en strikes y el daño crítico de Ultimate, pero el único personaje que realmente puede aprovechar todo su potencial es su portadora principal.",
-      "cardImages": [
-        "assets/image216.webp"
-      ]
+      "name": "Tablilla de las escrituras",
+      "originalName": "Tablet of Scriptures",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B02-DGbn-n7z.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +9 / 11 / 13 / 15%, y recuperación de PS +9 / 11 / 13 / 15%. Al final de turnos impares, la Probabilidad crítica del portador +3 / 4 / 5 / 6%, ganando 5 / 6 / 7 / 8 de Aliemus; al final de turnos pares, el Daño crítico del portador +3 / 4 / 5 / 6%, ganando 60 / 80 / 100 / 120 de Llave de plata. Si el reino actual es Caro, la acumulación máxima del Horno carmesí +22 / 28 / 34 / 40%.",
+      "cardImages": []
     },
     {
       "id": 37,
-      "name": "Ever Sunward",
-      "type": "Rueda Atacante",
-      "tier": "S",
-      "image": "assets/wheel-ever-sunward.png",
-      "description": "Es una excelente rueda para personajes defensivos y especialmente para aquellos enfocados en generar escudos, ya que aumenta considerablemente la protección obtenida y además aporta STR después de jugar una carta de Defensa. A esto se suma una buena generación de poder, haciendo que sea una opción muy completa , a pesar de su estadística principal.",
+      "name": "Réquiem del invierno",
+      "originalName": "Winter's Requiem",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B03-DUzRHWku.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, inflige 2 acumulaciones de Vulnerable a los enemigos de la primera fila. Al comienzo de cada turno, los enemigos en estado Vulnerable pierden Poder temporal equivalente al 6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, luego de que el portador desate \"Exaltación\", Fusión de embriones +9% / 11% / 13% / 15%.",
       "cardImages": []
     },
     {
       "id": 38,
-      "name": "Hymn of the Sovereign",
-      "type": "Rueda Soporte",
-      "tier": "A",
-      "image": "assets/image229.webp",
-      "description": "Sobresale como una excelente opción para la generación de aliemus al inicio de cada combate, resultando excepcional para cualquier batería o personaje que requiera habilitar de manera rápida su habilidad definitiva en el primer turno",
-      "cardImages": [
-        "assets/image185.webp",
-        "assets/image227.webp",
-        "assets/image117.webp",
-        "assets/image115.webp",
-        "assets/image127.webp",
-        "assets/image228.webp",
-        "assets/image183.webp"
-      ]
+      "name": "Solo por la rosa",
+      "originalName": "By Rose Alone",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B04-BdqlmKKV.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Por cada instancia de daño infligido por el portador, hay un 40 / 60 / 80 / 100% de probabilidad de que el portador gane un 2% de Daño crítico temporal. Después de que el portador libera Exaltación, inflige daño activo 3 veces a un enemigo aleatorio igual al 15 / 30 / 45 / 60% del ATQ del portador. Si el reino actual es Caro, cada Embrión devorado otorga Fusión de embriones igual al 16 / 19 / 22 / 25% de su máximo.",
+      "cardImages": []
     },
     {
       "id": 39,
-      "name": "Shrouded Birth",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "B",
-      "image": "assets/image230.webp",
-      "description": "Incrementa la generación de escudos del portador, otorgando Llave de Plata y probabilidad crítica al activarlos. Es una opción regular para mantener una obtención media de dicho recurso.",
-      "cardImages": [
-        "assets/image172.webp",
-        "assets/image142.webp",
-        "assets/image129.webp"
-      ]
+      "name": "Cadenas liberadas",
+      "originalName": "Chains Unbound",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B05-RY8GN8Bg.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base de las cartas del portador +22 / 28 / 34 / 40%.\nAl comienzo de cada turno, hay un 15 / 20 / 25 / 30% de probabilidad de crear una Copia básica de una Carta de Comando no derivada aleatoria del portador; la copia tiene Agotar.\nSi el Reino actual es Caro, siempre que se juegue un Embrión apuntando al portador, la Probabilidad crítica de su próximo \"Golpe\" este turno +20 / 25 / 30 / 35%.",
+      "cardImages": []
     },
     {
       "id": 40,
-      "name": "Amidst the Downpour",
-      "type": "Rueda Soporte",
-      "tier": "A",
-      "image": "assets/image232.webp",
-      "description": "Se utiliza principalmente por su gran aumento en la amplificación de daño y por restituir un punto de aritmética al realizar un ataque básico. Fuera de esto no posee gran valor, es una opción sólida para soportes.",
-      "cardImages": [
-        "assets/image115.webp",
-        "assets/image231.webp",
-        "assets/image104.webp",
-        "assets/image128.webp",
-        "assets/image149.webp"
-      ]
+      "name": "Ahogándose en carmesí",
+      "originalName": "Drowning in Crimson",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B05EX-DG9sHPaQ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +22 / 28 / 34 / 40%. Antes de que el portador suelte Exaltación, tamaño de mano temporal +1 y roba 1 de las Cartas de Comando del portador. Si el reino actual es Caro, cuando el portador activa Devorar, Daño crítico temporal +22 / 28 / 34 / 40%, hasta 1 vez por turno.",
+      "cardImages": []
     },
     {
       "id": 41,
-      "name": "Fin of Sorrow",
-      "type": "Rueda Defensa",
-      "tier": "C",
-      "image": "assets/image233.webp",
-      "description": "Aumenta curaciones y escudos según la vida máxima del portador y otorga counter según su defensa base. Es una opción situacional que aporta poco debido a la disonancia entre sus pasivas, las cuales solo aprovecha por completo caecus.",
-      "cardImages": [
-        "assets/image132.webp",
-        "assets/image133.webp"
-      ]
+      "name": "Descendiente pálido",
+      "originalName": "Pale Descendant",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B06-DqJiTlnn.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%. Las \"Defensas\" del portador infligen Veneno igual al 12 / 32 / 52 / 72% de su DEF en el enemigo con el PS más alto. Si el Reino actual es Caro, cada vez que Veneno sea infligido a un enemigo, aumenta Fusión de embriones en +6% / 8% / 10% / 12%, hasta 3 veces por turno. Aumenta la generación de Fusión de embriones del portador en un 10%.",
+      "cardImages": []
     },
     {
       "id": 42,
-      "name": "Dream of the Sea",
-      "type": "Rueda Atacante",
-      "tier": "D",
-      "image": "assets/image235.webp",
-      "description": "Aumenta pasivamente el daño de los tentáculos del equipo y genera poder equivalente a un porcentaje del ataque base del portador. Es una rueda muy específica, funcional solo en pocos personajes con una estadística alta de ataque.",
-      "cardImages": [
-        "assets/image234.webp",
-        "assets/image108.webp"
-      ]
+      "name": "Festín sangriento",
+      "originalName": "Bloody Feast",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B07-DQ8TJs3U.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La Probabilidad crítica & Daño crítico de la Exaltación del portador aumenta 9 / 11 / 13 / 15%.\nDespués de que el portador se exalta, obtiene Poder igual al 6 / 8 / 10 / 12% de su CON. Si se activó Devorar, gana Poder una vez más. El portador también gana 1% de Probabilidad crítica y Daño crítico.",
+      "cardImages": []
     },
     {
       "id": 43,
-      "name": "Blade of the Titan",
-      "type": "Rueda Atacante",
-      "tier": "SS",
-      "image": "assets/image237.webp",
-      "description": "Aumenta enormemente las estadísticas de Probabilidad y Daño Crítico, además de reducir el costo de las cartas del portador. Su gran ventaja es que se trata de una rueda del banner permanente, por lo que es fácil de conseguir y maximizar. Gracias a su versatilidad, funciona con cualquier DPS del juego.",
-      "cardImages": [
-        "assets/image236.webp"
-      ]
+      "name": "El relato del glotón",
+      "originalName": "The Glutton's Tale",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B08-47wndznY.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La recuperación de PS del portador +9 / 11 / 13 / 15%.\nAl comienzo de cada turno, obtienes Poder temporal y Escudo equivalentes al 9 / 11 / 13 / 15% de la cantidad total de PS perdidos en el último turno.",
+      "cardImages": []
     },
     {
       "id": 44,
-      "name": "Power of the Pious",
-      "type": "Rueda Atacante y Soporte",
-      "tier": "C",
-      "image": "assets/image239.webp",
-      "description": "Incrementa la generación de aliemus y el veneno infligido por el portador, además de aumentar permanentemente el límite y la cantidad de tentáculos que puedes tener en 1. Asimismo, otorga daño crítico temporal al atacar, equivalente a un porcentaje de su daño crítico máximo.",
-      "cardImages": [
-        "assets/image130.webp",
-        "assets/image135.webp",
-        "assets/image238.webp",
-        "assets/image104.webp",
-        "assets/image131.webp"
-      ]
+      "name": "Canción de cuna devorada",
+      "originalName": "Lullaby Devoured",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B09-EjYrIQGg.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, obtienes Contraataque igual al 26 / 34 / 42 / 50% de la DEF del portador. Después de activar Resistencia a la muerte, obtienes hasta 2 acumulaciones de \"Cuna\" en total: escudo ganado y PS recuperados por todos los aliados +15 / 20 / 25 / 30%, elimina 1 acumulación al final del turno. Si el Reino actual es Caro, luego de activar Resistencia a la muerte, Fusión de embriones +13% / 17% / 21% / 25%.",
+      "cardImages": []
     },
     {
       "id": 45,
-      "name": "Death of Ms. Coral",
-      "type": "Rueda Defensa",
-      "tier": "E",
-      "image": "assets/image240.webp",
-      "description": "Genera por una vez, un escudo reducido equivalente a un porcentaje de la defensa del portador en el turno. No ofrece ninguna otra utilidad más allá de funcionar como una fuente de resistencia a la muerte.",
-      "cardImages": [
-        "assets/image166.webp",
-        "assets/image129.webp",
-        "assets/image122.webp"
-      ]
+      "name": "Beso de reposo",
+      "originalName": "Kiss of Repose",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B10-BxM3JYPR.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +10 / 15 / 20 / 25%. Durante esta exploración, cada vez que el portador mata a un enemigo, su Probabilidad crítica +2% y daño base de Exaltación +2 / 3 / 4 / 5%, hasta 10 veces. Si el Reino actual es Caro, el portador gana 15 / 20 / 25 / 30 de Aliemus adicional cuando consume directamente un Embrión. Enfriamiento de 3 turnos.",
+      "cardImages": []
     },
     {
       "id": 46,
-      "name": "Sail of Providence",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "D",
-      "image": "assets/image241.webp",
-      "description": "Aumenta la curación general de todos los sanadores, pero solo sirve como fuente de maestría de reino, porque ni los healers la utilizan porque hay mejores opciones de armados en ellos.",
-      "cardImages": [
-        "assets/image120.webp",
-        "assets/image179.webp",
-        "assets/image227.webp",
-        "assets/image212.webp"
-      ]
+      "name": "Realismo paradójico",
+      "originalName": "Paradoxical Realism",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B12-Dr4zXfF_.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de Aliemus y Generación de Poder del portador +6 / 8 / 10 / 12%. Después de desatar Exaltación, el daño final, Escudo y recuperación de PS de Exaltaciones lanzadas por otros Despertadores este turno +9 / 11 / 13 / 15%. Si esta Exaltación provocó Devorar, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 47,
-      "name": "Flamebound Navigator",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "B",
-      "image": "assets/image242.webp",
-      "description": "Es una rueda enfocada en la resistencia a la muerte. Potencia los escudos de la definitiva y otorga daño crítico al equipo. Si te mueres, también te cura un 25% de tu vida máxima, pero esto solo es la primera vez que activas la resistencia a la muerte.",
-      "cardImages": [
-        "assets/image113.webp",
-        "assets/image122.webp",
-        "assets/image231.webp",
-        "assets/image118.webp"
-      ]
+      "name": "Remordimientos vanos",
+      "originalName": "Vain Regrets",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B14-0Yyt1Wui.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Inflicción de Veneno fija y Disparador de Veneno +15 / 20 / 25 / 30% del portador, y Fusión de embriones automática de Reino Caro +15 / 20 / 25 / 30%. Cuando el portador activa Resonancia por primera vez en cada turno, otros Despertadores obtienen 4 / 6 / 8 / 10 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 48,
-      "name": "The Faraway Eden",
-      "type": "Rueda Atacante",
-      "tier": "E",
-      "image": "assets/image243.webp",
-      "description": "Incrementa el daño de la habilidad definitiva en base al aliemus base del portador y te carga la ulti al inicio de cada combate. La rueda te da maestría de reino gratis después de activar los tentáculos rojos, no antes, por lo que estos no se mejoran el daño, y por ende, no aumentan los escalados de vórtice su única usuaria y portadora.",
-      "cardImages": [
-        "assets/wheel-card-faraway-eden.png"
-      ]
+      "name": "Morfogénesis fragante",
+      "originalName": "Fragrant Morphogenesis",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_B15-Dq5hJloy.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Límite de Aritmética +1. Los efectos del mismo tipo no se pueden acumular.\nPor cada 10 de Aliemus base que tiene el portador, inflige +2 / 3 / 4 / 5% acumulaciones de Corrosión y causa +[Float:StateArg2]% Fusión de embriones.",
+      "cardImages": []
     },
     {
       "id": 49,
-      "name": "Uteri Somnia",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "S",
-      "image": "assets/image244.webp",
-      "description": "Rueda de llave de plata para soportes. Potencia el daño y escudo de la definitiva, y aumenta el límite del mazo. Provee más beneficios como aliemus, aumentar el sacrificio y demás, pero algunos de estos son irrelevantes si no juegas en aequor divino (Gmurphy/Vortice). Aún así, sigue siendo muy buena y le sirve a cualquier soporte, en especial si es de aequor.",
-      "cardImages": [
-        "assets/image116.webp",
-        "assets/image130.webp",
-        "assets/image149.webp",
-        "assets/image172.webp"
-      ]
+      "name": "Engaño meloso",
+      "originalName": "Honeyed Deceit",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/honeyed-deceit-B9H4LlvO.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La Exaltación del portador genera +22 / 28 / 34 / 40% de Escudo base. Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando genera +22 / 28 / 34 / 40% de Escudo base. Carga del horno: roba la Carta de Habilidad del portador con mayor Costo de Aritmética y Fusión de embriones +22% / 28% / 34% / 40%.",
+      "cardImages": []
     },
     {
       "id": 50,
-      "name": "The Living Cage",
-      "type": "Rueda Atacante,Soporte y Defensa",
-      "tier": "C",
-      "image": "assets/image245.webp",
-      "description": "Es una rueda relativamente limitada, pero tiene un valor muy especial, ya que es la única en el juego que afecta directamente la reducción de daño del portador en porcentaje. Esto le da utilidad a una variedad de personajes enfocados en esta mecánica. Aparte de Pontos, realmente no hay muchos personajes capaces de completar su pasiva secundaria al máximo.",
-      "cardImages": [
-        "assets/image249.webp",
-        "assets/image248.webp",
-        "assets/image247.webp"
-      ]
+      "name": "Giro fouetté",
+      "originalName": "Fouetté",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D01-D75nv7Eu.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño activo del portador +una cantidad igual al ATQ del portador ×11 / 14 / 17 / 20%. Después de jugar o descartar 1 de las Cartas de Comando del portador, reparte Veneno igual al ATQ del portador ×7.5 / 13 / 18.5 / 24% a todos los enemigos una vez. Al final de Ronda Ultra, activa el 125 / 150 / 175 / 200% del Veneno de todos los enemigos.",
+      "cardImages": []
     },
     {
       "id": 51,
-      "name": "Merciful Nurturing",
-      "type": "Rueda Soporte",
-      "tier": "SS",
-      "image": "assets/image251.webp",
-      "description": "La mejor rueda de llave de plata del juego. Le sirve a absolutamente cualquier soporte. Aumenta el espacio del mazo y genera aliemus para todos los aliados.",
-      "cardImages": [
-        "assets/image250.webp"
-      ]
+      "name": "Rareza preciada",
+      "originalName": "Treasured Rarity",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D02-C-ag-W6u.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Gana 2 Sigilos Negros cada vez que muere un enemigo. Después de que el portador mata a un enemigo, el Daño crítico del portador en esta etapa permanentemente +4 / 6 / 8 / 10%, acumulando hasta 5 acumulaciones. Efecto único del turno: después de que el portador active el efecto Salto, aumenta el daño final infligido por el portador este turno en un 6 / 9 / 12 / 15%.",
+      "cardImages": []
     },
     {
       "id": 52,
-      "name": "Tablet of Scriptures",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "B",
-      "image": "assets/image252.webp",
-      "description": "Destaca como una excelente opción para incrementar los escudos y las curaciones de los aliados, además de amplificar de gran manera múltiples estadísticas del portador; asimismo, otorga Llave de Plata al finalizar el turno y aporta su mayor valor al aumentar significativamente el Horno Carmesí.",
-      "cardImages": [
-        "assets/image111.webp",
-        "assets/image142.webp",
-        "assets/image179.webp",
-        "assets/image110.webp"
-      ]
+      "name": "Canción de los encadenados",
+      "originalName": "Song of the Bound",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D03-RWNrXgme.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al inicio de la exploración, agrega un derivado: Perspicacia y el \"Golpe\" del portador al mazo. El daño base de \"Golpe\" del portador +15 / 20 / 25 / 30%, y después de jugar, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 carta. Este efecto puede activarse un máximo de una vez por turno. Si el Reino actual es Ultra y durante la Ronda Ultra, el \"Golpe\" colocará 1 derivado: Perspicacia en la mano, activándose un máximo de una vez durante ese turno.",
+      "cardImages": []
     },
     {
       "id": 53,
-      "name": "Winter’s Requiem",
-      "type": "Rueda Soporte",
-      "tier": "B",
-      "image": "assets/image254.webp",
-      "description": "Se consolida como una excelente opción gratuita para priorizar como la primera rueda de Llave de Plata que maxeas, pues está en la tienda mensual. A pesar de que sus efectos pasivos son limitados, da mucha llave de plata.",
-      "cardImages": [
-        "assets/image253.webp",
-        "assets/image141.webp",
-        "assets/image125.webp",
-        "assets/image129.webp",
-        "assets/image117.webp"
-      ]
+      "name": "Edicto de la reina",
+      "originalName": "Queen's Edict",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D04-D16-dxl-.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de Contraataque del portador +13 / 19 / 24 / 30%. Después de que el portador juegue una carta, obtiene Contraataque igual al 5 / 6 / 7 / 8% de la DEF del portador, hasta 2 veces por turno. Si la carta jugada ingresa al Espacio Ultra, el portador también gana 6 / 8 / 10 / 12 de Aliemus. Después de liberar Exaltación, todos los enemigos pierden Poder temporal equivalente al 9 / 13 / 16 / 20% de la DEF del portador.",
+      "cardImages": []
     },
     {
       "id": 54,
-      "name": "By Rose Alone",
-      "type": "Rueda Atacante",
-      "tier": "C",
-      "image": "assets/image255.webp",
-      "description": "Genera réplicas de daño equivalentes al daño total infligido por la habilidad definitiva. A su vez, te reembolsa una parte de los embriones que devoras y te da otros beneficios de daño no muy relevantes, por lo que su valor óptimo se limita casi exclusivamente a Sorel.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image147.webp",
-        "assets/image108.webp",
-        "assets/image107.webp",
-        "assets/image104.webp"
-      ]
+      "name": "Factor incalculable",
+      "originalName": "Incalculable Factor",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D05-DmEvpJ6T.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El Aliemus generado por el portador +9 / 11 / 13 / 15%. El portador gana 140 / 160 / 180 / 200 de Llave de plata después de liberar Exaltación.",
+      "cardImages": []
     },
     {
       "id": 55,
-      "name": "Chains Unbound",
-      "type": "Rueda Atacante",
-      "tier": "A",
-      "image": "assets/image256.webp",
-      "description": "Potencia de gran manera el daño base de las cartas, resultando ideal para personajes enfocados en daño bruto o que ya poseen autobuffos en su conjunto de habilidades; asimismo, genera de forma ocasional cartas propias del portador dentro del mazo.",
+      "name": "El último verso",
+      "originalName": "The Last Verse",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D06-DC5K6nD3.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La Probabilidad crítica y Daño crítico de la Carta de Comando del portador, generación de escudos, recuperación de PS, Aliemus y Poder +11 / 14 / 17 / 20%. Si el reino actual es Ultra, gana 110 / 140 / 170 / 200 de Llave de plata después de liberar Aniquilación. Después de ingresar a la Ronda Ultra, la siguiente Pose se lanza dos veces este turno.",
       "cardImages": []
     },
     {
       "id": 56,
-      "name": "Drowning in Crimson",
-      "type": "Rueda Atacante",
-      "tier": "B",
-      "image": "assets/image257.webp",
-      "description": "Proporciona daño base y criticó a su portador; asimismo, al activar la habilidad definitiva, permite robar e incrementar temporalmente el mazo de cartas. Es una opción decente para dps, puesto que también tiene como estadística principal daño amplificado, pero su potencial solo lo explotan por completo Helot y Helot: Catena.",
-      "cardImages": [
-        "assets/image150.webp",
-        "assets/image152.webp",
-        "assets/image126.webp",
-        "assets/image108.webp",
-        "assets/image258.webp",
-        "assets/image209.webp",
-        "assets/image238.webp"
-      ]
+      "name": "Senda abandonada",
+      "originalName": "Path Forsaken",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D07-D-o7bK2F.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador inflige daño activo, sus Cartas de Comando obtienen 2 / 3 / 4 / 5% de daño base este turno, hasta 10 acumulaciones. Cada uno de esos golpes también tiene un 15 / 20 / 25 / 30% de probabilidad de robar 1 de sus Cartas de Comando y reducir su Costo de Aritmética en 1. El robo y la reducción de costo pueden activarse una vez por turno.",
+      "cardImages": []
     },
     {
       "id": 57,
-      "name": "Pale Descendant",
-      "type": "Rueda Defensa",
-      "tier": "E",
-      "image": "assets/image259.webp",
-      "description": "Aumenta la generación de embriones y un poco los escudos. Su estadistica principal es sigilo negro y tiene pasivas con respecto al arquetivo veneno, siendo que se desaprovecha bastante al ser una rueda muy limitada en su funcionamento. solo le sirve a Aggripa,pero incluso ella tiene opciones mejores.",
-      "cardImages": [
-        "assets/image142.webp"
-      ]
+      "name": "Fusión del núcleo",
+      "originalName": "Core Meltdown",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D08-U1-7qnJ9.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del \"Golpe\" del portador +25%, y el Escudo base de \"Defensa\" +25%. Al jugar el \"Golpe\" del portador, obtienes Poder temporal igual al 6 / 9 / 12 / 15% del ATQ del portador, y al jugar la \"Defensa\" del portador, obtienes Alerta temporal igual al 2 / 3 / 4 / 5% de la DEF del portador. Si el Reino actual es Ultra, gana Poder temporal y Alerta temporal una vez al ingresar a la Ronda Ultra.",
+      "cardImages": []
     },
     {
       "id": 58,
-      "name": "Bloody Feast",
-      "type": "Rueda Atacante",
-      "tier": "C",
-      "image": "assets/image261.webp",
-      "description": "Rueda para dps enfocado a usar su definitiva. Aumenta el daño y la probabilidad crítica de la ulti del portador solo por equiparla, y cuando devoras, el equipo obtiene poder permanente por cada embrión consumido, equivalente a un porcentaje de la vida máxima del portador. También es muy fácil maxearla ya que está en el banner permanente.",
-      "cardImages": [
-        "assets/image107.webp",
-        "assets/image203.webp",
-        "assets/image260.webp",
-        "assets/image104.webp",
-        "assets/image106.webp"
-      ]
+      "name": "Alegre espectáculo de magia",
+      "originalName": "Happy Magic Show",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D09-Cu-cvIdW.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador suelta Exaltación, obtiene 3 / 4 / 5 / 6 de Aliemus y 35 / 40 / 45 / 50 de Llave de plata, repitiendo una vez por cada 4 cartas en la mano. Si el Reino actual es Ultra, después de que las cartas del portador ingresen al Espacio Ultra, obtiene Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador, activándose hasta 2 veces por turno.",
+      "cardImages": []
     },
     {
       "id": 59,
-      "name": "The Glutton’s Tale",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "C",
-      "image": "assets/image262.webp",
-      "description": "Aumenta la curación de tus sanadores y te pone escudos en base a la vida que pierdes. Está bien y cumple principalmente una función con healers que son limitados. Sin embargo, su estadística principal no compensa completamente esta función, aunque sigue siendo una opción útil en los equipos adecuados.",
-      "cardImages": [
-        "assets/image179.webp",
-        "assets/image227.webp",
-        "assets/image120.webp"
-      ]
+      "name": "Libertad insoportable",
+      "originalName": "Unbearable Freedom",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D11-De40iQkx.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: límite de mano +2. Los efectos del mismo tipo no se pueden acumular. El daño base del portador y generación de escudos +9 / 11 / 13 / 15%.\nObtén 35 / 50 / 65 / 80 de Aliemus al ingresar a la Ronda Ultra.\nCarga de aniquilación: otorga a todos los Despertadores Daño crítico temporal +13 / 17 / 21 / 25%.",
+      "cardImages": []
     },
     {
       "id": 60,
-      "name": "Lullaby Devoured",
-      "type": "Rueda Defensa",
-      "tier": "C",
-      "image": "assets/image263.webp",
-      "description": "Aporta buffos en cuanto a curar y poner escudos para todos los miembros del equipo, pero estos dependen de cuantas veces activas la resistencia a la muerte, cosa que fuera de faint, casi nadie le saca provecho.",
-      "cardImages": [
-        "assets/image118.webp"
-      ]
+      "name": "Angustia velada",
+      "originalName": "Veiled Anguish",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D13-BQnZabXR.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Daño base de Exaltación del portador +35 / 40 / 45 / 50%, y Regeneración de Llave de plata +15 / 20 / 25 / 30%. Luego de ingresar a Ronda Ultra, todos los Despertadores obtienen 11 / 14 / 17 / 20 de Aliemus. Después de liberar Aniquilación, el portador obtiene 11 / 14 / 17 / 20 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 61,
-      "name": "Kiss of Repose",
-      "type": "Rueda Atacante",
-      "tier": "B",
-      "image": "assets/image264.webp",
-      "description": "Esta rueda exige que juegues de manera muy específica, haciendo que su portador sea quien mate a cada uno de los enemigos, puesto que, al hacerlo obtienes buffos de daño de ulti y daño crítico. En general es muy buena, da muchas estadísticas y si juegas bien, fácil se acumulan todas sus pasivas que dan mucho daño para la definitiva.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image104.webp",
-        "assets/image107.webp",
-        "assets/image260.webp"
-      ]
+      "name": "Balada del caballero retorcido",
+      "originalName": "Twisted Knight Ballad",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D14-CJ1XUsIK.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Las cartas del portador ganan +20 / 25 / 30 / 35% de daño base y Daño crítico. Al comienzo de tu turno y después de usar la Exaltación del portador, gana 1 acumulación de Encendido. Cuando se juega la Carta de Comando del portador, consume 1 acumulación para aumentar su daño final y Escudo en un 9 / 11 / 13 / 15%. Durante una Ronda Ultra, obtienes En llamas (efecto duplicado).",
+      "cardImages": []
     },
     {
       "id": 62,
-      "name": "Paradoxical Realism",
-      "type": "Rueda Soporte",
-      "tier": "A",
-      "image": "assets/image265.webp",
-      "description": "Aumenta la generación de energía y la generación de poder del portador; asimismo, potencia de forma general el daño, curaciones y escudos de la ulti de tus aliados y permite que el portador se auto recargue energía al devorar. Le sirve a cualquier soporte, más aún si puede usar su ulti varias veces en un turno, ya que sus pasivas se acumulan.",
-      "cardImages": [
-        "assets/image179.webp",
-        "assets/image147.webp",
-        "assets/image107.webp",
-        "assets/image149.webp",
-        "assets/image117.webp"
-      ]
+      "name": "Tejido eterno",
+      "originalName": "Eternal Weave",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_D10-9LlT13i6.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +13 / 17 / 21 / 25%, y cuando el portador usa Persecución, Amplificación temporal +25 / 30 / 35 / 40%, hasta 5 veces por turno. Siempre que se activa el Transbordador dimensional, el portador gana 4 / 6 / 8 / 10 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 63,
-      "name": "Vain Regrets",
-      "type": "Rueda Atacante Y Soporte",
-      "tier": "C",
-      "image": "assets/image266.webp",
-      "description": "Incrementa de forma considerable el daño fijo y la detonación de veneno del portador, además de acelerar significativamente la fusión embrionaria al inicio del turno; asimismo, otorga energía a los aliados cuando el portador activa su resonancia, siendo una opción óptima para su portadora principal pero con un valor limitado fuera de ella.",
-      "cardImages": [
-        "assets/image131.webp",
-        "assets/wheel-card-gift-of-decay-last.png",
-        "assets/image231.webp",
-        "assets/image130.webp"
-      ]
+      "name": "Entrenamiento especial",
+      "originalName": "Special Training",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP01-BmyZROlL.webp",
+      "stat": "Probabilidad crítica",
+      "range": "14.4%–28.8%",
+      "description": "Al utilizar una Posse, la Probabilidad crítica del portador aumenta temporalmente +20% / +30% / +40% / +50%.",
+      "cardImages": []
     },
     {
       "id": 64,
-      "name": "Fragrant Morphogenesis",
-      "type": "Rueda Soporte",
-      "tier": "SS",
-      "image": "assets/image268.webp",
-      "description": "Aumenta el límite de aritmética en 1. Además, incrementa la fusión de embrión un 30% y la corrosión del portador un 100% si posee 200 de aliemus, o un 15% y 50% si posee 100. Es la única rueda que aumenta la fusión embrionaria y corrosión de su portador , fuera de eso es una opción muy sólida gracias a que brinda ese punto de aritmética adicional a cualquier equipo .",
-      "cardImages": [
-        "assets/wheel-card-fragrant-morphogenesis.png",
-        "assets/image209.webp",
-        "assets/image127.webp",
-        "assets/image117.webp",
-        "assets/image147.webp"
-      ]
+      "name": "Día de escuela",
+      "originalName": "School Day",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP02-CAXtYAAU.webp",
+      "stat": "Sigilo Negro",
+      "range": "10.8%–21.6%",
+      "description": "Al reiniciar el inventario en D-Mark y Ruinas Cenicientas, el portador obtiene 35 / 40 / 45 / 50 de Aliemus.",
+      "cardImages": []
     },
     {
       "id": 65,
-      "name": "Honeyed Deceit",
-      "type": "Rueda Soporte Y Defensa",
-      "tier": "A",
-      "image": "assets/image276.webp",
-      "description": "Aumenta considerablemente la generación de escudo de la Ultimate y proporciona un gran aumento al escudo de las cartas del portador cuando este aplica Debilidad con ellas. Además, aporta algo de generación de Embrión. Una excelente opción para personajes limitados, pero increíble en los que pueden aprovecharla.",
-      "cardImages": [
-        "assets/image222.webp",
-        "assets/image275.webp",
-        "assets/image274.webp"
-      ]
+      "name": "Querido Papá Noel",
+      "originalName": "Dear Papa Noel",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP03-B84EDPDK.webp",
+      "stat": "Resistencia a la Muerte",
+      "range": "50.4%–100.8%",
+      "description": "La primera compra de una Oración en la tienda D-Mark o de un objeto con descuento en las Ruinas Cenicientas tiene un 70% / 80% / 90% / 100% de probabilidad de costar 0 Sigilos Negros. Solo puede activarse una vez por Exploración.",
+      "cardImages": []
     },
     {
       "id": 66,
-      "name": "Fouetté",
-      "type": "Rueda Atacante",
-      "tier": "E",
-      "image": "assets/image277.webp",
-      "description": "Aplica veneno de manera leve al jugar o descartar una carta; no obstante, esta rueda ofrece un rendimiento inferior en comparación con otras opciones de probabilidad crítica, ya que su estadística principal no logra compensar el bajo impacto de su efecto pasivo.",
-      "cardImages": [
-        "assets/image131.webp",
-        "assets/image238.webp",
-        "assets/image234.webp"
-      ]
+      "name": "Momento de la cuenta regresiva",
+      "originalName": "Countdown Moment",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP04-BwwcB3JQ.webp",
+      "stat": "Llave de Plata",
+      "range": "21.6–43.2",
+      "description": "Al inicio de la Exploración, añade 1 carta Cuenta regresiva 5 al mazo. Cuenta regresiva 5: roba 1 carta al jugarla, mezcla la siguiente Cuenta regresiva en el mazo de descarte y se destruye. Cuenta regresiva 0: roba 3 cartas, obtiene 3 de Aritmética y tiene un 40% / 60% / 80% / 100% de probabilidad de mezclar una Cuenta regresiva 5 en el mazo de descarte. Se conserva y se destruye.",
+      "cardImages": []
     },
     {
       "id": 67,
-      "name": "Treasured Rarity",
-      "type": "Rueda Atacante",
-      "tier": "S",
-      "image": "assets/image278.webp",
-      "description": "Optimiza el rendimiento de cualquier dps al aumentar en gran manera el daño crítico, tanto por su estadística principal como por su pasiva al eliminar enemigos; además, este aumento de daño crítico es permanente y acumulable.",
-      "cardImages": [
-        "assets/image106.webp",
-        "assets/image135.webp",
-        "assets/image104.webp",
-        "assets/image258.webp",
-        "assets/image150.webp"
-      ]
+      "name": "Apuesta por la sabiduría",
+      "originalName": "Stakes of Wisdom",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP06-DnleA9mb.webp",
+      "stat": "Daño crítico",
+      "range": "21.6%–43.2%",
+      "description": "Al inicio de la Exploración, mezcla 1 Apuestas de sabiduría en el mazo de robo. Apuestas de sabiduría: cuesta 1 de Aritmética. Mezcla aleatoriamente todas las cartas de comando de tu mano en el mazo de robo. Las cartas de comando mezcladas tienen un 13% / 17% / 21% / 25% de probabilidad de activar sus efectos una vez adicional al jugarlas. Por cada carta de comando mezclada, todos los Despertadores obtienen 5 de Aliemus. Se conserva, se agota y es innata.",
+      "cardImages": []
     },
     {
       "id": 68,
-      "name": "Song of the Bound",
-      "type": "Rueda Soporte",
-      "tier": "D",
-      "image": "assets/image279.webp",
-      "description": "Amplifica el daño de los básicos y los trae al campo al utilizar los ataques básicos del propio portador; fuera de esto, solo sirve para generar inspiración en el espacio ultra, quedando debajo en comparación con otras ruedas similares.",
-      "cardImages": [
-        "assets/image110.webp",
-        "assets/image115.webp",
-        "assets/image196.webp"
-      ]
+      "name": "Primavera en Yakutsk",
+      "originalName": "Spring in Yakutsk",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL01-xDVupeLA.webp",
+      "stat": "Llave de Plata",
+      "range": "21.6–43.2",
+      "description": "Al finalizar el turno, el portador obtiene 9 / 11 / 13 / 15 de Aliemus y una cantidad de Llave de plata equivalente a su regeneración de Llave de plata.",
+      "cardImages": []
     },
     {
       "id": 69,
-      "name": "Queen’s Edict",
-      "type": "Rueda Defensa",
-      "tier": "D",
-      "image": "assets/image280.webp",
-      "description": "Garantiza una elevada generación de counter; a pesar de esto, tiene una pasiva que no aporta al combate, destacando únicamente gracias a su estadística principal de amplificación de daño.",
-      "cardImages": [
-        "assets/image210.webp",
-        "assets/image132.webp",
-        "assets/image133.webp"
-      ]
+      "name": "Caída del sol",
+      "originalName": "Sunfall",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL02-DVSjqgD1.webp",
+      "stat": "Amplificación de daño",
+      "range": "14.4%–28.8%",
+      "description": "El daño base, Veneno y Contraataque del portador aumentan un 11% / 14% / 17% / 20%. La Probabilidad crítica y el Daño crítico también aumentan un 11% / 14% / 17% / 20%.",
+      "cardImages": []
     },
     {
       "id": 70,
-      "name": "Incalculable Factor",
-      "type": "Rueda Soporte",
-      "tier": "A",
-      "image": "assets/image281.webp",
-      "description": "Permite una recarga constante de energía tanto para los aliados como para el propio portador, aparte de aportar llave de plata al equipo; además, es completamente accesible al pertenecer al banner permanente.",
-      "cardImages": [
-        "assets/image130.webp",
-        "assets/image183.webp",
-        "assets/image117.webp",
-        "assets/image227.webp",
-        "assets/image185.webp",
-        "assets/image115.webp"
-      ]
+      "name": "Nacimiento de un alma",
+      "originalName": "Birth of a Soul",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL03-CMFYlgqv.webp",
+      "stat": "Maestría de reino",
+      "range": "36–72",
+      "description": "La vida máxima del equipo aumenta un 10%. La recuperación de vida y la generación de escudos del portador aumentan un 4% / 6% / 8% / 10%. Después de jugar un Golpe, restaura un 3% / 4% / 5% / 6% de la vida perdida. Después de jugar una Defensa, obtiene un escudo equivalente al 3% / 4% / 5% / 6% de su vida actual. Cada efecto puede activarse una vez por turno.",
+      "cardImages": []
     },
     {
       "id": 71,
-      "name": "The Last Verse",
-      "type": "Rueda Atacante, Defensa y Soporte",
-      "tier": "SS",
-      "image": "assets/image282.webp",
-      "description": "Consigue aumentar en gran manera todas las estadísticas del portador, aparte de aportar llave de plata al equipo al activar aniquilación; es una rueda que puede adaptarse perfectamente a cualquier portador.",
-      "cardImages": [
-        "assets/image113.webp",
-        "assets/image169.webp",
-        "assets/image183.webp",
-        "assets/image189.webp",
-        "assets/image122.webp"
-      ]
+      "name": "Crepúsculo y alba",
+      "originalName": "Dusk and Dawn",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL04-C0ZdksjW.webp",
+      "stat": "Resistencia a la Muerte",
+      "range": "50.4%–100.8%",
+      "description": "Obtienes 125 / 150 / 175 / 200 de Llave de plata al finalizar el turno y 700 / 800 / 900 / 1000 de Llave de plata al activar Resistencia a la muerte. Al utilizar Gnosis de emergencia, aumenta el límite de Aritmética en 3 y permite robar 3 cartas por turno.",
+      "cardImages": []
     },
     {
       "id": 72,
-      "name": "Path Forsaken",
-      "type": "Rueda Atacante",
-      "tier": "D",
-      "image": "assets/image284.webp",
-      "description": "Sirve de forma óptima para dps que tienen múltiples hits; sin embargo, no aporta más que la probabilidad de traer 1 carta a menor costo .",
-      "cardImages": [
-        "assets/image108.webp",
-        "assets/image110.webp",
-        "assets/image151.webp",
-        "assets/image203.webp",
-        "assets/image234.webp"
-      ]
+      "name": "Corazón de plata",
+      "originalName": "Heart of Silver",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL05-CuJ_jXwC.webp",
+      "stat": "Llave de Plata",
+      "range": "21.6–43.2",
+      "description": "Al utilizar una Posse, obtienes Poder equivalente al 1.5% / 2% / 2.5% / 3% de su ATQ y un escudo equivalente al 6% / 9% / 12% / 15% de su DEF. Al utilizar una Gnosis de Emergencia, todos los Despertadores obtienen 15 / 20 / 25 / 30 de Aliemus al finalizar el turno.",
+      "cardImages": []
     },
     {
       "id": 73,
-      "name": "Core Meltdown",
-      "type": "Rueda Soporte y Defensa",
-      "tier": "B",
-      "image": "assets/image285.webp",
-      "description": "Resulta decente para personajes que spamen múltiples veces sus strikes y defensas básicas para proporcionar alerta y poder fijo stackeable; fuera de esto, solo proporciona llave de plata y es gratis de conseguir en la tienda .",
-      "cardImages": [
-        "assets/image129.webp",
-        "assets/image209.webp",
-        "assets/image210.webp",
-        "assets/image283.webp",
-        "assets/image142.webp",
-        "assets/image125.webp"
-      ]
+      "name": "Renacer aniquilado",
+      "originalName": "Annihilated Rebirth",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL06-PTa4wZch.webp",
+      "stat": "Aliemus",
+      "range": "7.2–14.4",
+      "description": "Después de utilizar una Exaltación, el daño base de las Exaltaciones aumenta un 7% / 10% / 13% / 16%, y la generación de escudos y la recuperación de vida aumentan un 2% / 4% / 6% / 8%. Se acumula hasta 5 veces. Además, la Afinidad obtenida por el portador en investigaciones exitosas aumenta un 10% / 15% / 20% / 25%.",
+      "cardImages": []
     },
     {
       "id": 74,
-      "name": "Happy Magic Show",
-      "type": "Rueda Soporte",
-      "tier": "B",
-      "image": "assets/image286.webp",
-      "description": "Asegura una buena variedad de múltiples beneficios tanto al portador como al equipo; esta rueda otorga energía, llave de plata y poder.",
-      "cardImages": [
-        "assets/image208.webp",
-        "assets/image147.webp",
-        "assets/image128.webp",
-        "assets/image115.webp",
-        "assets/image143.webp"
-      ]
+      "name": "Volveremos a encontrarnos",
+      "originalName": "We Will Meet Again",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL07-CMegUDtv.webp",
+      "stat": "Maestría de reino",
+      "range": "36–72",
+      "description": "Después de cambiar de Postura de tentáculos, utilizar Horno carmesí o liberar Aniquilación, roba 1 carta de comando del portador. Cada efecto tiene un enfriamiento de 3 turnos. Después de completar investigaciones exitosamente, todos los Despertadores del equipo obtienen +4% / +6% / +8% / +10% de Afinidad.",
+      "cardImages": []
     },
     {
       "id": 75,
-      "name": "Unbearable Freedom",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "S",
-      "image": "assets/image287.webp",
-      "description": "Aumenta de forma moderada el escudo y el daño base del portador. Incrementa el límite de cartas en el mazo y, al entrar al espacio ultra, recarga energía. Su estadística principal otorga daño amplificado.",
-      "cardImages": [
-        "assets/image209.webp",
-        "assets/image133.webp",
-        "assets/image231.webp",
-        "assets/image196.webp"
-      ]
+      "name": "Tarde íntima",
+      "originalName": "Private Afternoon",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP12-Cchzo9Oq.webp",
+      "stat": "Daño crítico",
+      "range": "21.6%–43.2%",
+      "description": "Al inicio de la Exploración, mezcla 1 Tarde privada en el mazo de robo. Tarde privada: consume 1 de Aritmética y obtiene +50% / +60% / +70% / +80% de Daño crítico Temporal. Retiene y agotar.",
+      "cardImages": []
     },
     {
       "id": 76,
-      "name": "Veiled Anguish",
-      "type": "Rueda Soporte y Atacante",
-      "tier": "B",
-      "image": "assets/image288.webp",
-      "description": "Buena para la recarga de llave de plata. Eleva el daño definitivo del portador y también se recarga energía a sí misma al activar aniquilación en el Reino Ultra. Además, al entrar al turno ultra, reparte una cantidad buena de energía a los aliados.",
-      "cardImages": [
-        "assets/image128.webp",
-        "assets/image129.webp",
-        "assets/image253.webp",
-        "assets/image141.webp"
-      ]
+      "name": "Ensoñaciones de los cerezos en flor",
+      "originalName": "Sakura Reveries",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP07-Bo3Rtqev.webp",
+      "stat": "Maestría de reino",
+      "range": "36–72",
+      "description": "Al comenzar la Exploración, añade 1 Mensaje de primavera al mazo: Aritmética, coste 1, obtiene 100 / 150 / 200 / 250 de Llave de plata y se transforma permanentemente en Flores de sakura al jugarla. Flores de sakura: Aritmética, coste 1, obtiene 200 / 300 / 400 / 500 de Llave de plata y se transforma permanentemente en Hanafubuki al jugarla. Hanafubuki: Aritmética, coste 1, obtiene 300 / 450 / 600 / 750 de Llave de plata y se transforma permanentemente en Ichigo Ichie al jugarla. Ichigo Ichie: Aritmética, coste 1, elige 1 de entre 3 Posse aleatorias desbloqueadas para liberarla inmediatamente y activar su efecto 2 veces. Al jugarla, se transforma permanentemente en Mensaje de primavera. Todas estas cartas tienen Retener.",
+      "cardImages": []
     },
     {
       "id": 77,
-      "name": "Eternal Weave",
-      "type": "Rueda Defensa y Soporte",
-      "tier": "C",
-      "image": "assets/image289.webp",
-      "description": "Destaca por potenciar la generación de escudos de forma considerable, junto con una amplificación de daño enorme. Además, recarga energía al portador. En papel suena excelente, pero solo rinde de verdad en manos de su portadora original.",
-      "cardImages": [
-        "assets/image208.webp"
-      ]
+      "name": "Hacia las estrellas",
+      "originalName": "To the Stars",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL08-Dd08vS1o.webp",
+      "stat": "Sigilo Negro",
+      "range": "10.8%–21.6%",
+      "description": "Por cada 1% de Sigilo Negro que tengan el portador, sus Ruedas y sus Pactos, recuperan un 0.15% / 0.2% / 0.25% / 0.3% de sus PS máximos al finalizar el combate. Este efecto disminuye un 30% al final de cada turno y se calcula individualmente para cada combate. Después de elegir Percepción en las Ruinas Cenicientas, las renovaciones en estas Ruinas Cenicientas serán gratuitas hasta que las abandones.",
+      "cardImages": []
     },
     {
       "id": 78,
-      "name": "Twisted Knight Ballad",
-      "type": "Rueda Atacante",
-      "tier": "A",
-      "image": "assets/image290.webp",
-      "description": "Sus aumentos son versátiles para cualquier dps de cartas. Otorga una probabilidad crítica decente y su pasiva eleva el daño base, el crítico y también el daño final.",
-      "cardImages": [
-        "assets/image258.webp",
-        "assets/image169.webp",
-        "assets/image127.webp",
-        "assets/image122.webp"
-      ]
+      "name": "Soñando con el País de las Maravillas",
+      "originalName": "Dreaming of Wonderland",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP08-BRFDxYp1.webp",
+      "stat": "Amplificación de daño",
+      "range": "14.4%–28.8%",
+      "description": "Al comenzar la Exploración, añade 1 Sueños del País de las Maravillas al mazo. Soñando con el País de las Maravillas: consume 2 de Aritmética, otorga al portador 20 / 30 / 40 / 50 de Aliemus y 3 acumulaciones de Interferencia mental. Retener. Agotar.",
+      "cardImages": []
+    },
+    {
+      "id": 79,
+      "name": "Cayendo hacia arriba",
+      "originalName": "Falling Upward",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP09-D_1d7wmJ.webp",
+      "stat": "Maestría de reino",
+      "range": "36–72",
+      "description": "Al comenzar la Exploración, añade 1 Travesía mortal al mazo. Travesía mortal (coste 0 de Aritmética): inflige Corrosión fija a todos los enemigos equivalente al 1500% / 2000% / 2500% / 3000% del ATQ del portador más un 0.4% / 0.6% / 0.8% / 1% de los PS máximos del objetivo. Después, aplica Distorsión de la percepción a las cartas de comando de todos los demás Despertadores en el campo y baraja 1 Ascenso hacia la caída en el mazo de robo. Retener. Agotar.",
+      "cardImages": []
+    },
+    {
+      "id": 80,
+      "name": "Sincronización de almas",
+      "originalName": "Soul Synchronization",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP10-BLB1tw5S.webp",
+      "stat": "Sigilo Negro",
+      "range": "10.8%–21.6%",
+      "description": "Al comenzar la Exploración, añade 1 Sincronización de almas al mazo. Sincronización de almas (coste 0 de Aritmética): obtiene 1 de Aritmética al jugarla. Retener. Mientras permanezca en la mano, acumula Recuperación fija de PS equivalente al 3% / 4% / 5% / 6% de la CON del portador y 1 / 2 / 3 / 4 de Aliemus fijo por turno. Si el portador recibe daño letal, esta carta evita su muerte, le transfiere toda la recuperación de PS y el Aliemus acumulados y luego es Destruida.",
+      "cardImages": []
+    },
+    {
+      "id": 81,
+      "name": "Más oscuro que la oscuridad",
+      "originalName": "Darker than Darkness",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP11-BU7i3VJM.webp",
+      "stat": "Probabilidad crítica",
+      "range": "14.4%–28.8%",
+      "description": "Al comenzar la Exploración, añade 1 carta Caer en la noche al mazo. Caer en la noche: el portador obtiene 18 / 22 / 26 / 30 de Aliemus fijo. Después de jugarla, se transforma en Evolución espiritual y regresa a la mano. Retener. Agotar. Preparar 3. Evolución espiritual: roba todas las cartas de Golpe del portador y les otorga Retener hasta que sean jugadas. Después de jugarla, se transforma en Renacimiento de la marea negra y regresa a la mano. Retener. Agotar. Preparar 3. Renacimiento de la marea negra: el siguiente Golpe de todos los Despertadores se activa 1 vez adicional. Retener. Agotar. Preparar 3.",
+      "cardImages": []
+    },
+    {
+      "id": 82,
+      "name": "Clínica de Imago",
+      "originalName": "Imago's Clinic",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP20-Dy4GurM-.webp",
+      "stat": "Probabilidad crítica",
+      "range": "14.4%–28.8%",
+      "description": "Al comenzar la Exploración, añade 1 Clínica de Imago al mazo. El portador obtiene Diagnóstico: durante este turno, cada vez que reciba daño activo o daño de tentáculo, obtiene 1 acumulación de Registros de diagnóstico al comienzo del siguiente turno. Cada acumulación hace que sus cartas de comando cuenten como si tuvieran 4 / 6 / 8 / 10 acumulaciones de Potenciación, hasta un máximo de 5 acumulaciones. Se eliminan al final del turno. Al alcanzar 5 / 10 / 15 / 20 / 25 acumulaciones, genera 1 Taxidermia de insectos y la añade permanentemente al mazo (actualmente X acumulaciones). Retener. Preparar 1. Taxidermia de insectos: de Memoria primordial, descubre 3 Posse y elige 1 para activar su efecto una vez. Esto no cuenta como utilizar una Posse. Retener. Agotar.",
+      "cardImages": []
+    },
+    {
+      "id": 83,
+      "name": "La próxima vez que llueva",
+      "originalName": "Next Time It Rains",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_JP13-DnWu5M2c.webp",
+      "stat": "Maestría de reino",
+      "range": "36–72",
+      "description": "Al comenzar la Exploración, obtiene 35 / 40 / 45 / 50 de Sigilo Negro y genera 1 carta La próxima vez que llueva para añadirla al mazo. La próxima vez que llueva: roba 1 carta. Si tienes al menos 5 de Sigilo Negro, consume 5 de Sigilo Negro y roba 2 cartas adicionales. Retener. Agotar.",
+      "cardImages": []
+    },
+    {
+      "id": 84,
+      "name": "Una orilla inalcanzada",
+      "originalName": "A Shore Unreached",
+      "tier": "SSR",
+      "type": "SSR",
+      "image": "assets/builder-wheels/Weapon_Full_ZL09-MkRgiwIq.webp",
+      "stat": "Probabilidad crítica",
+      "range": "14.4%–28.8%",
+      "description": "Después de que el portador juegue su carta de Despertar, obtiene Daño crítico temporal según el número de turno actual: +7% / 8% / 9% / 10% por turno. Después de activar el Despertar de Llave de plata, recupera el 35% / 40% / 45% / 50% de la Llave de plata gastada.",
+      "cardImages": []
+    },
+    {
+      "id": 85,
+      "name": "El peso del deber",
+      "originalName": "Duty's Gravitas",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR01-TpmWFyQ8.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador activa Exaltación, todos los aliados obtienen 2 / 3 / 4 / 5 de Aliemus.",
+      "cardImages": []
+    },
+    {
+      "id": 86,
+      "name": "Concentración elevada",
+      "originalName": "Elevated Focus",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR02-BXz71n4I.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de activar Pose, el portador gana 9 / 11 / 13 / 15 de Aliemus.",
+      "cardImages": []
+    },
+    {
+      "id": 87,
+      "name": "Vínculo maldito",
+      "originalName": "Cursed Binding",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR03-B01lGV5-.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Veneno infligido del portador +6 / 8 / 10 / 12%. \"Golpe\" inflige Veneno igual al 9 / 11 / 13 / 15% del ATQ del portador en el enemigo objetivo. Este efecto puede activarse hasta 3 veces por turno.",
+      "cardImages": []
+    },
+    {
+      "id": 88,
+      "name": "Corte y cicatriz",
+      "originalName": "Sever and Scar",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR04-CJx_72m5.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El \"Golpe\" del portador hace que el enemigo objetivo pierda Poder temporal igual al 6 / 8 / 10 / 12% del ATQ del portador. Este efecto puede activarse un máximo de 3 veces por turno.",
+      "cardImages": []
+    },
+    {
+      "id": 89,
+      "name": "Envuelto en la noche",
+      "originalName": "Cloaked in the Night",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR05-DoKgM_nJ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de Contraataque del portador +6 / 8 / 10 / 12%. \"Defensa\" otorga Contraataque temporal igual al 15 / 20 / 25 / 30% de la DEF del portador. En batallas contra jefes, esto se convierte en 3 veces el Contraataque temporal. Después de que se active Resistencia a la muerte, activa 40 / 60 / 80 / 100% de Contraataque contra todos los enemigos.",
+      "cardImages": []
+    },
+    {
+      "id": 90,
+      "name": "Mochila del aventurero",
+      "originalName": "Adventurer's Pack",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR06-351tRYOH.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de jugar la \"Defensa\" del portador, obtienes Poder temporal igual al 9 / 12 / 15 / 18% del ATQ del portador.",
+      "cardImages": []
+    },
+    {
+      "id": 91,
+      "name": "Análisis de la muerte",
+      "originalName": "Analysis of Death",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR07-BxJRPTSp.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de matar a un enemigo, el portador gana 11 / 14 / 17 / 20 de Aliemus y 1% de Daño crítico, efectivo durante toda la exploración.",
+      "cardImages": []
+    },
+    {
+      "id": 92,
+      "name": "A mi amigo más querido",
+      "originalName": "To My Dearest Friend",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR08-et8hSlc6.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, la Probabilidad crítica de todos los aliados + 13 / 17 / 21 / 25% este turno.",
+      "cardImages": []
+    },
+    {
+      "id": 93,
+      "name": "Síndrome de la memoria",
+      "originalName": "Memory Syndrome",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR09-BBEinPfE.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de jugar una Carta de Síntoma, el portador gana 9 / 10 / 11 / 12 de Aliemus. Este efecto se activa hasta 2 veces por turno. Después de jugar una Carta de Comando, el portador gana 1 de Aliemus.",
+      "cardImages": []
+    },
+    {
+      "id": 94,
+      "name": "Barrera mental",
+      "originalName": "Mind Barrier",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR10-DQL-7Ucs.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, obtiene un escudo igual al 16 / 19 / 22 / 25% de la DEF del portador.",
+      "cardImages": []
+    },
+    {
+      "id": 95,
+      "name": "Punto crítico",
+      "originalName": "Critical Point",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR11-DzFX9plb.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de infligir daño activo, la Probabilidad crítica del portador + 4 / 6 / 8 / 10%. Después de un golpe crítico, la Probabilidad crítica obtenida por este efecto se reinicia.",
+      "cardImages": []
+    },
+    {
+      "id": 96,
+      "name": "Bastón del noble",
+      "originalName": "Nobleman's Staff",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR12-Cm8lLrc_.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Daño base de Exaltación del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
+      "cardImages": []
+    },
+    {
+      "id": 97,
+      "name": "Los datos son carne",
+      "originalName": "Data is Flesh",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR13-YyBvOqFQ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Daño base de la Carta de Comando del portador +15 / 20 / 25 / 30%, generación de escudos y recuperación de PS +9 / 11 / 13 / 15%.",
+      "cardImages": []
+    },
+    {
+      "id": 98,
+      "name": "Momento del reencuentro",
+      "originalName": "Moment of Reunion",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR14-BBtwhBJT.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Cada vez que se juega una carta del portador, gana 20 / 30 / 40 / 50 de Llave de plata. Este efecto puede activarse hasta 3 veces por turno.",
+      "cardImages": []
+    },
+    {
+      "id": 99,
+      "name": "La tierra de la inexistencia",
+      "originalName": "The Land of Nonexistence",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR15-DNEqWBeG.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al inicio de la exploración, agrega una \"Defensa\" del portador al mazo, aumentando el Escudo de la \"Defensa\" del portador en un 22 / 28 / 34 / 40%.",
+      "cardImages": []
+    },
+    {
+      "id": 100,
+      "name": "Mano del olvido",
+      "originalName": "Hand of Oblivion",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR16-BhyOIC3n.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al inicio de la exploración, agrega un \"Golpe\" del portador al mazo, aumentando el daño base del \"Golpe\" del portador en un 22 / 28 / 34 / 40%.",
+      "cardImages": []
+    },
+    {
+      "id": 101,
+      "name": "Magia de 35 mm",
+      "originalName": "35mm Magic",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR17-Bncfl_PY.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos y Veneno infligido del portador +4 / 6 / 8 / 10%. Al activar Resistencia a la muerte, todos los Despertadores ganan 9 / 11 / 13 / 15% de Probabilidad crítica temporal y Daño crítico temporal. Si Lily lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La magia de las historias\".",
+      "cardImages": []
+    },
+    {
+      "id": 102,
+      "name": "La mirada de Isarawu",
+      "originalName": "The Gaze of Isarawu",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR18-CtgnnYMK.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador y Generación de Contraataque +4 / 6 / 8 / 10%. Cuando son atacados, hay un 70 / 80 / 90 / 100% de probabilidad de que todos los Despertadores ganen 1 de Aliemus. Si Wanda lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Feast of Flames\".",
+      "cardImages": []
+    },
+    {
+      "id": 103,
+      "name": "El hombre del espejo",
+      "originalName": "Man in the Mirror",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR19-DxAyLEwg.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al final del turno, el portador gana 5 de Aliemus. Al recibir Daño activo y Daño de tentáculo, obtienes un Escudo igual al 1.5 / 2 / 2.5 / 3% del daño al inicio del siguiente turno. Si el Reino actual es Caro, gana Horno carmesí igual al 1.5 / 2 / 2.5 / 3% del daño. Si Salvador lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Soul Shepherd\".",
+      "cardImages": []
+    },
+    {
+      "id": 104,
+      "name": "Determinación del bacalao plateado",
+      "originalName": "Silver Cod's Determination",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR20-CJbDGfSN.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El portador cambia a Persona Bacalao de Plata después de que comienza la exploración. Cambiará entre Persona Bacalao de Plata y Persona Gato después de usar Exaltación.\nBacalao de Plata: Gana 25 / 30 / 35 / 40 de Llave de plata después de infligir daño activo. Gato: Obtienes un aumento temporal de Daño crítico de +1 / 2 / 3 / 4% después de infligir daño activo. Estos efectos comparten un máximo de 5 activaciones por turno. Si está equipado en 24, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Curación múltiple\".",
+      "cardImages": []
+    },
+    {
+      "id": 105,
+      "name": "Hasta que se derrita la nieve",
+      "originalName": "Til the Snow Melts",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR21-Bsx3SQ3h.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Al comienzo de la batalla, el portador gana 25 acumulaciones de \"Nieve\". Jugar una carta otorga 2 de Aliemus y elimina 1 acumulación. Una vez que se eliminan todas las acumulaciones de \"Nieve\", el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica. Si está equipado en Helot: Catena, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Hasta que se derrita la nieve\".",
+      "cardImages": []
+    },
+    {
+      "id": 106,
+      "name": "Llamado del mar profundo",
+      "originalName": "Deep Sea's Call",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR22-DWQhNFeP.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después del inicio de la batalla, obtienes Poder igual al 5 / 6 / 7 / 8% del ATQ del portador. Si el reino actual es Aequor, también aumenta el Daño de tentáculo en un 5 / 6 / 7 / 8% del ATQ del portador. Si Miryam lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacrificio del Abismo\".",
+      "cardImages": []
+    },
+    {
+      "id": 107,
+      "name": "Beso de despedida",
+      "originalName": "Kiss of Farewell",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR23-DOKqYa_R.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador libera Exaltación, obtiene Poder igual al 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si el Reino actual es Caro, luego de lanzar Exaltación, Fusión de embriones +4% / 6% / 8% / 10%. Si lo equipa Thais, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Deseos carnales\".",
+      "cardImages": []
+    },
+    {
+      "id": 108,
+      "name": "Días poéticos del pasado",
+      "originalName": "Poetic Bygone Days",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR24-DFJpWXvK.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, roba 1 Carta de Comando del portador y tiene un 40 / 60 / 80 / 100% de probabilidad de reducir su Costo de Aritmética en 1. Cada vez que se activa Resistencia a la muerte, este efecto se repite una vez. Si Horla lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Antes de que la primavera se desvanezca\".",
+      "cardImages": []
+    },
+    {
+      "id": 109,
+      "name": "Un millón de miradas amorosas",
+      "originalName": "Million Loving Gaze",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR25-CflF7Fnf.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño infligido por el portador +6 / 8 / 10 / 12% del ATQ del portador. Si el Reino actual es Caro, cada vez que se activa Devorar, el daño infligido por el portador aumenta aún más en un 3% del ATQ del portador. Si Sorel lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Epístola a la Rosa\".",
+      "cardImages": []
+    },
+    {
+      "id": 110,
+      "name": "Letargo bajo el glaciar",
+      "originalName": "Slumber Beneath the Glacier",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR26-Bito2Sq0.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%. Después de desatar Pose, todos los Despertadores ganan 4 / 6 / 8 / 10% de Probabilidad crítica temporal y Daño crítico temporal, pero incurren en un Sacrificio del 3% de PS máximo. Si el Reino actual es Aequor, desatar Pose también aumenta el Daño de tentáculo en un 1.5 / 2 / 2.5 / 3% del ATQ del portador. Si Murphy lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Las estrellas son propicias\".",
+      "cardImages": []
+    },
+    {
+      "id": 111,
+      "name": "Ruleta del destino",
+      "originalName": "Fate Roulette",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR27-BoH46fAe.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Incrementa la Probabilidad crítica del portador en un 5 / 6 / 7 / 8%. Gana 3 / 4 / 5 / 6 Sigilos Negros al matar a un enemigo, hasta 3 veces durante la exploración. Luego de 3 activaciones, la Probabilidad crítica del portador permanentemente +3 / 4 / 5 / 6% para el resto de la exploración. Si Ryker lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Manual del detective\".",
+      "cardImages": []
+    },
+    {
+      "id": 112,
+      "name": "Portal de la verdad",
+      "originalName": "Gateway of Truth",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR28-D0xuX-X2.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que comience la batalla, obtienes Llave de plata equivalente al 200 / 300 / 400 / 500% de la Regeneración de Llave de plata del portador. Después de la primera vez que lanzas una Pose en cada batalla, este efecto se activa nuevamente. Si Tawil lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Portal de todos los reinos\".",
+      "cardImages": []
+    },
+    {
+      "id": 113,
+      "name": "Actuación sin fin",
+      "originalName": "Never-Ending Performance",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR29-QJ1aWbcY.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al final del turno, el portador gana 5 de Aliemus. Después de que el portador libera Exaltación, la siguiente Carta de Comando jugada por el portador en este turno aumenta su Probabilidad crítica, Daño crítico, Escudo y recuperación de salud en un 11 / 14 / 17 / 20%. Si Hameln lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sinfonía invisible\".",
+      "cardImages": []
+    },
+    {
+      "id": 114,
+      "name": "Cayado del pastor",
+      "originalName": "Shepherd's Staff",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR30-MeWFvOZL.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, el portador gana Aliemus igual al 70 / 80 / 90 / 100% de la regeneración de Aliemus del portador. Después de que el portador libera Exaltación por primera vez en cada batalla, este efecto se repite una vez. Si está equipado en Doll: Inferno, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"A medio paso\".",
+      "cardImages": []
+    },
+    {
+      "id": 115,
+      "name": "Trono de piedra azul",
+      "originalName": "Blue Stone Throne",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR31-uCx0p4Yo.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, otorga el efecto \"Reinado imperecedero\" a todas las Cartas de Comando en la Pila de Robo con un consumo de Aritmética mayor o igual a 3. Esta carta tiene el efecto Retener. Después de jugarse, todos los Despertadores aumentan temporalmente su Probabilidad crítica en un 4 / 6 / 8 / 10% y eliminan \"Reinado imperecedero\". Si el Reino actual es Aequor, gana 1 de Aritmética después de que se elimine \"Reinado imperecedero\". Si está equipado en Tulu, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El regreso del soberano\".",
+      "cardImages": []
+    },
+    {
+      "id": 116,
+      "name": "Manjares macabros",
+      "originalName": "Macabre Delicacies",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR33-Cal9go0p.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Si el Reino actual es Caro, siempre que el portador mate a un enemigo, acumula Horno carmesí igual al 8 / 12 / 16 / 20% del ATQ del portador. Si Doresain lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Estética necrótica\".",
+      "cardImages": []
+    },
+    {
+      "id": 117,
+      "name": "Sombrero de ala ancha de la bruja",
+      "originalName": "Witch's Wide-brimmed Hat",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR34-CblJpWwQ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La base de daño infligida por la primera Carta de Comando utilizada por el portador en cada turno +30 / 40 / 50 / 60%. Si ingresan al Espacio Ultra, el portador gana 5 / 6 / 7 / 8 de Aliemus. Si está equipado en Daffodil, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El fantasma de la ciudad lluviosa\".",
+      "cardImages": []
+    },
+    {
+      "id": 118,
+      "name": "Toxina de anillos azules",
+      "originalName": "Blue-Ringed Toxin",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR35-tJNV91B1.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Regeneración de Llave de plata, daño final de Exaltación & Escudo del portador +5 / 6 / 7 / 8%. Si está equipado en Murphy: Fauxborn, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante los \"Ritos del Nacimiento Divino\".",
+      "cardImages": []
+    },
+    {
+      "id": 119,
+      "name": "Pluma solitaria",
+      "originalName": "Lone Feather",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR39-R0gRED-K.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +6 / 8 / 10 / 12%. Al final del turno, obtienes un escudo igual al 4 / 6 / 8 / 10% de la DEF del portador, que es +2% de la DEF del portador por turno. Si Castor lo equipa, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Prisionero reflejado\".",
+      "cardImages": []
+    },
+    {
+      "id": 120,
+      "name": "El rostro de Divus",
+      "originalName": "The Divus' Visage",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR40-B6nQ5IQJ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: En la Ronda Ultra: Gana 3 acumulaciones de Encendido. Cuando el portador juega una Carta de Comando, consume 1 acumulación para aumentar su daño final y generación de escudos en un 9 / 11 / 13 / 15%. Si está equipado en Pollux, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Everbright Nightfall\".",
+      "cardImages": []
+    },
+    {
+      "id": 121,
+      "name": "Navegante en alta mar",
+      "originalName": "Navigator at Sea",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR41-CeW6SnST.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Al comienzo de la batalla, obtienes un escudo equivalente al 15 / 20 / 25 / 30% de la DEF del portador. Después de activar Resistencia a la muerte, activa este efecto nuevamente al inicio del siguiente turno. Si está equipado en Corposant, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Bajo la tempestad\".",
+      "cardImages": []
+    },
+    {
+      "id": 122,
+      "name": "Pincel sediento",
+      "originalName": "Thirsting Brush",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR42-DQt4BUFN.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador desata Exaltación, obtiene 1 acumulación de Colaboración. La próxima Exaltación de otros Despertadores en este turno puede consumir Colaboración, aumentando su Probabilidad crítica en un 13 / 17 / 21 / 25%, y el Despertador que consume Colaboración gana un Aliemus igual al 13 / 17 / 21 / 25% de la Regeneración de Aliemus del portador. Si está equipado en Pickman, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"El lado oscuro del lienzo\".",
+      "cardImages": []
+    },
+    {
+      "id": 123,
+      "name": "Sol inminente",
+      "originalName": "Impending Sun",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR43-BrO1J1TK.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El daño base del portador +9 / 11 / 13 / 15%. Después de jugar 5 de las Cartas de Comando del portador, el portador gana 11 / 14 / 17 / 20% de Probabilidad crítica temporal. Este efecto sólo puede activarse una vez por turno. Si está equipado en Kathigu-Ra, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Un millón de soles descienden\".",
+      "cardImages": []
+    },
+    {
+      "id": 124,
+      "name": "Luz del intelecto",
+      "originalName": "Light of Intellect",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR44-AtXqrxzQ.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después del primer lanzamiento de Pose en cada turno, hay un 55 / 70 / 85 / 100% de probabilidad de robar 1 \"Golpe\" del portador. Si está equipado en Mouchette, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Sacramento envuelto en niebla\".",
+      "cardImages": []
+    },
+    {
+      "id": 125,
+      "name": "Seducción de la magnolia",
+      "originalName": "Magnolia's Lure",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR45-Df_SOl8t.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Inflicción de Veneno fija y Disparador de Veneno del portador +4 / 6 / 8 / 10%. El portador gana 4 / 6 / 8 / 10 de Aliemus la primera vez que activa Resonancia en cada turno. Si Xu lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Susurros de Huangpu\".",
+      "cardImages": []
+    },
+    {
+      "id": 126,
+      "name": "Locura aprisionada",
+      "originalName": "Imprisoned Madness",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR46-BoOYMFgN.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Carga de oleaje furioso: gana Maestría del Reino temporal igual al 11 / 14 / 17 / 20% de tu Maestría del Reino actual. Esta activación de Oleaje furioso también se beneficia del aumento. Si está equipado en Vortice, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"La llamada de Moskstraumen\".",
+      "cardImages": []
+    },
+    {
+      "id": 127,
+      "name": "Rueda de la fortuna",
+      "originalName": "Rota Fortunae",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR36-BUXtZMsC.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Generación de escudos del portador +4 / 6 / 8 / 10%, y cuando el portador usa Persecución, Amplificación temporal +9 / 11 / 13 / 15%, hasta 5 veces por turno. Si está equipado en Arachne, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Tejedora de ataduras\".",
+      "cardImages": []
+    },
+    {
+      "id": 128,
+      "name": "Péndulo hipnótico",
+      "originalName": "Hypnotic Pendulum",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR32-Dv48xjUy.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Aumenta la regeneración de Llave de plata del portador en un 4 / 6 / 8 / 10%. Al comienzo de la primera batalla, inflige 1 acumulación de Debilidad y Vulnerable a todos los enemigos. Si está equipado en Clementine, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Enterrado en la memoria\".",
+      "cardImages": []
+    },
+    {
+      "id": 129,
+      "name": "Cuento de hadas manchado de barro",
+      "originalName": "Muddied Fairy Tale",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR49-tJ1CXOCN.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Carga del horno: el portador gana Aliemus igual al 4 / 6 / 8 / 10% del Aliemus base. Si Saya lo equipa, la afinidad obtenida de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Renacimiento invertido\".",
+      "cardImages": []
+    },
+    {
+      "id": 130,
+      "name": "La brújula errante",
+      "originalName": "The Errant Compass",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR50-Cu18QQOs.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Efecto de Poder reducido del portador +9 / 11 / 13 / 15%. Carga de oleaje furioso: El Daño crítico temporal aumenta en una cantidad igual al 9 / 11 / 13 / 15% del Daño crítico base del portador. Si está equipado en Pontos, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Ebwynnos por siempre\".",
+      "cardImages": []
+    },
+    {
+      "id": 131,
+      "name": "Hueso del hambre imperecedera",
+      "originalName": "Undying Hungerbone",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR47-B-iCMmEk.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Daño crítico del \"Golpe\" del portador +20 / 30 / 40 / 50%. Si está equipado en Lotan: Cetarchon, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante el \"Juego de Leviatán\".",
+      "cardImages": []
+    },
+    {
+      "id": 132,
+      "name": "Verdad serena",
+      "originalName": "Serene Truth",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/serene-truth-Bp0r5Z5w.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que el portador juega una Carta de Comando que inflige Debilidad, su siguiente Carta de Comando obtendrá Escudo base +22 / 28 / 34 / 40%. Si está equipado en Caraboo, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Luna nueva y nieve profunda\".",
+      "cardImages": []
+    },
+    {
+      "id": 133,
+      "name": "Bajo la sombra del pasado",
+      "originalName": "Shadowed by the Past",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR51-BVOr4DxT.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: La \"Exaltación\" del portador genera +9 / 11 / 13 / 15% de Escudo base y Poder fijo. Si está equipado en Ogier: Oathbound, la afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Si la gloria se desvanece\".",
+      "cardImages": []
+    },
+    {
+      "id": 134,
+      "name": "Ella y su hueco en el árbol",
+      "originalName": "She and Her Tree Hole",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR52-I6GEoXqk.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Efectos de Corrosión fija del portador +15 / 20 / 25 / 30%, y Recuperación de PS fija de Exaltación +9 / 11 / 13 / 15%. Si Vivian lo equipa, la afinidad obtenida a partir de investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"Y luego no hubo ninguno\".",
+      "cardImages": []
+    },
+    {
+      "id": 135,
+      "name": "Un sueño inmortal",
+      "originalName": "A Deathless Dream",
+      "tier": "SR",
+      "type": "SR",
+      "image": "assets/builder-wheels/Weapon_Full_SR38-DrSmc8uA.webp",
+      "stat": "",
+      "range": "",
+      "description": "El efecto de Tentáculos de comando aumenta en un 9 / 11 / 13 / 15%. El multiplicador de daño de los ataques automáticos de Tentáculos aumenta en un 13 / 17 / 21 / 25%. Si el portador es \"Tulu: Godking\", su afinidad obtenida tras investigaciones exitosas aumenta en un 10 / 15 / 20 / 25%. Esta bonificación de afinidad se duplica durante \"A la otra orilla\".",
+      "cardImages": []
+    },
+    {
+      "id": 136,
+      "name": "Gula",
+      "originalName": "Gluttony",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P01-DiGM9Hto.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de una batalla normal, puedes optar por renunciar a una Oración y aumentar el PS máximo en un 11 / 14 / 17 / 20%. Tiene efecto hasta 2 veces. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Origen en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 137,
+      "name": "Frenesí",
+      "originalName": "Frenzy",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P02-CkXLtPA9.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: El número de espacios para reliquias pasa a ser 3, siendo uno de ellos un espacio para reliquias malditas. Comprar una Reliquia maldita otorga 9 / 11 / 13 / 15 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Supremacía en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 138,
+      "name": "Favor",
+      "originalName": null,
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P03-BH18qH5r.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que comienza cada etapa, todos los Despertadores ganan 11 / 14 / 17 / 20 de Aliemus. Al comienzo de una batalla contra jefes, roba 2 cartas. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Potencial en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 139,
+      "name": "Emerger",
+      "originalName": "Emerge",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P04-J0eEUE5B.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Intentos de actualización de la tienda D-Mark +1, costo de actualización reducido por 2 / 3 / 4 / 5 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Dominio en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 140,
+      "name": "Delirio",
+      "originalName": "Delirium",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P05-AJazX4DS.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Reducir el costo de las Cartas de Despertar en la Tienda D-Mark de 9 / 11 / 13 / 15 de Sigilos Negros. La Carta de Despertar del portador gana Innato. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Ejecución en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 141,
+      "name": "Susurro",
+      "originalName": "Whisper",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P06-CpiXsyxe.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que termina cada batalla, el Despertador con el Aliemus más bajo gana 35 / 40 / 45 / 50 de Aliemus. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Corrosión en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 142,
+      "name": "Esperanza",
+      "originalName": "Hope",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P07-CcdhTH2C.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Recupera el 2 / 3 / 4 / 5% de PS perdido después de recorrer una nueva casilla. Después de usar una Gnosis de Emergencia, aumenta la Probabilidad crítica y el Daño crítico de todos los Despertadores en un 100%. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Discernimiento en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 143,
+      "name": "Epifanía",
+      "originalName": "Epiphany",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P08-BTkeuu3F.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que comience cada etapa, obtiene 400 / 600 / 800 / 1000 de Llave de plata. Al comienzo de una batalla contra jefes, gana 2 de Aritmética. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Decadencia en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 144,
+      "name": "Castigo",
+      "originalName": "Punishment",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P09-C2PM0cUs.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que comience la Batalla contra el jefe, consume hasta 50 de Sigilos Negros, y cada punto de Sigilo Negro consumido otorga 2 / 3 / 4 / 5% de Resistencia a la muerte. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Sacrificio de Sangre en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 145,
+      "name": "Bendición",
+      "originalName": "Blessing",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P10-Cq13IQhL.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que termina una batalla normal, la cantidad de Oraciones disponibles se convierte en 4. Las Oraciones en las cartas del portador tienen un 15 / 20 / 25 / 30% de probabilidad de actualizarse a Avanzado. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Argenta en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 146,
+      "name": "Vitalidad",
+      "originalName": "Vitality",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P11-D0_l0QbE.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Las áreas de descanso brindan una opción adicional: Destruir hasta 3 Cartas de Síntomas, obtener 11 / 14 / 17 / 20 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Desbordamiento en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 147,
+      "name": "Exilio",
+      "originalName": "Exile",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P12-DvZKC4W4.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Las Cartas de Síntomas se pueden vender por 13 / 17 / 21 / 25 de Sigilos Negros. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Confluencia en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 148,
+      "name": "Succión",
+      "originalName": "Suction",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P13-jBM-uhDI.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Incrementa la recuperación de PS en Áreas de descanso en un 22 / 28 / 34 / 40%. Después de elegir recuperar PS, agrega 2 cartas derivadas: Perspicacia al mazo. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto Entrelazar en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 149,
+      "name": "Envejecimiento",
+      "originalName": "Aged",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P14-t9U1LhPl.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que termine cada batalla, gana 400 / 600 / 800 / 1000 de Llave de plata. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el número del conjunto Ultra en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 150,
+      "name": "Perspicacia",
+      "originalName": "Insight",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P16-DZbBG72k.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Visión +1 durante la exploración, gana 15 / 20 / 25 / 30 de Sigilos Negros después de que el mapa se revele por completo. Al inicio de las batallas contra jefes, inflige Debilidad y Vulnerable a todos los enemigos durante 1 turno. En el Reinado astral, el efecto cambia a \"Aumenta la probabilidad de que aparezca la Reliquia de Imagen Dimensional del portador en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Aequor en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 151,
+      "name": "Codicia",
+      "originalName": "Greed",
+      "tier": "R",
+      "type": "R",
+      "image": "assets/builder-wheels/Weapon_Full_P15-BtXN80ul.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Después de que comience cada etapa, gana 15 / 20 / 25 / 30 de Sigilos Negros. Capacidad de reliquias +2. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Caro en 1.",
+      "cardImages": []
+    },
+    {
+      "id": 152,
+      "name": "Flores no enviadas",
+      "originalName": "Unsent Flowers",
+      "tier": "Especial",
+      "type": "Especial",
+      "image": "assets/builder-wheels/Weapon_Full_N01-Y1zob9dy.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Si el portador es \"Ramona\", la afinidad obtenida de investigaciones exitosas +50%.",
+      "cardImages": []
+    },
+    {
+      "id": 153,
+      "name": "Rosas en el barro",
+      "originalName": "Roses in Mud",
+      "tier": "Especial",
+      "type": "Especial",
+      "image": "assets/builder-wheels/Weapon_Full_N02-7ofyvoyu.webp",
+      "stat": "",
+      "range": "",
+      "description": "Efecto único de equipo: Si el portador es \"Ramona: Timeworn\", la afinidad obtenida por otros Despertadores de investigaciones exitosas +50%, pero el portador no gana ninguna afinidad.",
+      "cardImages": []
     }
   ]
 }

@@ -1,8 +1,8 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./wheel-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-wheels.json?v=11", scriptUrl);
+  const dataUrl = new URL("./data/manual-wheels.json?v=12", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  const tierOrder = { SS: 0, S: 1, A: 2, B: 3, C: 4, D: 5, E: 6 };
+  const tierOrder = { SSR: 0, SR: 1, R: 2, Especial: 3 };
 
   window.initWheelGallery = async root => {
     if (!root || root.dataset.galleryReady === "true" || root.dataset.galleryLoading === "true") return;
@@ -12,9 +12,9 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       const wheels = data.wheels || [];
-      root.innerHTML = '<p class="wheel-gallery__intro">Explora las ruedas del manual. Selecciona una para consultar su tier, descripción y el despertado correspondiente.</p>' +
+      root.innerHTML = '<p class="wheel-gallery__intro">Explora las ruedas disponibles en el Constructor de equipos del Manual del Guardián II. Selecciona una para consultar su clasificación, efecto y, cuando esté disponible, su atributo principal.</p>' +
         '<div class="wheel-gallery__toolbar"><label class="wheel-gallery__control">Buscar rueda<input type="search" data-wheel-search placeholder="Escribe un nombre…" autocomplete="off"></label>' +
-        '<label class="wheel-gallery__control">Tier<select data-wheel-tier><option value="">Todos los tiers</option></select></label></div>' +
+        '<label class="wheel-gallery__control">Clasificación<select data-wheel-tier><option value="">Todas</option></select></label></div>' +
         '<p class="wheel-gallery__count" data-wheel-count role="status"></p><div class="wheel-gallery__grid" data-wheel-grid></div>' +
         '<p class="wheel-gallery__no-results" data-wheel-empty hidden>No hay ruedas con esos filtros.</p>' +
         '<dialog class="wheel-gallery__dialog" aria-labelledby="wheel-dialog-title" aria-describedby="wheel-dialog-description"><div class="wheel-gallery__dialog-head"><button class="wheel-gallery__close" type="button" data-wheel-close aria-label="Cerrar ventana">×</button></div>' +
@@ -25,7 +25,7 @@
       [...new Set(wheels.map(wheel => wheel.tier))].sort((a, b) => (tierOrder[a] ?? 99) - (tierOrder[b] ?? 99)).forEach(tier => {
         const option = document.createElement("option");
         option.value = tier;
-        option.textContent = "Tier " + tier;
+        option.textContent = tier;
         tierFilter.append(option);
       });
       const grid = root.querySelector("[data-wheel-grid]");
@@ -43,8 +43,8 @@
         button.className = "wheel-gallery__card";
         button.dataset.wheelIndex = String(index);
         button.setAttribute("aria-haspopup", "dialog");
-        button.setAttribute("aria-label", "Ver " + wheel.name + ", tier " + wheel.tier);
-        button.dataset.search = normalize([wheel.name, wheel.type, wheel.tier, wheel.description].join(" "));
+        button.setAttribute("aria-label", "Ver " + wheel.name + ", clasificación " + wheel.tier);
+        button.dataset.search = normalize([wheel.name, wheel.originalName, wheel.type, wheel.tier, wheel.stat, wheel.range, wheel.description].join(" "));
         button.dataset.tier = wheel.tier;
         const art = document.createElement("span");
         art.className = "wheel-gallery__art";
@@ -67,7 +67,7 @@
         const meta = document.createElement("span");
         meta.className = "wheel-gallery__meta";
         const type = document.createElement("span");
-        type.textContent = wheel.type;
+        type.textContent = wheel.stat ? wheel.stat + (wheel.range ? " · " + wheel.range : "") : (wheel.originalName || "Rueda del Constructor");
         const badge = document.createElement("span");
         badge.className = "wheel-gallery__tier";
         badge.textContent = wheel.tier;
@@ -87,8 +87,8 @@
       }
       function openWheel(wheel) {
         root.querySelector("[data-wheel-dialog-title]").textContent = wheel.name;
-        root.querySelector("[data-wheel-dialog-tier]").textContent = "Tier " + wheel.tier;
-        root.querySelector("[data-wheel-dialog-type]").textContent = wheel.type;
+        root.querySelector("[data-wheel-dialog-tier]").textContent = wheel.tier;
+        root.querySelector("[data-wheel-dialog-type]").textContent = wheel.stat ? wheel.stat + (wheel.range ? " · " + wheel.range : "") : (wheel.originalName || "Rueda del Constructor");
         root.querySelector("[data-wheel-dialog-description]").textContent = wheel.description;
         const cardImages = Array.isArray(wheel.cardImages) ? wheel.cardImages : [];
         relatedGrid.replaceChildren(...cardImages.map((src, index) => {
