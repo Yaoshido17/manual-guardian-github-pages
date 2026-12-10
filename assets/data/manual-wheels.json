@@ -622,7 +622,7 @@
       "image": "assets/builder-wheels/Weapon_Full_B15-Dq5hJloy.webp",
       "stat": "Sigilo Negro",
       "range": "10.8%–21.6%",
-      "description": "Efecto único de equipo: Límite de Aritmética +1. Los efectos del mismo tipo no se pueden acumular.\nPor cada 10 de Aliemus base que tiene el portador, inflige +2 / 3 / 4 / 5% acumulaciones de Corrosión y causa +[Float:StateArg2]% Fusión de embriones.",
+      "description": "Efecto único de equipo: Límite de Aritmética +1. Los efectos del mismo tipo no se pueden acumular.\nPor cada 10 puntos de Aliemus base que tenga el portador, aplica un 2%/3%/4%/5% adicional de acumulaciones de Corrosión y provoca un 0,9%/1,1%/1,3%/1,5% adicional de Fusión de embriones.",
       "cardImages": [],
       "realm": "Caro"
     },

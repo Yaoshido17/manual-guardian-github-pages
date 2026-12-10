@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./wheel-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-wheels.json?v=13", scriptUrl);
+  const dataUrl = new URL("./data/manual-wheels.json?v=14", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const tierOrder = { SSR: 0, SR: 1, R: 2, N: 3, Especial: 3 };
   const realmOrder = { Caos: 0, Aequor: 1, Caro: 2, Ultra: 3, "": 4 };
