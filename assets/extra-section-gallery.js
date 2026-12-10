@@ -1,49 +1,6 @@
 (() => {
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[.:]/g, "").replace(/\s+/g, " ").trim();
 
-  function initializeBeginnerTeams(entry, body, children) {
-    const firstImage = children.findIndex(node => node.querySelector("img.manual-image"));
-    if (firstImage < 0) return false;
-
-    const gallery = document.createElement("div");
-    gallery.className = "beginner-teams-gallery";
-    const introNodes = children.slice(0, firstImage);
-    if (introNodes.length) {
-      const intro = document.createElement("div");
-      intro.className = "beginner-teams-intro";
-      introNodes.forEach(node => intro.append(node));
-      gallery.append(intro);
-    }
-
-    const heading = document.createElement("div");
-    heading.className = "beginner-teams-heading";
-    heading.innerHTML = `<div><span>Formaciones</span><h3>Equipos para comenzar</h3></div><small>Galería visual</small>`;
-    const cards = document.createElement("div");
-    cards.className = "beginner-teams-grid";
-    let teamNumber = 0;
-    for (const node of children.slice(firstImage)) {
-      const images = [...node.querySelectorAll("img.manual-image")];
-      if (!images.length) {
-        cards.append(node);
-        continue;
-      }
-      teamNumber += 1;
-      const card = document.createElement("article");
-      card.className = `beginner-team-card${images.length > 1 ? " beginner-team-card--group" : " beginner-team-card--single"}`;
-      const cardHeading = document.createElement("div");
-      cardHeading.className = "beginner-team-card__heading";
-      cardHeading.innerHTML = `<span>${String(teamNumber).padStart(2, "0")}</span><strong>Equipo inicial</strong>`;
-      const media = document.createElement("div");
-      media.className = "beginner-team-card__media";
-      images.forEach(image => media.append(image));
-      card.append(cardHeading, media);
-      cards.append(card);
-    }
-    gallery.append(heading, cards);
-    body.replaceChildren(gallery);
-    return true;
-  }
-
   function initializeSilverPrime(body, children) {
     const labels = new Set([
       "metodo de recarga",
@@ -137,11 +94,7 @@
     const body = entry.querySelector(":scope > .entry-body");
     if (!body) return;
     const children = [...body.children].filter(node => !node.matches(".entry-close"));
-    const initialized = entry.dataset.index === "23"
-      ? initializeBeginnerTeams(entry, body, children)
-      : entry.dataset.index === "97"
-        ? initializeSilverPrime(body, children)
-        : false;
+    const initialized = entry.dataset.index === "97" && initializeSilverPrime(body, children);
     if (initialized) entry.dataset.extraGalleryReady = "true";
   };
 })();
