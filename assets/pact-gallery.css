@@ -10,7 +10,9 @@
 .pact-gallery__art{display:grid;place-items:center;aspect-ratio:1;overflow:hidden;border:1px solid rgba(217,184,102,.2);border-radius:6px;background:radial-gradient(circle,#282a32,#101116 72%)}
 .pact-gallery__art img{display:block;width:100%;height:100%;object-fit:contain}
 .pact-gallery__name{display:block;margin:9px 0 5px;color:#f1e8d2;font:600 14px/1.3 var(--serif);overflow-wrap:anywhere}
-.pact-gallery__teaser{display:-webkit-box;overflow:hidden;color:#c5c0ca;font-size:11px;line-height:1.5;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.pact-gallery__teaser{display:flex;align-items:flex-start;gap:6px;overflow:hidden;color:#c5c0ca;font-size:11px;line-height:1.5}
+.pact-gallery__teaser-text{display:-webkit-box;min-width:0;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.pact-gallery__teaser .stat-symbol{width:17px;height:17px;flex-basis:17px;margin-top:1px}
 .pact-gallery__empty,.pact-gallery__error{padding:15px;border:1px solid var(--line);border-radius:7px;background:#191a21;color:#d4d0d9}
 .pact-gallery__dialog{position:fixed;inset:0;width:min(900px,calc(100% - 28px));max-width:none;max-height:min(88vh,790px);margin:auto;padding:0;overflow:auto;border:1px solid #5d523e;border-radius:12px;background:#1b1c23;color:#e9e5eb;box-shadow:0 24px 90px #000b}
 .pact-gallery__dialog::backdrop{background:rgba(7,8,12,.78);backdrop-filter:blur(3px)}
@@ -22,7 +24,8 @@
 .pact-gallery__dialog-copy{align-self:center}
 .pact-gallery__dialog-copy h2{margin:0 0 16px;color:#f4e8ca;font:500 clamp(24px,4vw,34px)/1.15 var(--serif)}
 .pact-gallery__bonus{margin:0 0 13px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.025)}
-.pact-gallery__bonus h3{margin:0 0 7px;color:var(--gold2);font:700 11px/1.4 var(--sans);letter-spacing:.04em}
+.pact-gallery__bonus h3{display:flex;align-items:center;gap:7px;margin:0 0 7px;color:var(--gold2);font:700 11px/1.4 var(--sans);letter-spacing:.04em}
+.pact-gallery__bonus h3 .stat-symbol{width:18px;height:18px;flex-basis:18px}
 .pact-gallery__bonus p{margin:0;color:#dedbe3;font-size:13px;line-height:1.65}
 .pact-gallery__source{display:grid;gap:4px;margin:14px 0 0;color:#c7c2cc;font-size:12px;line-height:1.55}
 .pact-gallery__source strong{color:var(--gold2);font-size:10px;letter-spacing:.08em;text-transform:uppercase}

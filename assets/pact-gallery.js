@@ -18,7 +18,7 @@
         '<dialog class="pact-gallery__dialog" aria-labelledby="pact-dialog-title"><div class="pact-gallery__dialog-head"><button class="pact-gallery__close" type="button" data-pact-close aria-label="Cerrar ventana">×</button></div>' +
         '<div class="pact-gallery__dialog-content"><div class="pact-gallery__dialog-art"><img data-pact-dialog-image alt=""></div>' +
         '<div class="pact-gallery__dialog-copy"><h2 id="pact-dialog-title" data-pact-dialog-title></h2>' +
-        '<section class="pact-gallery__bonus"><h3>Conjunto de 3 piezas</h3><p data-pact-three></p></section>' +
+        '<section class="pact-gallery__bonus"><h3><span data-pact-three-icon></span>Conjunto de 3 piezas</h3><p data-pact-three></p></section>' +
         '<section class="pact-gallery__bonus"><h3>Conjunto de 6 piezas</h3><p data-pact-six></p></section>' +
         '<p class="pact-gallery__source"><strong>Lugar de obtención</strong><span data-pact-source></span></p></div></div></dialog>';
 
@@ -48,7 +48,12 @@
         name.textContent = pact.name;
         const bonus = document.createElement("span");
         bonus.className = "pact-gallery__teaser";
-        bonus.textContent = pact.threePiece;
+        const statSymbol = window.createStatSymbol?.(pact.threePiece);
+        const bonusText = document.createElement("span");
+        bonusText.className = "pact-gallery__teaser-text";
+        bonusText.textContent = pact.threePiece;
+        if (statSymbol) bonus.append(statSymbol);
+        bonus.append(bonusText);
         button.append(art, name, bonus);
         return button;
       });
@@ -58,6 +63,10 @@
         const image = root.querySelector("[data-pact-dialog-image]");
         image.src = pact.image;
         image.alt = "Ilustración de " + pact.name;
+        const threePieceIcon = root.querySelector("[data-pact-three-icon]");
+        threePieceIcon.replaceChildren();
+        const statSymbol = window.createStatSymbol?.(pact.threePiece);
+        if (statSymbol) threePieceIcon.append(statSymbol);
         root.querySelector("[data-pact-three]").textContent = pact.threePiece;
         root.querySelector("[data-pact-six]").textContent = pact.sixPiece;
         root.querySelector("[data-pact-source]").textContent = pact.source;

@@ -125,10 +125,15 @@
         meta.className = "wheel-gallery__meta";
         const statBlock = document.createElement("span");
         statBlock.className = "wheel-gallery__stat-block";
+        const statLine = document.createElement("span");
+        statLine.className = "wheel-gallery__stat-line";
+        const statSymbol = window.createStatSymbol?.(wheel.stat);
+        if (statSymbol) statLine.append(statSymbol);
         const stat = document.createElement("span");
         stat.className = "wheel-gallery__stat";
         stat.textContent = wheel.stat || "Atributo no disponible";
-        statBlock.append(stat);
+        statLine.append(stat);
+        statBlock.append(statLine);
         if (wheel.range || wheel.value) {
           const range = document.createElement("span");
           range.className = "wheel-gallery__range";
@@ -160,7 +165,13 @@
       function openWheel(wheel) {
         root.querySelector("[data-wheel-dialog-title]").textContent = wheel.name;
         root.querySelector("[data-wheel-dialog-tier]").textContent = wheel.tier;
-        root.querySelector("[data-wheel-dialog-type]").textContent = statText(wheel);
+        const dialogType = root.querySelector("[data-wheel-dialog-type]");
+        dialogType.replaceChildren();
+        const statSymbol = window.createStatSymbol?.(wheel.stat);
+        const statLabel = document.createElement("span");
+        statLabel.textContent = statText(wheel);
+        if (statSymbol) dialogType.append(statSymbol);
+        dialogType.append(statLabel);
 
         const { effect, information } = splitWheelDescription(wheel.description);
         uniqueText.textContent = effect;
