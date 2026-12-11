@@ -11,6 +11,17 @@
     { value: "Caro", label: "Caro" },
     { value: "Ultra", label: "Ultra" }
   ];
+  const statLabels = {
+    "aliemus": "Regeneración de Aliemus",
+    "amplificacion de dano": "Amplificación de daño",
+    "dano critico": "Daño crítico",
+    "llave de plata": "Regeneración de Llave de plata",
+    "maestria de reino": "Maestría de Reino",
+    "probabilidad critica": "Probabilidad crítica",
+    "resistencia a la muerte": "Resistencia a la muerte",
+    "sigilo negro": "Sigilo Negro"
+  };
+  const statOrder = ["aliemus", "maestria de reino", "dano critico", "probabilidad critica", "sigilo negro", "amplificacion de dano", "llave de plata", "resistencia a la muerte"];
   const statText = wheel => [wheel.stat || "Atributo principal", wheel.range || wheel.value].filter(Boolean).join(" · ");
 
   function splitWheelDescription(description) {
@@ -40,6 +51,7 @@
       const wheels = data.wheels || [];
       root.innerHTML = '<p class="wheel-gallery__intro">Consulta las ruedas del Constructor de equipos del Manual del Guardián II. Filtra por reino o atributo y abre una tarjeta para ver la información y, cuando exista, el efecto único.</p>' +
         '<div class="wheel-gallery__realms" role="group" aria-label="Filtrar ruedas por reino" data-wheel-realms></div>' +
+        '<div class="wheel-gallery__stats"><span class="wheel-gallery__stats-label">Filtrar por estadística</span><div class="wheel-gallery__stat-filters" role="group" aria-label="Filtrar ruedas por estadística principal" data-wheel-stats></div></div>' +
         '<div class="wheel-gallery__toolbar"><label class="wheel-gallery__control">Buscar rueda<input type="search" data-wheel-search placeholder="Escribe un nombre o atributo…" autocomplete="off"></label>' +
         '<label class="wheel-gallery__control">Rareza<select data-wheel-tier><option value="">Todas</option></select></label></div>' +
         '<p class="wheel-gallery__count" data-wheel-count role="status" aria-live="polite"></p><div class="wheel-gallery__grid" data-wheel-grid></div>' +
@@ -72,6 +84,8 @@
       const related = root.querySelector("[data-wheel-related]");
       const relatedGrid = root.querySelector("[data-wheel-cards]");
       const realmButtons = new Map();
+      const statButtons = new Map();
+      let activeStat = "";
 
       const realmCounts = wheels.reduce((totals, wheel) => {
         const realm = wheel.realm || "";
@@ -92,6 +106,34 @@
         realmContainer.append(button);
       });
 
+      const statCounts = wheels.reduce((totals, wheel) => {
+        const stat = normalize(wheel.stat);
+        if (stat) totals[stat] = (totals[stat] || 0) + 1;
+        return totals;
+      }, {});
+      const statContainer = root.querySelector("[data-wheel-stats]");
+      const availableStats = [...new Set(wheels.map(wheel => normalize(wheel.stat)).filter(Boolean))]
+        .sort((a, b) => (statOrder.indexOf(a) < 0 ? 99 : statOrder.indexOf(a)) - (statOrder.indexOf(b) < 0 ? 99 : statOrder.indexOf(b)) || a.localeCompare(b, "es"));
+      [{ value: "", label: "Todas" }, ...availableStats.map(value => ({ value, label: statLabels[value] || value }))].forEach(filter => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "wheel-gallery__stat-filter";
+        button.dataset.wheelStatFilter = filter.value;
+        button.setAttribute("aria-pressed", filter.value === "" ? "true" : "false");
+        if (filter.value) {
+          const symbol = window.createStatSymbol?.(filter.value);
+          if (symbol) button.append(symbol);
+        }
+        const label = document.createElement("span");
+        label.textContent = filter.label;
+        const countLabel = document.createElement("span");
+        countLabel.className = "wheel-gallery__stat-count";
+        countLabel.textContent = String(filter.value ? statCounts[filter.value] || 0 : wheels.length);
+        button.append(label, countLabel);
+        statButtons.set(filter.value, button);
+        statContainer.append(button);
+      });
+
       const cards = wheels.map((wheel, index) => {
         const button = document.createElement("button");
         button.type = "button";
@@ -99,6 +141,7 @@
         button.dataset.wheelIndex = String(index);
         button.dataset.wheelId = String(wheel.id);
         button.dataset.realm = wheel.realm || "";
+        button.dataset.stat = normalize(wheel.stat);
         button.setAttribute("aria-haspopup", "dialog");
         button.setAttribute("aria-label", "Ver " + wheel.name + ", atributo " + statText(wheel) + ", rareza " + wheel.tier);
         button.dataset.search = normalize([wheel.name, wheel.originalName, wheel.realm, wheel.type, wheel.tier, wheel.stat, wheel.range, wheel.value, wheel.description].join(" "));
@@ -151,7 +194,7 @@
       function update() {
         const query = normalize(search.value.trim());
         const activeRealm = realmContainer.querySelector('[aria-pressed="true"]')?.dataset.wheelRealm || "";
-        const visible = cards.filter(card => (!query || card.dataset.search.includes(query)) && (!tierFilter.value || card.dataset.tier === tierFilter.value) && (!activeRealm || card.dataset.realm === activeRealm));
+        const visible = cards.filter(card => (!query || card.dataset.search.includes(query)) && (!tierFilter.value || card.dataset.tier === tierFilter.value) && (!activeRealm || card.dataset.realm === activeRealm) && (!activeStat || card.dataset.stat === activeStat));
         visible.sort((a, b) => {
           const wheelA = wheels[Number(a.dataset.wheelIndex)];
           const wheelB = wheels[Number(b.dataset.wheelIndex)];
@@ -212,6 +255,12 @@
         const realmButton = event.target.closest("[data-wheel-realm]");
         if (realmButton) {
           realmButtons.forEach(button => button.setAttribute("aria-pressed", button === realmButton ? "true" : "false"));
+          update();
+        }
+        const statButton = event.target.closest("[data-wheel-stat-filter]");
+        if (statButton) {
+          activeStat = statButton.dataset.wheelStatFilter;
+          statButtons.forEach((button, stat) => button.setAttribute("aria-pressed", stat === activeStat ? "true" : "false"));
           update();
         }
       });
