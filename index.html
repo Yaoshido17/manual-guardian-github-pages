@@ -397,6 +397,7 @@ for(const item of characterEntries){
   function stripLegacyTeamImages(nodes){let inTeamSection=false;for(let index=0;index<nodes.length;index++){const node=nodes[index];if(matchesSectionLabel(node,/^equipos?\b/)){inTeamSection=true;continue;}if(inTeamSection&&matchesSectionLabel(node,teamSectionBoundary))inTeamSection=false;if(!inTeamSection)continue;const images=[...(node.matches('img')?[node]:[]),...node.querySelectorAll('img')];if(!images.length)continue;images.forEach(image=>image.remove());if(!normalize(node.textContent.trim())&&!node.querySelector('img')){node.remove();nodes.splice(index,1);index--;}}}
   stripLegacyTeamImages(afterClean);
   for(const el of afterClean){const text=normalize(el.textContent.trim());
+  if(el.classList.contains('builder-team-gallery')){guideMode='armado';guideSections.armado.push(el);continue;}
   if(el.dataset.guideSection==='armado'){guideMode='armado';guideSections.armado.push(el);continue;}
   if(el.dataset.guideSection==='habilidades'){panels.habilidades.append(el);continue;}
   if(el.dataset.guideSection==='ruedas'){guideMode='ruedas';if(el.classList.contains('table-scroll'))guideSections.ruedas.push(el);continue;}
