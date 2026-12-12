@@ -255,6 +255,10 @@
 .builder-team-link:hover{background:rgba(217,184,102,.16)}
 @media(max-width:700px){.builder-team-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.builder-team-image{height:clamp(220px,52vw,340px)}.builder-team-card figcaption{padding:8px}.builder-team-card strong{font-size:10px}}
 @media(max-width:430px){.builder-team-gallery{grid-template-columns:1fr;max-width:300px}.builder-team-image{height:390px}}
+/* Scale the full Sorel card to Pickman reference size. */
+.builder-team-image--sorel{height:clamp(239px,30.09vw,345px)}
+@media(max-width:700px){.builder-team-image--sorel{height:clamp(195px,46.02vw,301px)}}
+@media(max-width:430px){.builder-team-image--sorel{height:345px}}
 </style>
 <style id="responsive-search-layout">
 #biblioteca.contents{display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:stretch;width:100%;max-width:none;min-width:0;box-sizing:border-box}#biblioteca.contents>*{min-width:0;grid-column:1/-1}main.wrap{display:block;width:min(1220px,calc(100% - 40px));margin-inline:auto}.row-title{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,390px);align-items:end;gap:22px}.row-title>div:first-child{min-width:0}.search-area{width:100%;min-width:0}.jump-grid{width:100%;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}#biblioteca.contents>.presentation-entry{display:block;grid-column:1/-1;justify-self:center;width:min(100%,1000px);max-width:1000px;min-width:0;box-sizing:border-box;margin:8px auto!important}#biblioteca.contents>.presentation-divider{grid-column:1/-1;justify-self:center;width:min(100%,1000px);margin:28px auto 24px!important}.presentation-entry .entry-body{width:100%;min-width:0;box-sizing:border-box;overflow-wrap:anywhere}.presentation-entry img{max-width:100%;height:auto}@media(max-width:760px){.row-title{grid-template-columns:minmax(0,1fr);gap:14px}.search-area{max-width:none}.jump-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}#biblioteca.contents>.presentation-entry,#biblioteca.contents>.presentation-divider{width:100%}}
