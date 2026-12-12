@@ -285,18 +285,18 @@
 <div class="manual" hidden><section class="entry entry-static" data-category="personajes" data-index="28" data-search="" data-realm="todos"><div class="entry-heading"><span class="entry-num">28</span><span class="entry-title">Guía de personajes · introducción</span></div><button class="entry-favorite" type="button" data-favorite-index="28" aria-label="Guardar sección en favoritos" title="Guardar en favoritos">&#9825;</button><div class="entry-body"><p><em>En esta sección te iluminaremos con conocimiento sobre tus personajes favoritos y aquellos que quieras utilizar, para que tengas una idea más clara y realista de cuál es su papel dentro del equipo, cómo armarlos correctamente y en qué equipos puedes aprovecharlos mejor.</em></p><figure class="image-frame"><img class="manual-image" src="assets/image587.webp" alt="Ilustración del manual de Morimens" loading="lazy" decoding="async"></figure><p class="character-intro-note">Aquí encontrarás todas las guías de los personajes. Siempre se mantendrán actualizadas de acuerdo con el nuevo contenido y las mejoras o debilitamientos que reciban los personajes. Ten en cuenta que, cuando se lance un nuevo personaje, tardaremos al menos 1 o 2 semanas en actualizar las guías y determinar dónde encaja dentro del contenido con su respectiva información.</p></div></section>
 <section class="manual-category" id="cat-codigos" data-category="codigos">
 <div class="category-heading"><span class="eyebrow">Códigos de regalo</span><span class="rule"></span></div>
-<div class="entry entry-static" data-category="codigos" data-index="123" data-search="Códigos de regalo HVGX-HLDX-QKKN QKBQ-SSDG-JZYU Catsgift Dc5000 Silverkey YouSavedMorimens VDUY-VPYD-DQBP KMAT-DDSC-WRFQ DC70000 NTLC-PULA-KVSW RYXC-SHMH-YNXV SYSV-GNQY-XDZL códigos temporales expiración">
+<div class="entry entry-static" data-category="codigos" data-index="123" data-search="Códigos de regalo HVGX-HLDX-QKKN QKBQ-SSDG-JZYU Catsgift Dc5000 Silverkey YouSavedMorimens KMAT-DDSC-WRFQ DC70000 NTLC-PULA-KVSW RYXC-SHMH-YNXV SYSV-GNQY-XDZL YDAV-EPCD-PCV códigos temporales expiración">
 <div class="entry-heading"><span class="entry-title">Códigos activos</span></div>
 <div class="entry-body">
 <section class="gift-codes-expiring" aria-labelledby="gift-codes-expiring-title">
 <h3 id="gift-codes-expiring-title">Códigos con expiración</h3>
 <div class="gift-codes-grid">
-<article class="gift-code-card gift-code-card--expiring"><code>VDUY-VPYD-DQBP</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-11T11:37:55-05:00">Calculando…</span></article>
 <article class="gift-code-card gift-code-card--expiring"><code>KMAT-DDSC-WRFQ</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-14T16:37:55-05:00">Calculando…</span></article>
 <article class="gift-code-card gift-code-card--expiring"><code>DC70000</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-14T16:37:55-05:00">Calculando…</span></article>
 <article class="gift-code-card gift-code-card--expiring"><code>NTLC-PULA-KVSW</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-20T16:37:55-05:00">Calculando…</span></article>
 <article class="gift-code-card gift-code-card--expiring"><code>RYXC-SHMH-YNXV</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-20T16:37:55-05:00">Calculando…</span></article>
 <article class="gift-code-card gift-code-card--expiring"><code>SYSV-GNQY-XDZL</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-23T10:59:00-05:00">Calculando…</span></article>
+<article class="gift-code-card gift-code-card--expiring"><code>YDAV-EPCD-PCV</code><span class="gift-code-validity gift-code-countdown" data-code-countdown data-expires-at="2026-12-25T10:59:00-05:00">Calculando…</span></article>
 </div>
 </section>
 <section class="gift-codes-permanent" aria-labelledby="gift-codes-permanent-title">
@@ -758,6 +758,7 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
     <div class="tierlist-update-notice__updates" aria-label="Cambios recientes">
       <div class="tierlist-update-notice__update"><span class="tierlist-update-notice__number" aria-hidden="true">01</span><div><strong>Tier Lists</strong><p>Todas se encuentran ahora en el Manual del Guardián 2.</p></div></div>
       <div class="tierlist-update-notice__update"><span class="tierlist-update-notice__number" aria-hidden="true">02</span><div><strong>Códigos actuales</strong><p>Añadimos un apartado propio con los códigos vigentes de Morimens.</p></div></div>
+      <div class="tierlist-update-notice__update" data-new-code-update hidden><span class="tierlist-update-notice__number" aria-hidden="true">03</span><div><strong>Nuevo código de regalo</strong><p>Ya está en el apartado Códigos de regalo. Estará disponible hasta el 25 de diciembre de 2026 a las 10:59 a. m., hora de Bogotá.</p></div></div>
     </div>
     <div class="tierlist-update-notice__actions">
       <a class="tierlist-update-notice__link" href="https://yaoshido17.github.io/manual-guardian-2/" target="_blank" rel="noopener noreferrer">Abrir Manual del Guardián 2 <span aria-hidden="true">↗</span></a>
@@ -770,9 +771,19 @@ syncFavorites();update();const installButton=document.querySelector("#install-ap
   const notice=document.getElementById('tierlist-update-notice');
   if(!notice||document.body.classList.contains('category-page'))return;
   const key='manual-guardian-update-notice-day';
+  const codeNoticeKey='manual-guardian-new-code-YDAV-EPCD-PCV';
   const now=new Date();
   const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
-  try{if(localStorage.getItem(key)===today)return;localStorage.setItem(key,today);}catch{try{if(sessionStorage.getItem(key)===today)return;sessionStorage.setItem(key,today);}catch{}}
+  let storage;
+  try{storage=window.localStorage;storage.getItem(key);}catch{try{storage=window.sessionStorage;storage.getItem(key);}catch{storage=null;}}
+  let seenToday=false,seenCodeNotice=false;
+  try{seenToday=storage?.getItem(key)===today;seenCodeNotice=storage?.getItem(codeNoticeKey)==='shown';}catch{}
+  const newCodeUpdate=notice.querySelector('[data-new-code-update]');
+  const noticeCopy=notice.querySelector('#tierlist-update-copy');
+  if(seenCodeNotice){newCodeUpdate?.remove();if(noticeCopy)noticeCopy.textContent='Dos cambios recientes para encontrar más rápido tus recursos.';}
+  else{if(newCodeUpdate)newCodeUpdate.hidden=false;if(noticeCopy)noticeCopy.textContent='Hay un código nuevo de regalo y cambios recientes en el Manual del Guardián.';}
+  if(seenToday&&seenCodeNotice)return;
+  try{storage?.setItem(key,today);if(!seenCodeNotice)storage?.setItem(codeNoticeKey,'shown');}catch{}
   notice.querySelector('[data-tierlist-notice-close]').addEventListener('click',()=>notice.close());
   notice.addEventListener('click',event=>{if(event.target===notice)notice.close();});
   notice.querySelector('.tierlist-update-notice__link').addEventListener('click',()=>notice.close());
