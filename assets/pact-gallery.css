@@ -28,6 +28,7 @@
 .pact-gallery__bonus h3 [data-pact-three-icon]{display:inline-flex;align-items:center}
 .pact-gallery__bonus h3 .stat-symbol{width:18px;height:18px;flex-basis:18px}
 .pact-gallery__bonus p{margin:0;color:#dedbe3;font-size:13px;line-height:1.65}
+.pact-gallery__note{margin:0 0 12px;padding:10px 12px;border-left:2px solid var(--gold);background:rgba(185,154,89,.06);color:#cbc7d0;font-size:12px;line-height:1.55}
 .pact-gallery__source{display:grid;gap:4px;margin:14px 0 0;color:#c7c2cc;font-size:12px;line-height:1.55}
 .pact-gallery__source strong{color:var(--gold2);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:600px){.pact-gallery__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pact-gallery__card{padding:7px}.pact-gallery__dialog-content{grid-template-columns:1fr;gap:13px;padding:0 14px 18px}.pact-gallery__dialog-art{width:min(100%,220px);min-height:0;margin:auto}.pact-gallery__dialog-copy h2{font-size:26px}}

@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./pact-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-pacts.json?v=1", scriptUrl);
+  const dataUrl = new URL("./data/manual-pacts.json?v=2", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
   window.initPactGallery = async root => {
@@ -20,6 +20,7 @@
         '<div class="pact-gallery__dialog-copy"><h2 id="pact-dialog-title" data-pact-dialog-title></h2>' +
         '<section class="pact-gallery__bonus"><h3><span data-pact-three-icon></span>Conjunto de 3 piezas</h3><p data-pact-three></p></section>' +
         '<section class="pact-gallery__bonus"><h3>Conjunto de 6 piezas</h3><p data-pact-six></p></section>' +
+        '<p class="pact-gallery__note" data-pact-note hidden></p>' +
         '<p class="pact-gallery__source"><strong>Lugar de obtención</strong><span data-pact-source></span></p></div></div></dialog>';
 
       const grid = root.querySelector("[data-pact-grid]");
@@ -32,7 +33,7 @@
         button.type = "button";
         button.className = "pact-gallery__card";
         button.dataset.pactIndex = String(index);
-        button.dataset.search = normalize([pact.name, pact.threePiece, pact.sixPiece, pact.source].join(" "));
+        button.dataset.search = normalize([pact.name, pact.threePiece, pact.sixPiece, pact.note, pact.source].join(" "));
         button.setAttribute("aria-haspopup", "dialog");
         button.setAttribute("aria-label", "Ver pacto: " + pact.name);
         const art = document.createElement("span");
@@ -69,6 +70,9 @@
         if (statSymbol) threePieceIcon.append(statSymbol);
         root.querySelector("[data-pact-three]").textContent = pact.threePiece;
         root.querySelector("[data-pact-six]").textContent = pact.sixPiece;
+        const note = root.querySelector("[data-pact-note]");
+        note.textContent = pact.note || "";
+        note.hidden = !pact.note;
         root.querySelector("[data-pact-source]").textContent = pact.source;
         if (typeof dialog.showModal === "function") dialog.showModal();
         else dialog.setAttribute("open", "");
