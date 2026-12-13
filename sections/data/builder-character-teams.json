@@ -9,15 +9,15 @@
         "members": [
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Pontos",
@@ -32,19 +32,19 @@
         "members": [
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -55,19 +55,19 @@
         "members": [
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Salvador",
-            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+            "image": "assets/characters/salvador/builder/teams/exports/salvador-ByHW39Bv.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       }
@@ -84,19 +84,19 @@
         "members": [
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -107,19 +107,19 @@
         "members": [
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Leigh",
-            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+            "image": "assets/characters/leigh/builder/teams/exports/leigh-B3YHqznV.webp"
           }
         ]
       },
@@ -130,19 +130,19 @@
         "members": [
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           }
         ]
       }
@@ -159,11 +159,11 @@
         "members": [
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Pontos",
@@ -171,7 +171,7 @@
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           }
         ]
       },
@@ -182,19 +182,19 @@
         "members": [
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           }
         ]
       },
@@ -205,19 +205,19 @@
         "members": [
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -234,19 +234,19 @@
         "members": [
           {
             "name": "Pandia",
-            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+            "image": "assets/characters/pandia/builder/teams/exports/pandia-ElD809gr.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -257,19 +257,19 @@
         "members": [
           {
             "name": "Pandia",
-            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+            "image": "assets/characters/pandia/builder/teams/exports/pandia-ElD809gr.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           }
         ]
       },
@@ -280,19 +280,19 @@
         "members": [
           {
             "name": "Pandia",
-            "image": "assets/builder-teams/pandia-ElD809gr.webp"
+            "image": "assets/characters/pandia/builder/teams/exports/pandia-ElD809gr.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           }
         ]
       }
@@ -309,19 +309,19 @@
         "members": [
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           }
         ]
       },
@@ -332,19 +332,19 @@
         "members": [
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           }
         ]
       },
@@ -355,19 +355,19 @@
         "members": [
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           }
         ]
       }
@@ -384,19 +384,19 @@
         "members": [
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       },
@@ -407,19 +407,19 @@
         "members": [
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       },
@@ -430,19 +430,19 @@
         "members": [
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           }
         ]
       }
@@ -459,19 +459,19 @@
         "members": [
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           }
         ]
       },
@@ -482,19 +482,19 @@
         "members": [
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           }
         ]
       },
@@ -505,19 +505,19 @@
         "members": [
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Casiah",
-            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+            "image": "assets/characters/casiah/builder/teams/exports/casiah-CvgAMpSn.webp"
           },
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           }
         ]
       }
@@ -534,19 +534,19 @@
         "members": [
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Doll",
-            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+            "image": "assets/characters/doll/builder/teams/exports/doll-Cbkwg17c.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           }
         ]
       },
@@ -557,19 +557,19 @@
         "members": [
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           }
         ]
       },
@@ -580,19 +580,19 @@
         "members": [
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           }
         ]
       }
@@ -609,19 +609,19 @@
         "members": [
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           }
         ]
       },
@@ -632,19 +632,19 @@
         "members": [
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           }
         ]
       },
@@ -655,19 +655,19 @@
         "members": [
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           }
         ]
       }
@@ -684,19 +684,19 @@
         "members": [
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           }
         ]
       },
@@ -707,19 +707,19 @@
         "members": [
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           }
         ]
       },
@@ -730,19 +730,19 @@
         "members": [
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       }
@@ -759,19 +759,19 @@
         "members": [
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           }
         ]
       },
@@ -782,19 +782,19 @@
         "members": [
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           }
         ]
       },
@@ -805,19 +805,19 @@
         "members": [
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       }
@@ -834,19 +834,19 @@
         "members": [
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Karen",
-            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+            "image": "assets/characters/karen/builder/teams/exports/karen-t3tC2bDd.webp"
           },
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           }
         ]
       },
@@ -857,19 +857,19 @@
         "members": [
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           }
         ]
       },
@@ -880,11 +880,11 @@
         "members": [
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Pontos",
@@ -892,7 +892,7 @@
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       }
@@ -909,19 +909,19 @@
         "members": [
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -932,19 +932,19 @@
         "members": [
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       },
@@ -955,19 +955,19 @@
         "members": [
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           }
         ]
       }
@@ -984,19 +984,19 @@
         "members": [
           {
             "name": "Lotan",
-            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+            "image": "assets/characters/lotan/builder/teams/exports/lotan-C_rxLFZu.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -1007,19 +1007,19 @@
         "members": [
           {
             "name": "Lotan",
-            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+            "image": "assets/characters/lotan/builder/teams/exports/lotan-C_rxLFZu.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           }
         ]
       },
@@ -1030,19 +1030,19 @@
         "members": [
           {
             "name": "Lotan",
-            "image": "assets/builder-teams/lotan-C_rxLFZu.webp"
+            "image": "assets/characters/lotan/builder/teams/exports/lotan-C_rxLFZu.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           }
         ]
       }
@@ -1059,19 +1059,19 @@
         "members": [
           {
             "name": "Doll",
-            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+            "image": "assets/characters/doll/builder/teams/exports/doll-Cbkwg17c.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           }
         ]
       },
@@ -1082,19 +1082,19 @@
         "members": [
           {
             "name": "Doll",
-            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+            "image": "assets/characters/doll/builder/teams/exports/doll-Cbkwg17c.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           }
         ]
       },
@@ -1105,19 +1105,19 @@
         "members": [
           {
             "name": "Doll",
-            "image": "assets/builder-teams/doll-Cbkwg17c.webp"
+            "image": "assets/characters/doll/builder/teams/exports/doll-Cbkwg17c.webp"
           },
           {
             "name": "24",
-            "image": "assets/builder-teams/mason-B493CKVE.webp"
+            "image": "assets/characters/mason/builder/teams/exports/mason-B493CKVE.webp"
           },
           {
             "name": "Ogier",
-            "image": "assets/builder-teams/ogier-B_2KYdJu.webp"
+            "image": "assets/characters/ogier/builder/teams/exports/ogier-B_2KYdJu.webp"
           },
           {
             "name": "Ramona: Timeworn",
-            "image": "assets/builder-teams/ramona-timeworn-BLVlCwLK.webp"
+            "image": "assets/characters/ramona-bucle/builder/teams/exports/ramona-timeworn-BLVlCwLK.webp"
           }
         ]
       }
@@ -1134,19 +1134,19 @@
         "members": [
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       },
@@ -1157,19 +1157,19 @@
         "members": [
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           },
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           }
         ]
       },
@@ -1180,19 +1180,19 @@
         "members": [
           {
             "name": "Nautila",
-            "image": "assets/builder-teams/nautila-CEMJsNdW.webp"
+            "image": "assets/characters/nautila/builder/teams/exports/nautila-CEMJsNdW.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -1209,19 +1209,19 @@
         "members": [
           {
             "name": "Karen",
-            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+            "image": "assets/characters/karen/builder/teams/exports/karen-t3tC2bDd.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           }
         ]
       },
@@ -1232,19 +1232,19 @@
         "members": [
           {
             "name": "Karen",
-            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+            "image": "assets/characters/karen/builder/teams/exports/karen-t3tC2bDd.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           }
         ]
       },
@@ -1255,19 +1255,19 @@
         "members": [
           {
             "name": "Karen",
-            "image": "assets/builder-teams/karen-t3tC2bDd.webp"
+            "image": "assets/characters/karen/builder/teams/exports/karen-t3tC2bDd.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       }
@@ -1284,19 +1284,19 @@
         "members": [
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           }
         ]
       },
@@ -1307,19 +1307,19 @@
         "members": [
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           },
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           }
         ]
       },
@@ -1330,19 +1330,19 @@
         "members": [
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           }
         ]
       }
@@ -1359,19 +1359,19 @@
         "members": [
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -1382,19 +1382,19 @@
         "members": [
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Leigh",
-            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+            "image": "assets/characters/leigh/builder/teams/exports/leigh-B3YHqznV.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           }
         ]
       },
@@ -1405,19 +1405,19 @@
         "members": [
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -1434,19 +1434,19 @@
         "members": [
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           }
         ]
       },
@@ -1457,19 +1457,19 @@
         "members": [
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -1480,19 +1480,19 @@
         "members": [
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           }
         ]
       }
@@ -1509,19 +1509,19 @@
         "members": [
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       },
@@ -1532,19 +1532,19 @@
         "members": [
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ogier: Oathbound",
-            "image": "assets/builder-teams/ogier-oathbound-BrEcJiBs.webp"
+            "image": "assets/characters/ogier-oathbound/builder/teams/exports/ogier-oathbound-BrEcJiBs.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -1555,19 +1555,19 @@
         "members": [
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Uvhash",
-            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+            "image": "assets/characters/uvhash/builder/teams/exports/uvhash-BSuJ_Gce.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       }
@@ -1584,19 +1584,19 @@
         "members": [
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           }
         ]
       },
@@ -1607,19 +1607,19 @@
         "members": [
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           }
         ]
       },
@@ -1630,19 +1630,19 @@
         "members": [
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           }
         ]
       }
@@ -1659,15 +1659,15 @@
         "members": [
           {
             "name": "Faros",
-            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+            "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Celeste",
@@ -1682,19 +1682,19 @@
         "members": [
           {
             "name": "Faros",
-            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+            "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       },
@@ -1705,15 +1705,15 @@
         "members": [
           {
             "name": "Faros",
-            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+            "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Aurita",
@@ -1734,19 +1734,19 @@
         "members": [
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -1757,7 +1757,7 @@
         "members": [
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Aurita",
@@ -1765,11 +1765,11 @@
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           }
         ]
       },
@@ -1780,7 +1780,7 @@
         "members": [
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Pontos",
@@ -1788,7 +1788,7 @@
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Celeste",
@@ -1809,11 +1809,11 @@
         "members": [
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Pontos",
@@ -1821,7 +1821,7 @@
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       },
@@ -1832,19 +1832,19 @@
         "members": [
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -1855,19 +1855,19 @@
         "members": [
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           }
         ]
       }
@@ -1884,19 +1884,19 @@
         "members": [
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       },
@@ -1907,19 +1907,19 @@
         "members": [
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           }
         ]
       },
@@ -1930,19 +1930,19 @@
         "members": [
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       }
@@ -1959,19 +1959,19 @@
         "members": [
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           }
         ]
       },
@@ -1982,19 +1982,19 @@
         "members": [
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           }
         ]
       },
@@ -2005,19 +2005,19 @@
         "members": [
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       }
@@ -2034,19 +2034,19 @@
         "members": [
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Lily",
-            "image": "assets/builder-teams/lily-DQJMiqlS.webp"
+            "image": "assets/characters/lily/builder/teams/exports/lily-DQJMiqlS.webp"
           }
         ]
       },
@@ -2057,19 +2057,19 @@
         "members": [
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Nymphaea",
-            "image": "assets/builder-teams/nymphaea-InwXRdeB.webp"
+            "image": "assets/characters/nymphaea/builder/teams/exports/nymphaea-InwXRdeB.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -2080,7 +2080,7 @@
         "members": [
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Aurita",
@@ -2088,11 +2088,11 @@
           },
           {
             "name": "Faros",
-            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+            "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       }
@@ -2109,19 +2109,19 @@
         "members": [
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       },
@@ -2132,19 +2132,19 @@
         "members": [
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Liz",
-            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+            "image": "assets/characters/liz/builder/teams/exports/liz-BiMiGpka.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -2155,19 +2155,19 @@
         "members": [
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           }
         ]
       }
@@ -2184,19 +2184,19 @@
         "members": [
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           }
         ]
       },
@@ -2207,19 +2207,19 @@
         "members": [
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           }
         ]
       },
@@ -2230,19 +2230,19 @@
         "members": [
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           }
         ]
       }
@@ -2259,19 +2259,19 @@
         "members": [
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -2282,19 +2282,19 @@
         "members": [
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -2305,19 +2305,19 @@
         "members": [
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           }
         ]
       }
@@ -2334,19 +2334,19 @@
         "members": [
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           }
         ]
       },
@@ -2357,19 +2357,19 @@
         "members": [
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -2380,19 +2380,19 @@
         "members": [
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           },
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           }
         ]
       }
@@ -2409,19 +2409,19 @@
         "members": [
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -2432,19 +2432,19 @@
         "members": [
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           }
         ]
       },
@@ -2455,19 +2455,19 @@
         "members": [
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       }
@@ -2484,19 +2484,19 @@
         "members": [
           {
             "name": "Uvhash",
-            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+            "image": "assets/characters/uvhash/builder/teams/exports/uvhash-BSuJ_Gce.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -2507,19 +2507,19 @@
         "members": [
           {
             "name": "Uvhash",
-            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+            "image": "assets/characters/uvhash/builder/teams/exports/uvhash-BSuJ_Gce.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           }
         ]
       },
@@ -2530,19 +2530,19 @@
         "members": [
           {
             "name": "Uvhash",
-            "image": "assets/builder-teams/uvhash-BSuJ_Gce.webp"
+            "image": "assets/characters/uvhash/builder/teams/exports/uvhash-BSuJ_Gce.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Winkle",
-            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+            "image": "assets/characters/winkle/builder/teams/exports/winkle-CeCQ_nNd.webp"
           }
         ]
       }
@@ -2559,19 +2559,19 @@
         "members": [
           {
             "name": "Salvador",
-            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+            "image": "assets/characters/salvador/builder/teams/exports/salvador-ByHW39Bv.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           }
         ]
       },
@@ -2582,19 +2582,19 @@
         "members": [
           {
             "name": "Salvador",
-            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+            "image": "assets/characters/salvador/builder/teams/exports/salvador-ByHW39Bv.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       },
@@ -2605,7 +2605,7 @@
         "members": [
           {
             "name": "Salvador",
-            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+            "image": "assets/characters/salvador/builder/teams/exports/salvador-ByHW39Bv.webp"
           },
           {
             "name": "Aurita",
@@ -2613,11 +2613,11 @@
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       }
@@ -2634,19 +2634,19 @@
         "members": [
           {
             "name": "Helot: Catena",
-            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+            "image": "assets/characters/helot-catena/builder/teams/exports/helot-catena-58mkU-wf.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       },
@@ -2657,19 +2657,19 @@
         "members": [
           {
             "name": "Helot: Catena",
-            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+            "image": "assets/characters/helot-catena/builder/teams/exports/helot-catena-58mkU-wf.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -2680,19 +2680,19 @@
         "members": [
           {
             "name": "Helot: Catena",
-            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+            "image": "assets/characters/helot-catena/builder/teams/exports/helot-catena-58mkU-wf.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       }
@@ -2709,19 +2709,19 @@
         "members": [
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -2732,19 +2732,19 @@
         "members": [
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       },
@@ -2755,19 +2755,19 @@
         "members": [
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       }
@@ -2784,19 +2784,19 @@
         "members": [
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -2807,19 +2807,19 @@
         "members": [
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -2830,19 +2830,19 @@
         "members": [
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Leigh",
-            "image": "assets/builder-teams/leigh-B3YHqznV.webp"
+            "image": "assets/characters/leigh/builder/teams/exports/leigh-B3YHqznV.webp"
           },
           {
             "name": "Faint",
-            "image": "assets/builder-teams/faint-B6zGFNH8.webp"
+            "image": "assets/characters/faint/builder/teams/exports/faint-B6zGFNH8.webp"
           }
         ]
       }
@@ -2859,19 +2859,19 @@
         "members": [
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -2882,19 +2882,19 @@
         "members": [
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -2905,19 +2905,19 @@
         "members": [
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           }
         ]
       }
@@ -2934,19 +2934,19 @@
         "members": [
           {
             "name": "Erica",
-            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+            "image": "assets/characters/erica/builder/teams/exports/erica-DKcqNDF0.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -2957,19 +2957,19 @@
         "members": [
           {
             "name": "Erica",
-            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+            "image": "assets/characters/erica/builder/teams/exports/erica-DKcqNDF0.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -2980,19 +2980,19 @@
         "members": [
           {
             "name": "Erica",
-            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+            "image": "assets/characters/erica/builder/teams/exports/erica-DKcqNDF0.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -3009,19 +3009,19 @@
         "members": [
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       },
@@ -3032,19 +3032,19 @@
         "members": [
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           }
         ]
       },
@@ -3055,7 +3055,7 @@
         "members": [
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Aurita",
@@ -3063,11 +3063,11 @@
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           }
         ]
       }
@@ -3084,19 +3084,19 @@
         "members": [
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       },
@@ -3107,19 +3107,19 @@
         "members": [
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -3130,19 +3130,19 @@
         "members": [
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       }
@@ -3159,19 +3159,19 @@
         "members": [
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Agrippa",
-            "image": "assets/builder-teams/agrippa-DkzJzH4X.webp"
+            "image": "assets/characters/agrippa/builder/teams/exports/agrippa-DkzJzH4X.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           }
         ]
       },
@@ -3182,19 +3182,19 @@
         "members": [
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           }
         ]
       },
@@ -3205,19 +3205,19 @@
         "members": [
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       }
@@ -3234,19 +3234,19 @@
         "members": [
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           }
         ]
       },
@@ -3257,19 +3257,19 @@
         "members": [
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -3280,19 +3280,19 @@
         "members": [
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       }
@@ -3309,19 +3309,19 @@
         "members": [
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           }
         ]
       },
@@ -3332,19 +3332,19 @@
         "members": [
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -3355,19 +3355,19 @@
         "members": [
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -3384,19 +3384,19 @@
         "members": [
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -3407,19 +3407,19 @@
         "members": [
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Ramona",
-            "image": "assets/builder-teams/ramona-sXNDJPB4.webp"
+            "image": "assets/characters/ramona/builder/teams/exports/ramona-sXNDJPB4.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           }
         ]
       },
@@ -3430,19 +3430,19 @@
         "members": [
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       }
@@ -3459,19 +3459,19 @@
         "members": [
           {
             "name": "Tinct",
-            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+            "image": "assets/characters/tinct/builder/teams/exports/tinct-2Q1Fw-B6.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           }
         ]
       },
@@ -3482,19 +3482,19 @@
         "members": [
           {
             "name": "Tinct",
-            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+            "image": "assets/characters/tinct/builder/teams/exports/tinct-2Q1Fw-B6.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -3505,19 +3505,19 @@
         "members": [
           {
             "name": "Tinct",
-            "image": "assets/builder-teams/tinct-2Q1Fw-B6.webp"
+            "image": "assets/characters/tinct/builder/teams/exports/tinct-2Q1Fw-B6.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       }
@@ -3534,19 +3534,19 @@
         "members": [
           {
             "name": "Winkle",
-            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+            "image": "assets/characters/winkle/builder/teams/exports/winkle-CeCQ_nNd.webp"
           },
           {
             "name": "Erica",
-            "image": "assets/builder-teams/erica-DKcqNDF0.webp"
+            "image": "assets/characters/erica/builder/teams/exports/erica-DKcqNDF0.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           }
         ]
       },
@@ -3557,19 +3557,19 @@
         "members": [
           {
             "name": "Winkle",
-            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+            "image": "assets/characters/winkle/builder/teams/exports/winkle-CeCQ_nNd.webp"
           },
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           }
         ]
       },
@@ -3580,19 +3580,19 @@
         "members": [
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Winkle",
-            "image": "assets/builder-teams/winkle-CeCQ_nNd.webp"
+            "image": "assets/characters/winkle/builder/teams/exports/winkle-CeCQ_nNd.webp"
           }
         ]
       }
@@ -3609,19 +3609,19 @@
         "members": [
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -3632,19 +3632,19 @@
         "members": [
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           }
         ]
       },
@@ -3655,19 +3655,19 @@
         "members": [
           {
             "name": "Jenkin",
-            "image": "assets/builder-teams/jenkin-CWSCMCpn.webp"
+            "image": "assets/characters/jenkin/builder/teams/exports/jenkin-CWSCMCpn.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           }
         ]
       }
@@ -3684,19 +3684,19 @@
         "members": [
           {
             "name": "Casiah",
-            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+            "image": "assets/characters/casiah/builder/teams/exports/casiah-CvgAMpSn.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       },
@@ -3707,19 +3707,19 @@
         "members": [
           {
             "name": "Casiah",
-            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+            "image": "assets/characters/casiah/builder/teams/exports/casiah-CvgAMpSn.webp"
           },
           {
             "name": "Mouchette",
-            "image": "assets/builder-teams/mouchette-BH0SJY_C.webp"
+            "image": "assets/characters/mouchette/builder/teams/exports/mouchette-BH0SJY_C.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           }
         ]
       },
@@ -3730,7 +3730,7 @@
         "members": [
           {
             "name": "Casiah",
-            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+            "image": "assets/characters/casiah/builder/teams/exports/casiah-CvgAMpSn.webp"
           },
           {
             "name": "Pontos",
@@ -3738,7 +3738,7 @@
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Celeste",
@@ -3759,19 +3759,19 @@
         "members": [
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Kathigu-Ra",
-            "image": "assets/builder-teams/kathigu-ra-C4G8bEWD.webp"
+            "image": "assets/characters/kathigu-ra/builder/teams/exports/kathigu-ra-C4G8bEWD.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       },
@@ -3782,19 +3782,19 @@
         "members": [
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Doresain",
-            "image": "assets/builder-teams/doresain-D-0D7-re.webp"
+            "image": "assets/characters/doresain/builder/teams/exports/doresain-D-0D7-re.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -3805,19 +3805,19 @@
         "members": [
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Tawil",
-            "image": "assets/builder-teams/tawil-D4hYRtbo.webp"
+            "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       }
@@ -3834,19 +3834,19 @@
         "members": [
           {
             "name": "Liz",
-            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+            "image": "assets/characters/liz/builder/teams/exports/liz-BiMiGpka.webp"
           },
           {
             "name": "Clementine",
-            "image": "assets/builder-teams/clementine-1rM2ayou.webp"
+            "image": "assets/characters/clementine/builder/teams/exports/clementine-1rM2ayou.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -3857,19 +3857,19 @@
         "members": [
           {
             "name": "Liz",
-            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+            "image": "assets/characters/liz/builder/teams/exports/liz-BiMiGpka.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       },
@@ -3880,19 +3880,19 @@
         "members": [
           {
             "name": "Liz",
-            "image": "assets/builder-teams/liz-BiMiGpka.webp"
+            "image": "assets/characters/liz/builder/teams/exports/liz-BiMiGpka.webp"
           },
           {
             "name": "Pickman",
-            "image": "assets/builder-teams/pickman-CLXGyKlE.webp"
+            "image": "assets/characters/pickman/builder/teams/exports/pickman-CLXGyKlE.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       }
@@ -3909,19 +3909,19 @@
         "members": [
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Lotan: Cetarchon",
-            "image": "assets/builder-teams/lotan-cetarchon-DXDVPVtd.webp"
+            "image": "assets/characters/lotan-cetarchon/builder/teams/exports/lotan-cetarchon-DXDVPVtd.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Ryker",
-            "image": "assets/builder-teams/ryker-DNVwq4wl.webp"
+            "image": "assets/characters/ryker/builder/teams/exports/ryker-DNVwq4wl.webp"
           }
         ]
       },
@@ -3932,19 +3932,19 @@
         "members": [
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -3955,19 +3955,19 @@
         "members": [
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Pollux",
-            "image": "assets/builder-teams/pollux-ozIUZ04J.webp"
+            "image": "assets/characters/pollux/builder/teams/exports/pollux-ozIUZ04J.webp"
           },
           {
             "name": "Castor",
-            "image": "assets/builder-teams/castor-Fu9woDuo.webp"
+            "image": "assets/characters/castor/builder/teams/exports/castor-Fu9woDuo.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       }
@@ -3984,19 +3984,19 @@
         "members": [
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Daffodil",
-            "image": "assets/builder-teams/daffodil-BFwH7AAT.webp"
+            "image": "assets/characters/daffodil/builder/teams/exports/daffodil-BFwH7AAT.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           }
         ]
       },
@@ -4007,19 +4007,19 @@
         "members": [
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           }
         ]
       },
@@ -4030,19 +4030,19 @@
         "members": [
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Doll: Inferno",
-            "image": "assets/builder-teams/doll-inferno-Dlo42ylK.webp"
+            "image": "assets/characters/doll-infierno/builder/teams/exports/doll-inferno-Dlo42ylK.webp"
           },
           {
             "name": "Horla",
-            "image": "assets/builder-teams/horla-ynP_4d9O.webp"
+            "image": "assets/characters/horla/builder/teams/exports/horla-ynP_4d9O.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           }
         ]
       }
@@ -4059,19 +4059,19 @@
         "members": [
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       },
@@ -4082,19 +4082,19 @@
         "members": [
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       },
@@ -4105,19 +4105,19 @@
         "members": [
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Xu",
-            "image": "assets/builder-teams/xu-DxEjDJ6h.webp"
+            "image": "assets/characters/xu/builder/teams/exports/xu-DxEjDJ6h.webp"
           },
           {
             "name": "Caraboo",
-            "image": "assets/builder-teams/caraboo-CDfI89qs.webp"
+            "image": "assets/characters/caraboo/builder/teams/exports/caraboo-CDfI89qs.webp"
           }
         ]
       }
@@ -4134,19 +4134,19 @@
         "members": [
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           }
         ]
       },
@@ -4157,19 +4157,19 @@
         "members": [
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           }
         ]
       },
@@ -4180,19 +4180,19 @@
         "members": [
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           },
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           },
           {
             "name": "Wanda",
-            "image": "assets/builder-teams/wanda-CcKA3ToU.webp"
+            "image": "assets/characters/wanda/builder/teams/exports/wanda-CcKA3ToU.webp"
           },
           {
             "name": "Arachne",
-            "image": "assets/builder-teams/arachne-BotTVxzK.webp"
+            "image": "assets/characters/arachne/builder/teams/exports/arachne-BotTVxzK.webp"
           }
         ]
       }
@@ -4213,15 +4213,15 @@
           },
           {
             "name": "Vortice",
-            "image": "assets/builder-teams/vortice-CdHbVsuZ.webp"
+            "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Caecus",
-            "image": "assets/builder-teams/caecus-BSmGr423.webp"
+            "image": "assets/characters/caecus/builder/teams/exports/caecus-BSmGr423.webp"
           }
         ]
       },
@@ -4236,7 +4236,7 @@
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Pontos",
@@ -4244,7 +4244,7 @@
           },
           {
             "name": "Casiah",
-            "image": "assets/builder-teams/casiah-CvgAMpSn.webp"
+            "image": "assets/characters/casiah/builder/teams/exports/casiah-CvgAMpSn.webp"
           }
         ]
       },
@@ -4259,15 +4259,15 @@
           },
           {
             "name": "Helot",
-            "image": "assets/builder-teams/helot-BLytFRvK.webp"
+            "image": "assets/characters/helot/builder/teams/exports/helot-BLytFRvK.webp"
           },
           {
             "name": "Helot: Catena",
-            "image": "assets/builder-teams/helot-catena-58mkU-wf.webp"
+            "image": "assets/characters/helot-catena/builder/teams/exports/helot-catena-58mkU-wf.webp"
           },
           {
             "name": "Aigis",
-            "image": "assets/builder-teams/aigis-DAmTFB-y.webp"
+            "image": "assets/characters/aigis/builder/teams/exports/aigis-DAmTFB-y.webp"
           }
         ]
       }
@@ -4284,15 +4284,15 @@
         "members": [
           {
             "name": "Faros",
-            "image": "assets/builder-teams/faros-CRT-4kae.webp"
+            "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Aurita",
@@ -4307,7 +4307,7 @@
         "members": [
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Aurita",
@@ -4315,11 +4315,11 @@
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Murphy",
-            "image": "assets/builder-teams/murphy-CR4oHIBt.webp"
+            "image": "assets/characters/murphy/builder/teams/exports/murphy-CR4oHIBt.webp"
           }
         ]
       },
@@ -4338,11 +4338,11 @@
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       }
@@ -4363,15 +4363,15 @@
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Salvador",
-            "image": "assets/builder-teams/salvador-ByHW39Bv.webp"
+            "image": "assets/characters/salvador/builder/teams/exports/salvador-ByHW39Bv.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -4386,15 +4386,15 @@
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       },
@@ -4409,15 +4409,15 @@
           },
           {
             "name": "Alva",
-            "image": "assets/builder-teams/alva-cOY5jTS-.webp"
+            "image": "assets/characters/alva/builder/teams/exports/alva-cOY5jTS-.webp"
           },
           {
             "name": "Hameln",
-            "image": "assets/builder-teams/hameln-DupQUxy_.webp"
+            "image": "assets/characters/hameln/builder/teams/exports/hameln-DupQUxy_.webp"
           },
           {
             "name": "Vivian",
-            "image": "assets/builder-teams/vivian-z_W_pINl.webp"
+            "image": "assets/characters/vivian/builder/teams/exports/vivian-z_W_pINl.webp"
           }
         ]
       }
@@ -4434,19 +4434,19 @@
         "members": [
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           }
         ]
       },
@@ -4457,19 +4457,19 @@
         "members": [
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Goliath",
-            "image": "assets/builder-teams/goliath-CJW2X5TD.webp"
+            "image": "assets/characters/goliat/builder/teams/exports/goliath-CJW2X5TD.webp"
           }
         ]
       },
@@ -4480,19 +4480,19 @@
         "members": [
           {
             "name": "Tulu",
-            "image": "assets/builder-teams/tulu-DayB0gFd.webp"
+            "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp"
           },
           {
             "name": "Tulu: Godking",
-            "image": "assets/builder-teams/tulu-godking-l8eJ1G3B.webp"
+            "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Miryam",
-            "image": "assets/builder-teams/miryam-DhGwBEDb.webp"
+            "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp"
           }
         ]
       }
@@ -4513,15 +4513,15 @@
           },
           {
             "name": "Sorel",
-            "image": "assets/builder-teams/sorel-BmsC_rjE.webp"
+            "image": "assets/characters/sorel/builder/teams/exports/sorel-BmsC_rjE.webp"
           },
           {
             "name": "Thais",
-            "image": "assets/builder-teams/thais-ChLBJ5mh.webp"
+            "image": "assets/characters/thais/builder/teams/exports/thais-ChLBJ5mh.webp"
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           }
         ]
       },
@@ -4536,11 +4536,11 @@
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           },
           {
             "name": "Corposant",
-            "image": "assets/builder-teams/corposant-CTVy9RD8.webp"
+            "image": "assets/characters/corposant/builder/teams/exports/corposant-CTVy9RD8.webp"
           },
           {
             "name": "Celeste",
@@ -4563,11 +4563,11 @@
           },
           {
             "name": "Saya",
-            "image": "assets/builder-teams/saya-DF1x9Xwt.webp"
+            "image": "assets/characters/saya/builder/teams/exports/saya-DF1x9Xwt.webp"
           },
           {
             "name": "Murphy: Fauxborn",
-            "image": "assets/builder-teams/murphy-fauxborn-UZ62Ty9F.webp"
+            "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp"
           }
         ]
       }

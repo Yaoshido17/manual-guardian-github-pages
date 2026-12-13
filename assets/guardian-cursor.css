@@ -1,8 +1,8 @@
 /* Cursores del Manual del Guardián: ratón y otros punteros precisos. */
 @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
   body {
-    cursor: url("./guardian-cursor-arrow.cur") 1 1,
-            url("./guardian-cursor-arrow.png") 1 1,
+    cursor: url("./shared/ui/guardian-cursor-arrow.cur") 1 1,
+            url("./shared/ui/guardian-cursor-arrow.png") 1 1,
             auto;
   }
 
@@ -17,16 +17,16 @@
   input[type="radio"],
   .filter,
   .jump {
-    cursor: url("./guardian-cursor-hand.cur") 13 4,
-            url("./guardian-cursor-hand.png") 13 4,
+    cursor: url("./shared/ui/guardian-cursor-hand.cur") 13 4,
+            url("./shared/ui/guardian-cursor-hand.png") 13 4,
             pointer;
   }
 
   [aria-busy="true"],
   .is-loading,
   .loading {
-    cursor: url("./guardian-cursor-wait.cur") 16 16,
-            url("./guardian-cursor-wait.png") 16 16,
+    cursor: url("./shared/ui/guardian-cursor-wait.cur") 16 16,
+            url("./shared/ui/guardian-cursor-wait.png") 16 16,
             wait;
   }
 

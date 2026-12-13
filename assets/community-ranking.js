@@ -1,7 +1,7 @@
 const communityRankingGrid=document.querySelector("#community-ranking-grid"),communityVoteStatus=document.querySelector("#community-vote-status");
 if(communityRankingGrid&&communityVoteStatus){
  const communityRealmLabels={chaos:"Caos",aequor:"Aequor",caro:"Caro",ultra:"Ultra"};
- const communityVotingOnlyCharacters=[{id:"horla",name:"Horla",realm:"ultra",image:"assets/community-voting/horla.png",votes:0},{id:"clementine",name:"Clementine",realm:"ultra",image:"assets/community-voting/clementine.webp",votes:0},{id:"liz",name:"Liz",realm:"ultra",image:"assets/community-voting/liz.png",votes:0},{id:"wanda",name:"Wanda",realm:"ultra",image:"assets/community-voting/wanda.jpg",votes:0}];
+ const communityVotingOnlyCharacters=[{id:"horla",name:"Horla",realm:"ultra",image:"assets/characters/horla/profile/community-voting/horla.png",votes:0},{id:"clementine",name:"Clementine",realm:"ultra",image:"assets/characters/clementine/profile/community-voting/clementine.webp",votes:0},{id:"liz",name:"Liz",realm:"ultra",image:"assets/characters/liz/profile/community-voting/liz.png",votes:0},{id:"wanda",name:"Wanda",realm:"ultra",image:"assets/characters/wanda/profile/community-voting/wanda.jpg",votes:0}];
  const communityRoster=[...(window.manualCommunityRoster||[]),...communityVotingOnlyCharacters].filter((character,index,list)=>character.id&&list.findIndex(item=>item.id===character.id)===index);
  const localChoiceKey="manual-guardian-community-favorite-vote-v1",localVoterKey="manual-guardian-community-voter-id-v1",maxCommunityVotes=4,communityCharacterIds=new Set(communityRoster.map(item=>item.id));
  let communityCurrentChoices=[];let communityMode="local";let communityClient=null;let communityVoterHash="";
