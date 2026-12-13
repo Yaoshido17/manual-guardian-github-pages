@@ -150,6 +150,7 @@
     const memberList = (record?.teams || []).flatMap(team => team.members || []);
     const wantedName = portraitName(name);
     const portrait = memberList.find(member => key(member.name) === key(wantedName));
+    const portraitImage = portrait?.image || window.builderCharacterPortrait?.(name)?.src;
     const article = document.createElement("article");
     article.className = "character-gallery__item";
     article.setAttribute("role", "listitem");
@@ -164,9 +165,9 @@
     open.setAttribute("aria-label", `Abrir la guía de ${name}`);
     const art = document.createElement("span");
     art.className = "character-gallery__art";
-    if (portrait?.image) {
+    if (portraitImage) {
       const image = document.createElement("img");
-      image.src = portrait.image;
+      image.src = portraitImage;
       image.alt = `Retrato de ${name}`;
       image.loading = "lazy";
       image.decoding = "async";
