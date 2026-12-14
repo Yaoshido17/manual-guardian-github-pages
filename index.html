@@ -446,7 +446,8 @@ for(const item of characterEntries){
   if(!record?.teams?.length){status.textContent='No hay equipos registrados para este personaje en el Builder.';return;}
   status.textContent=record.source==='builder-partner-lineups'?'Aurita aún no tiene una lista propia; estas son formaciones del Builder en las que participa.':'Formaciones tomadas de las recomendaciones del Builder del Manual 2.';
   record.teams.slice(0,3).forEach((team,index)=>{const card=document.createElement('article');card.className='builder-character-team';const heading=document.createElement('h5');heading.textContent='Equipo '+(index+1);card.append(heading);if(!team.primary){const source=document.createElement('p');source.className='builder-character-team-source';source.textContent='Recomendado para '+team.lead;card.append(source);}else if(team.role){const source=document.createElement('p');source.className='builder-character-team-source';source.textContent='Rol: '+team.role;card.append(source);}const members=document.createElement('div');members.className='builder-character-team-members';for(const member of team.members){const tile=document.createElement('div');tile.className='builder-character-team-member';const image=document.createElement('img');image.src=member.image;image.alt=member.name;image.loading='lazy';image.decoding='async';tile.append(image);const name=document.createElement('span');name.textContent=member.name;tile.append(name);members.append(tile);}card.append(members);grid.append(card);});
- }).catch(()=>{grid.replaceChildren();status.textContent='No se pudieron cargar las formaciones ahora mismo.';});
+	 }).catch(()=>{grid.replaceChildren();status.textContent='No se pudieron cargar las formaciones ahora mismo.';});
+	 }
 	 function normalizeCharacterEplusTables(panel){
 	  for(const table of panel.querySelectorAll('.manual-table')){
 	   let standardized=false;
@@ -463,7 +464,7 @@ for(const item of characterEntries){
 	   if(standardized)table.classList.add('character-eplus-table');
 	  }
 	 }
-	 }for(const [kind,nodes] of Object.entries(guideSections)){
+	 for(const [kind,nodes] of Object.entries(guideSections)){
 	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional')enhanceCharacterTeamGallery(panel,item);if(kind==='eplus')normalizeCharacterEplusTables(panel);
   if(kind==='armado'&&item.dataset.realm==='aequor')for(const cell of panel.querySelectorAll('.manual-table td:first-child'))if(/^(soporte|dps)$/.test(normalize(cell.textContent.trim())))cell.classList.add('aequor-build-role');
   if(kind==='armado'){
