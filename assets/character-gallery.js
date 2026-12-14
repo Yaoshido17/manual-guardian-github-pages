@@ -259,7 +259,7 @@
     const searching = Boolean(query || matchingIds);
     const showGallery = state.activeCategory === "personajes"
       ? realm !== "todos" || searching || state.favoritesOnly
-      : state.activeCategory === "todos" && searching;
+      : state.activeCategory === "todos" && (searching || state.favoritesOnly);
     galleryRoot.hidden = !showGallery;
     if (!showGallery) return 0;
 
