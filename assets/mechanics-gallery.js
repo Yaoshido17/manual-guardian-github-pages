@@ -18,7 +18,7 @@
     return labels;
   }
 
-  function makeCard(row, headers, previousTitle) {
+  function makeCard(row, headers, previousTitle, hideImageLabels = false) {
     const cells = [...row.cells];
     if (!cells.length) return { card: null, title: previousTitle };
     const firstCellText = cells[0].textContent.trim();
@@ -41,10 +41,8 @@
       }
       const detail = document.createElement("div");
       detail.className = "mechanics-gallery__detail";
-      const label = document.createElement("span");
-      label.className = "mechanics-gallery__label";
       const headerIndex = Math.min(headers.length - 1, columnIndex + span - 1);
-      label.textContent = headers[headerIndex] || (cell.querySelector("img") ? "Ilustración" : "Detalle");
+      const labelText = headers[headerIndex] || (cell.querySelector("img") ? (hideImageLabels ? "" : "Ilustración") : "Detalle");
       const value = document.createElement("div");
       value.className = "mechanics-gallery__value";
       value.innerHTML = valueHTML || valueText;
@@ -52,7 +50,13 @@
         image.loading = "lazy";
         image.decoding = "async";
       });
-      detail.append(label, value);
+      if (labelText) {
+        const label = document.createElement("span");
+        label.className = "mechanics-gallery__label";
+        label.textContent = labelText;
+        detail.append(label);
+      }
+      detail.append(value);
       card.append(detail);
       columnIndex += span;
     });
@@ -70,14 +74,15 @@
       if (rows.length < 2) return;
       const titleRowIndex = rows.findIndex(row => row.cells.length === 1 && row.cells[0].colSpan > 1);
       const titleText = titleRowIndex >= 0 ? rows[titleRowIndex].cells[0].textContent.trim() : "";
-      const headerRowIndex = titleRowIndex >= 0 ? titleRowIndex + 1 : 0;
-      const headers = expandHeaders(rows[headerRowIndex]);
+      const isAttributeEntry = entry.dataset.index === "26";
+      const headerRowIndex = isAttributeEntry ? -1 : titleRowIndex >= 0 ? titleRowIndex + 1 : 0;
+      const headers = isAttributeEntry ? [] : expandHeaders(rows[headerRowIndex]);
       const grid = document.createElement("div");
       grid.className = "mechanics-gallery__grid";
       let previousTitle = "";
       rows.forEach((row, rowIndex) => {
         if (rowIndex === titleRowIndex || rowIndex === headerRowIndex) return;
-        const result = makeCard(row, headers, previousTitle);
+        const result = makeCard(row, headers, previousTitle, isAttributeEntry);
         previousTitle = result.title;
         if (result.card) grid.append(result.card);
       });
