@@ -42,9 +42,6 @@
   title.className = 'manual-maintenance-card__title';
   title.id = 'manual-maintenance-title';
   title.textContent = 'Manual del Guardián I en mantenimiento';
-  const message = document.createElement('p');
-  message.className = 'manual-maintenance-card__message';
-  message.textContent = 'Escribe el código de acceso para entrar al manual.';
   const form = document.createElement('form');
   form.className = 'manual-maintenance-card__form';
   form.noValidate = true;
@@ -72,7 +69,7 @@
   link.href = manualTwoUrl;
   link.textContent = 'Ir al Manual del Guardián II →';
 
-  copy.append(eyebrow, title, message, form, link);
+  copy.append(eyebrow, title, form, link);
   card.append(emoji, copy);
   gate.append(card);
   document.body.append(gate);
