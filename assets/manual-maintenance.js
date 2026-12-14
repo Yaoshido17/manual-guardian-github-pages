@@ -3,6 +3,7 @@
   document.documentElement.classList.add('manual-maintenance-active');
 
   for (const pageContent of Array.from(document.body.children)) {
+    if (pageContent.classList.contains('eldritch-cursor')) continue;
     pageContent.inert = true;
     pageContent.setAttribute('aria-hidden', 'true');
   }
