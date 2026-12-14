@@ -57,17 +57,19 @@ body.wiki-home .wiki-search-panel .search-area { display: block; width: 100%; }
 .wiki-search-panel .search-box:focus-within { border-color: #7cdbc9; box-shadow: 0 0 0 3px rgba(124,219,201,.1); }
 .wiki-search-panel .direct-search-results { left: 0; right: auto; width: min(540px, calc(100vw - 32px)); }
 .wiki-nav-panel { padding: 15px 11px 12px; }
-.wiki-nav-panel > .eyebrow { padding: 0 5px; }
+.wiki-nav-panel > .eyebrow { padding: 0 5px; font-size: 10px; }
 .manual-wiki-sidebar .filters { display: grid !important; gap: 4px; margin: 0; }
 .manual-wiki-sidebar .filter {
   width: 100%;
-  padding: 9px 10px;
+  padding: 10px 11px;
   border: 1px solid transparent;
   border-radius: 6px;
   background: transparent;
   color: #bfcfc0;
   text-align: left;
-  font-size: 11px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
 }
 .manual-wiki-sidebar .filter:hover,
 .manual-wiki-sidebar .filter[aria-pressed="true"],
