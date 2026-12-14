@@ -86,6 +86,70 @@
   }
   shortcuts.append(shortcutList);
 
+  const bannerPanel = panel('Eventos vigentes', 'Banners actuales', 'wiki-banner-panel');
+  const banners = [
+    { title: 'La larga vigilia', image: 'assets/current-banners/tulu-godking.png', alt: 'Banner de personaje de Tulu: Godking' },
+    { title: 'Diadema celestial', image: 'assets/current-banners/celestial-diadem.png', alt: 'Banner de rueda Un deseo insomne' },
+    { title: 'Legado desvanecido: Ultra', image: 'assets/current-banners/faded-legacy-ultra.png', alt: 'Banner triple de Horla, Daffodil y Wanda' },
+    { title: 'Reinado astral: Caro', image: 'assets/current-banners/astral-reign-caro.png', alt: 'Banner triple de Doresain, Saya y Caraboo' }
+  ];
+  const bannerTitle = document.createElement('h4');
+  bannerTitle.className = 'wiki-banner-title';
+  const bannerImage = document.createElement('img');
+  bannerImage.className = 'wiki-banner-image';
+  bannerImage.loading = 'lazy';
+  bannerImage.decoding = 'async';
+  const bannerDate = document.createElement('p');
+  bannerDate.className = 'wiki-banner-date';
+  bannerDate.textContent = 'Finaliza: 3 de enero de 2027';
+  const bannerControls = document.createElement('div');
+  bannerControls.className = 'wiki-banner-controls';
+  const bannerPrevious = document.createElement('button');
+  bannerPrevious.type = 'button';
+  bannerPrevious.className = 'wiki-banner-arrow';
+  bannerPrevious.setAttribute('aria-label', 'Banner anterior');
+  bannerPrevious.textContent = '‹';
+  const bannerPosition = document.createElement('span');
+  bannerPosition.className = 'wiki-banner-position';
+  bannerPosition.setAttribute('aria-live', 'polite');
+  const bannerNext = document.createElement('button');
+  bannerNext.type = 'button';
+  bannerNext.className = 'wiki-banner-arrow';
+  bannerNext.setAttribute('aria-label', 'Banner siguiente');
+  bannerNext.textContent = '›';
+  bannerControls.append(bannerPrevious, bannerPosition, bannerNext);
+  bannerPanel.append(bannerTitle, bannerImage, bannerDate, bannerControls);
+  let bannerIndex = 0;
+  const showBanner = index => {
+    bannerIndex = (index + banners.length) % banners.length;
+    const banner = banners[bannerIndex];
+    bannerTitle.textContent = banner.title;
+    bannerImage.src = banner.image;
+    bannerImage.alt = banner.alt;
+    bannerPosition.textContent = `${bannerIndex + 1} / ${banners.length}`;
+  };
+  bannerPrevious.addEventListener('click', () => showBanner(bannerIndex - 1));
+  bannerNext.addEventListener('click', () => showBanner(bannerIndex + 1));
+  showBanner(0);
+  let bannerTimer = 0;
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const stopBannerRotation = () => window.clearInterval(bannerTimer);
+  const startBannerRotation = () => {
+    stopBannerRotation();
+    if (!prefersReducedMotion.matches && document.visibilityState === 'visible') {
+      bannerTimer = window.setInterval(() => showBanner(bannerIndex + 1), 9000);
+    }
+  };
+  bannerPanel.addEventListener('mouseenter', stopBannerRotation);
+  bannerPanel.addEventListener('mouseleave', startBannerRotation);
+  bannerPanel.addEventListener('focusin', stopBannerRotation);
+  bannerPanel.addEventListener('focusout', event => {
+    if (!bannerPanel.contains(event.relatedTarget)) startBannerRotation();
+  });
+  document.addEventListener('visibilitychange', startBannerRotation);
+  prefersReducedMotion.addEventListener?.('change', startBannerRotation);
+  startBannerRotation();
+
   const guide = document.createElement('section');
   guide.className = 'wiki-panel ip-notice wiki-property-notice';
   guide.setAttribute('aria-label', 'Aviso de propiedad intelectual');
@@ -100,7 +164,7 @@
   favoritesLink.dataset.wikiFilter = 'favoritos';
   favoritesLink.textContent = 'Ver favoritos  ›';
   favorites.append(favoritesCopy, favoritesLink);
-  rail.append(shortcuts, guide, favorites);
+  rail.append(shortcuts, bannerPanel, guide, favorites);
 
   layout.append(sidebar, mainColumn, rail);
   main.replaceChildren(layout);

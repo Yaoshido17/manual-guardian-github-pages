@@ -225,6 +225,16 @@ main.wrap { width: min(1500px, calc(100% - 44px)); }
 .entry-body a, .explorer-code-credit a { color: #7cdbc9; }
 .wiki-quick-link, .wiki-action { border-color: #36433b; background: #1b2320; color: #c0cac2; }
 .wiki-quick-link:hover, .wiki-action:hover { border-color: #7cdbc9; color: #7cdbc9; }
+.wiki-banner-panel { padding: 13px; }
+.wiki-banner-panel .wiki-banner-title { margin: 0 0 8px; color: var(--ink); font: 500 15px/1.3 var(--serif); }
+.wiki-banner-image { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border: 1px solid #36433b; border-radius: 6px; background: #0d1512; }
+.wiki-banner-date { margin-top: 8px !important; color: #b9c9a9 !important; font-weight: 600; }
+.wiki-banner-controls { display: grid; grid-template-columns: 30px 1fr 30px; align-items: center; gap: 8px; margin-top: 10px; }
+.wiki-banner-arrow { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid #40544a; border-radius: 50%; background: #151e19; color: #7cdbc9; font: 500 20px/1 var(--sans); cursor: pointer; }
+.wiki-banner-arrow:hover { border-color: #7cdbc9; background: #203229; }
+.wiki-banner-arrow:focus-visible { outline: 2px solid #b9c9a9; outline-offset: 2px; }
+.wiki-banner-position { color: #a2b9b3; font-size: 10px; text-align: center; font-variant-numeric: tabular-nums; }
+.wiki-banner-panel h3 { margin-bottom: 9px; }
 .entry-favorite { border-color: #40544a; background: #151e19; }
 .manual-table td { border-color: #36433b; }
 .explorer-back-top { border-color: #40544a; background: #1b2320; color: #7cdbc9; }
