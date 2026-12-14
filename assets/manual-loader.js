@@ -164,7 +164,7 @@
     const index = await getSearchIndex();
     const matches = index.filter(row =>
       (activeCategory === "todos" || row.category === activeCategory) &&
-      terms.every(term => normalize(row.text).includes(term))
+      terms.every(term => normalize([row.text, row.searchAliases].flat().join(" ")).includes(term))
     );
     const categories = [...new Set(matches.map(row => row.category).filter(category => category && category !== "favoritos"))];
     await Promise.all(categories.map(category => window.loadManualCategory(category)));

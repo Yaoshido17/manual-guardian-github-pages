@@ -297,7 +297,7 @@
       "image": "assets/builder-wheels/Weapon_Full_O03-CK_bMZe-.webp",
       "stat": "Amplificación de daño",
       "range": "14.4%–28.8%",
-      "description": "Los \"Golpe\" del portador tienen un 55 / 70 / 85 / 100% de probabilidad de generar 1 Arithmetica y activar el 10% del Veneno de cada enemigo. Si el Reino actual es Aequor, ordena 1 Tentáculo para atacar a un enemigo cuando se activa este efecto. Este efecto sólo puede activarse una vez por turno.",
+      "description": "Los \"Golpe\" del portador tienen un 55 / 70 / 85 / 100% de probabilidad de generar 1 Aritmética y activar el 10% del Veneno de cada enemigo. Si el Reino actual es Aequor, ordena 1 Tentáculo para atacar a un enemigo cuando se activa este efecto. Este efecto sólo puede activarse una vez por turno.",
       "cardImages": [],
       "realm": "Aequor"
     },
@@ -641,7 +641,7 @@
     },
     {
       "id": 50,
-      "name": "Giro fouetté",
+      "name": "Giro Giro fouetté",
       "originalName": "Fouetté",
       "tier": "SSR",
       "type": "SSR",
@@ -921,7 +921,7 @@
       "image": "assets/builder-wheels/Weapon_Full_ZL04-C0ZdksjW.webp",
       "stat": "Resistencia a la Muerte",
       "range": "50.4%–100.8%",
-      "description": "Obtienes 125 / 150 / 175 / 200 de Llave de plata al finalizar el turno y 700 / 800 / 900 / 1000 de Llave de plata al activar Resistencia a la muerte. Al utilizar Gnosis de emergencia, aumenta el límite de Aritmética en 3 y permite robar 3 cartas por turno.",
+      "description": "Obtienes 125 / 150 / 175 / 200 de Llave de plata al finalizar el turno y 700 / 800 / 900 / 1000 de Llave de plata al activar Resistencia a la muerte. Al utilizar Gnosis de Emergerncia, aumenta el límite de Aritmética en 3 y permite robar 3 cartas por turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -934,7 +934,7 @@
       "image": "assets/builder-wheels/Weapon_Full_ZL05-CuJ_jXwC.webp",
       "stat": "Llave de Plata",
       "range": "21.6–43.2",
-      "description": "Al utilizar una Posse, obtienes Poder equivalente al 1.5% / 2% / 2.5% / 3% de su ATQ y un escudo equivalente al 6% / 9% / 12% / 15% de su DEF. Al utilizar una Gnosis de Emergencia, todos los Despertadores obtienen 15 / 20 / 25 / 30 de Aliemus al finalizar el turno.",
+      "description": "Al utilizar una Posse, obtienes Poder equivalente al 1.5% / 2% / 2.5% / 3% de su ATQ y un escudo equivalente al 6% / 9% / 12% / 15% de su DEF. Al utilizar una Gnosis de Emergerncia, todos los Despertadores obtienen 15 / 20 / 25 / 30 de Aliemus al finalizar el turno.",
       "cardImages": [],
       "realm": ""
     },
@@ -1798,7 +1798,7 @@
     },
     {
       "id": 139,
-      "name": "Emerger",
+      "name": "Emergerr",
       "originalName": "Emerge",
       "tier": "R",
       "type": "R",
@@ -1844,7 +1844,7 @@
       "image": "assets/builder-wheels/Weapon_Full_P07-CcdhTH2C.webp",
       "stat": "Probabilidad crítica",
       "range": "2.4%–4.8%",
-      "description": "Recupera el 2 / 3 / 4 / 5% de PS perdido después de recorrer una nueva casilla. Después de usar una Gnosis de Emergencia, aumenta la Probabilidad crítica y el Daño crítico de todos los Despertadores en un 100%. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Discernimiento en 1.",
+      "description": "Recupera el 2 / 3 / 4 / 5% de PS perdido después de recorrer una nueva casilla. Después de usar una Gnosis de Emergerncia, aumenta la Probabilidad crítica y el Daño crítico de todos los Despertadores en un 100%. En Reinado astral, este efecto cambia a \"Aumenta la probabilidad de que la Reliquia de Imagen Dimensional del portador aparezca en un 100%\". En Reinado astral, también aumenta el recuento del conjunto de Discernimiento en 1.",
       "cardImages": [],
       "realm": ""
     },

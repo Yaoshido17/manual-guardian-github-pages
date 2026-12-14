@@ -6,6 +6,7 @@
   if (!input || !area || !results || !manual) return;
 
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const searchableText = row => [row.text, row.searchAliases].flat().filter(Boolean).join(" ");
   const categoryNames = {
     personajes: "Personajes",
     ruedas: "Ruedas",
@@ -105,7 +106,7 @@
   function rowScore(row, query, terms) {
     const title = normalize(row.title);
     const name = normalize(guideName(row));
-    const text = normalize(row.text);
+    const text = normalize(searchableText(row));
     let score = 0;
     if (title === normalize(query)) score += 160;
     if (terms.every(term => title.includes(term))) score += 105;
@@ -180,7 +181,7 @@
       const index = await getIndex();
       if (currentRequest !== requestNumber || !input.value.trim()) return;
       const matches = index
-        .filter(row => row.category !== "favoritos" && terms.every(term => normalize(`${row.title} ${row.text}`).includes(term)))
+        .filter(row => row.category !== "favoritos" && terms.every(term => normalize(`${row.title} ${searchableText(row)}`).includes(term)))
         .sort((a, b) => rowScore(b, query, terms) - rowScore(a, query, terms))
         .slice(0, 7);
       results.replaceChildren();

@@ -1,6 +1,6 @@
 (() => {
   const scriptUrl = document.currentScript?.src || new URL("./pact-gallery.js", document.baseURI).href;
-  const dataUrl = new URL("./data/manual-pacts.json?v=2", scriptUrl);
+  const dataUrl = new URL("./data/manual-pacts.json?v=3", scriptUrl);
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
   window.initPactGallery = async root => {
