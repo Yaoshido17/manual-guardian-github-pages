@@ -41,6 +41,7 @@ body { background: #080e0e; color: var(--ink); }
 main.wrap { width: min(1500px, calc(100% - 44px)); }
 .manual-wiki-layout { display: grid; grid-template-columns: 224px minmax(0, 1fr) 230px; gap: 16px; align-items: start; padding: 22px 0 54px; }
 .manual-wiki-sidebar, .manual-wiki-right { position: sticky; top: 84px; align-self: start; display: grid; gap: 12px; }
+.manual-wiki-sidebar { z-index: 35; }
 .wiki-panel { min-width: 0; padding: 15px; border: 1px solid #36433b; border-radius: 9px; background: linear-gradient(145deg, rgba(27, 35, 32, .98), rgba(21, 30, 25, .98)); box-shadow: 0 8px 22px rgba(0,0,0,.12); }
 .wiki-panel h3 { margin: 0 0 11px; color: var(--ink); font: 500 18px/1.25 var(--serif); }
 .wiki-panel p { margin: 7px 0 0; color: #a2b9b3; font-size: 11px; line-height: 1.65; }
@@ -48,10 +49,11 @@ main.wrap { width: min(1500px, calc(100% - 44px)); }
 .wiki-side-brand { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; }
 .wiki-side-emblem { width: 31px; height: 31px; display: grid; place-items: center; border: 1px solid #40544a; border-radius: 50%; color: #b9c9a9; font-size: 16px; }
 .wiki-side-title { margin: 0; font: 500 20px var(--serif); }
-.wiki-search-panel { padding: 12px; }
+.wiki-search-panel { position: relative; z-index: 70; padding: 12px; pointer-events: auto; }
 .wiki-search-panel .search-area { width: 100%; }
 body.wiki-home .wiki-search-panel .search-area { display: block; width: 100%; }
-.wiki-search-panel .search-box { display: flex !important; width: 100%; border-color: #40544a; background: #0e1713; }
+.wiki-search-panel .search-box { position: relative; z-index: 71; display: flex !important; width: 100%; border-color: #40544a; background: #0e1713; pointer-events: auto; cursor: text; }
+.wiki-search-panel .search-box input { position: relative; z-index: 1; min-width: 0; color: var(--ink); pointer-events: auto; user-select: text; caret-color: #7cdbc9; cursor: text; }
 .wiki-search-panel .search-box:focus-within { border-color: #7cdbc9; box-shadow: 0 0 0 3px rgba(124,219,201,.1); }
 .wiki-search-panel .direct-search-results { left: 0; right: auto; width: min(540px, calc(100vw - 32px)); }
 .wiki-nav-panel { padding: 15px 11px 12px; }
