@@ -86,25 +86,10 @@
   }
   shortcuts.append(shortcutList);
 
-  const guide = panel('Cómo usarlo', 'Encuentra la información');
-  const instructions = document.createElement('ol');
-  instructions.className = 'wiki-help-list';
-  for (const [number, title, copy] of [
-    ['1', 'Elige un área', 'En la columna izquierda están las secciones del manual.'],
-    ['2', 'Filtra o busca', 'La búsqueda encuentra nombres, habilidades y términos.'],
-    ['3', 'Abre una ficha', 'Las guías se despliegan por partes para leer con calma.']
-  ]) {
-    const item = document.createElement('li');
-    const badge = document.createElement('b');
-    badge.textContent = number;
-    const text = document.createElement('span');
-    const strong = document.createElement('strong');
-    strong.textContent = title;
-    text.append(strong, document.createTextNode(` · ${copy}`));
-    item.append(badge, text);
-    instructions.append(item);
-  }
-  guide.append(instructions);
+  const guide = document.createElement('section');
+  guide.className = 'wiki-panel ip-notice wiki-property-notice';
+  guide.setAttribute('aria-label', 'Aviso de propiedad intelectual');
+  guide.innerHTML = '<p class="source-kicker">Aviso de propiedad intelectual</p><h2>Manual del Guardián es un proyecto comunitario no oficial</h2><p>Este sitio es independiente y no está afiliado, patrocinado ni respaldado por Morimens o Qookka Games.</p><p><strong>Los elementos propios de Morimens —como sus personajes, nombres, logotipos, diseños, ilustraciones, cartas, capturas y demás recursos del juego— pertenecen a Qookka Games y/o a sus respectivos licenciantes.</strong> Los materiales visuales de terceros o de fuentes comunitarias conservan los derechos de sus autores.</p><p>Las guías, traducciones, análisis, recomendaciones y clasificaciones creadas para este manual son aportes de la comunidad; no son contenido oficial del juego.</p><p class="ip-notice__note">La atribución identifica a sus titulares y fuentes, pero no implica afiliación, respaldo ni concesión de permisos. Este aviso tampoco afirma que todas las imágenes provengan directamente de la base de datos o del cliente del juego.</p>';
 
   const favorites = panel('Tu biblioteca', 'Guías guardadas');
   const favoritesCopy = document.createElement('p');
