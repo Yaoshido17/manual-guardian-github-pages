@@ -64,3 +64,22 @@
 @media (prefers-reduced-motion: reduce) {
   .eldritch-cursor { display: none !important; }
 }
+
+/* El aviso se muestra en la capa superior del navegador. Usa el cursor nativo
+   sobre el diálogo y su fondo para que el cursor personalizado no quede oculto
+   detrás del modal o recortado por su área desplazable. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html.has-eldritch-cursor dialog.tierlist-update-notice,
+  html.has-eldritch-cursor dialog.tierlist-update-notice *,
+  html.has-eldritch-cursor dialog.tierlist-update-notice::backdrop {
+    cursor: auto !important;
+  }
+
+  html.has-eldritch-cursor dialog.tierlist-update-notice :is(a[href], button:not(:disabled)) {
+    cursor: pointer !important;
+  }
+
+  html.has-eldritch-cursor dialog.tierlist-update-notice .eldritch-cursor {
+    display: none !important;
+  }
+}
