@@ -378,11 +378,11 @@ for(const item of characterEntries){
  const copy=document.createElement('div'),kicker=document.createElement('div'),heading=document.createElement('h2'),realmTag=document.createElement('span');copy.className='character-profile-copy';kicker.className='character-profile-kicker';kicker.textContent='Guía individual · '+realmLabel;heading.className='character-profile-name';heading.textContent=name;realmTag.className='character-profile-realm realm-'+item.dataset.realm;realmTag.textContent=realmLabel;copy.append(kicker,heading,realmTag);if(/^(?:faros|goliat(?:h)?|murphy|miryam|tulu)(?:\b|\s|:)/i.test(normalize(name))){const lineageTag=document.createElement('span');lineageTag.className='character-profile-realm realm-aequor';lineageTag.textContent=/^miryam(?:\b|\s|:)/i.test(normalize(name))?'Lemuriana':'Lemurian';copy.append(lineageTag);}
  profile.append(art,copy);
  const children=[...body.children].filter(el=>el!==profile&&el!==body.querySelector('.entry-close'));
- const matchesSectionLabel=(el,pattern)=>pattern.test(normalize(el.textContent.trim()))||pattern.test(normalize(el.querySelector('strong,b')?.textContent.trim()||''));const firstGuideSection=children.findIndex(el=>matchesSectionLabel(el,/^(?:armado\b|equipo\b|soy nuevo|ruedas\b|adicional\b|¿su posse|¿como armo las piezas de los pactos|e\+\s*(?:del personaje)?\s*$|reliquia dimensional)/));
+  const matchesSectionLabel=(el,pattern)=>pattern.test(normalize(el.textContent.trim()))||pattern.test(normalize(el.querySelector('strong,b')?.textContent.trim()||''));const firstGuideSection=children.findIndex(el=>matchesSectionLabel(el,/^(?:armado\b|equipo\b|soy nuevo|ruedas\b|adicional\b|¿su posse|¿como armo las piezas de los pactos|e\+\s*(?:del personaje)?\s*$|reliquia dimensional)/));
  const beforeArmado=firstGuideSection<0?children:children.slice(0,firstGuideSection),afterArmado=firstGuideSection<0?[]:children.slice(firstGuideSection);
  const priorityNodes=[];for(const el of [...beforeArmado,...afterArmado])if(/habilidades prioritarias|prioridad de habilidades/i.test(el.textContent)){priorityNodes.push(el);}
  const beforeClean=beforeArmado.filter(el=>!priorityNodes.includes(el)),afterClean=afterArmado.filter(el=>!priorityNodes.includes(el));
- const skillStart=beforeClean.findIndex(el=>/^(lemuriana|exaltaci[oó]n\s*:|ultimate\s*:|coste\s*\d|costo\s*\d)/i.test(el.textContent.trim()));
+ const skillStart=beforeClean.findIndex(el=>el.dataset.guideSection==='habilidades'||/^(lemuriana|exaltaci[oó]n\s*:|ultimate\s*:|coste\s*\d|costo\s*\d)/i.test(el.textContent.trim()));
  const skillIndex=skillStart<0?beforeClean.length:skillStart,summarySource=beforeClean.slice(0,skillIndex),skillSource=beforeClean.slice(skillIndex);
  const summaryNodes=[],noteNodes=[],comboNoteNodes=[];let inFunctions=false,descriptions=0;
  for(const el of summarySource){const text=el.textContent.trim(),isFunctionHeading=/^funciones principales/i.test(text),isNote=/no olvidar|mecánica principal|tiene un kit|mi recomendación|nota de uso/i.test(text)||el.dataset.guideSection==='notas';
@@ -410,6 +410,8 @@ for(const item of characterEntries){
   if(el.dataset.guideSection==='armado'){guideMode='armado';guideSections.armado.push(el);continue;}
   if(el.dataset.guideSection==='habilidades'){panels.habilidades.append(el);continue;}
   if(el.dataset.guideSection==='ruedas'){guideMode='ruedas';if(el.classList.contains('table-scroll'))guideSections.ruedas.push(el);continue;}
+  if(el.dataset.guideSection==='posse'){guideMode='posse';guideSections.posse.push(el);continue;}
+  if(el.dataset.guideSection==='adicional'){guideMode='adicional';additionalStarted=true;guideSections.adicional.push(el);continue;}
   if(matchesSectionLabel(el,/^armado\b/))guideMode='armado';
   else if(matchesSectionLabel(el,/^ruedas\b/))guideMode='ruedas';
   else if(matchesSectionLabel(el,/^reliquia dimensional/))guideMode='reliquias';
