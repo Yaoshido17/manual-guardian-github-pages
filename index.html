@@ -267,6 +267,12 @@
 </style>
 <style id="realm-tabs-in-category-toolbar">.category-toolbar{min-height:58px}.category-toolbar .realm-tabs{flex:1;min-width:0;margin:0;padding:0;border:0}.category-toolbar .realm-tabs button{flex:none;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.025);padding:8px 14px;font:500 13px var(--sans)}.category-toolbar .realm-tabs button[aria-pressed=true]{background:rgba(255,255,255,.07);border-color:currentColor}.category-toolbar .realm-tabs button:hover{background:rgba(255,255,255,.07)}@media(max-width:520px){.category-toolbar{padding:10px 12px}.category-toolbar .realm-tabs{gap:7px}.category-toolbar .realm-tabs button{padding:8px 11px}}</style><link rel="stylesheet" href="./assets/manual-explorer.css?v=7"><script src="./assets/manual-explorer.js?v=7" defer></script>
 <link rel="stylesheet" href="./assets/manual-maintenance.css?v=3">
+<style>
+.character-entry .character-tab-panel[id$="-eplus"] .manual-table.character-eplus-table{width:100%;min-width:600px;table-layout:fixed}
+.character-entry .character-tab-panel[id$="-eplus"] .manual-table.character-eplus-table tr>:first-child{width:22%;vertical-align:top}
+.character-entry .character-tab-panel[id$="-eplus"] .manual-table.character-eplus-table tr>:last-child{width:78%}
+.character-entry .character-tab-panel[id$="-eplus"] .manual-table.character-eplus-table td p{margin:0!important}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">&#10022;</span>Manual del Guardián</a><div class="top-actions"><button class="install-app" id="install-app" type="button">Instalar app</button><a class="top-link" href="#biblioteca">Ir a la biblioteca &#8595;</a></div></div></header>
@@ -441,8 +447,24 @@ for(const item of characterEntries){
   status.textContent=record.source==='builder-partner-lineups'?'Aurita aún no tiene una lista propia; estas son formaciones del Builder en las que participa.':'Formaciones tomadas de las recomendaciones del Builder del Manual 2.';
   record.teams.slice(0,3).forEach((team,index)=>{const card=document.createElement('article');card.className='builder-character-team';const heading=document.createElement('h5');heading.textContent='Equipo '+(index+1);card.append(heading);if(!team.primary){const source=document.createElement('p');source.className='builder-character-team-source';source.textContent='Recomendado para '+team.lead;card.append(source);}else if(team.role){const source=document.createElement('p');source.className='builder-character-team-source';source.textContent='Rol: '+team.role;card.append(source);}const members=document.createElement('div');members.className='builder-character-team-members';for(const member of team.members){const tile=document.createElement('div');tile.className='builder-character-team-member';const image=document.createElement('img');image.src=member.image;image.alt=member.name;image.loading='lazy';image.decoding='async';tile.append(image);const name=document.createElement('span');name.textContent=member.name;tile.append(name);members.append(tile);}card.append(members);grid.append(card);});
  }).catch(()=>{grid.replaceChildren();status.textContent='No se pudieron cargar las formaciones ahora mismo.';});
- }for(const [kind,nodes] of Object.entries(guideSections)){
-  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional')enhanceCharacterTeamGallery(panel,item);
+	 function normalizeCharacterEplusTables(panel){
+	  for(const table of panel.querySelectorAll('.manual-table')){
+	   let standardized=false;
+	   for(const row of table.rows){
+	    const cells=[...row.cells];
+	    if(cells.length!==1||cells[0].hasAttribute('colspan')){if(cells.length===2)standardized=true;continue;}
+	    const label=cells[0].querySelector('strong');if(!label||!label.textContent.trim())continue;
+	    const labelCell=document.createElement('td');labelCell.append(label.cloneNode(true));
+	    const descriptionCell=cells[0].cloneNode(true),copiedLabel=descriptionCell.querySelector('strong');if(!copiedLabel)continue;
+	    const labelParagraph=copiedLabel.closest('p');copiedLabel.remove();if(labelParagraph&&!labelParagraph.textContent.trim()&&!labelParagraph.querySelector('img,br'))labelParagraph.remove();
+	    if(!descriptionCell.textContent.trim()&&!descriptionCell.querySelector('img,.image-frame'))continue;
+	    row.replaceChildren(labelCell,descriptionCell);standardized=true;
+	   }
+	   if(standardized)table.classList.add('character-eplus-table');
+	  }
+	 }
+	 }for(const [kind,nodes] of Object.entries(guideSections)){
+	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional')enhanceCharacterTeamGallery(panel,item);if(kind==='eplus')normalizeCharacterEplusTables(panel);
   if(kind==='armado'&&item.dataset.realm==='aequor')for(const cell of panel.querySelectorAll('.manual-table td:first-child'))if(/^(soporte|dps)$/.test(normalize(cell.textContent.trim())))cell.classList.add('aequor-build-role');
   if(kind==='armado'){
    const imageNodes=[...panel.children].filter(el=>el.tagName!=='H3');let pendingImages=[];
