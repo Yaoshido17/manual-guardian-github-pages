@@ -1,0 +1,98 @@
+html.manual-maintenance-active,
+html.manual-maintenance-active body {
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.manual-maintenance-gate {
+  position: fixed;
+  z-index: 2147483647;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  overflow-y: auto;
+  color: #f3f1e9;
+  background: radial-gradient(ellipse at 50% 20%, #182722 0, #0a1010 62%);
+}
+
+.manual-maintenance-card {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  width: min(620px, 100%);
+  padding: 26px;
+  background: linear-gradient(145deg, #1c2723, #111716 74%);
+  border: 1px solid #4b6256;
+  border-radius: 14px;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 48%);
+}
+
+.manual-maintenance-card__emoji {
+  display: block;
+  width: 148px;
+  height: 148px;
+  object-fit: contain;
+}
+
+.manual-maintenance-card__eyebrow {
+  margin: 0 0 8px;
+  color: #78c9b4;
+  font: 800 11px/1.4 system-ui, sans-serif;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.manual-maintenance-card__title {
+  margin: 0 0 10px;
+  color: #f3f1e9;
+  font: 600 clamp(24px, 4vw, 32px)/1.12 Georgia, 'Times New Roman', serif;
+}
+
+.manual-maintenance-card__message {
+  margin: 0 0 20px;
+  color: #bec9c2;
+  font: 14px/1.6 system-ui, sans-serif;
+}
+
+.manual-maintenance-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #69bda8;
+  border-radius: 7px;
+  color: #07110f;
+  background: #79c9b5;
+  font: 700 13px/1.3 system-ui, sans-serif;
+  text-decoration: none;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.manual-maintenance-card__link:hover {
+  background: #9adbc9;
+  transform: translateY(-1px);
+}
+
+.manual-maintenance-card__link:focus-visible {
+  outline: 3px solid #dfc77e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 520px) {
+  .manual-maintenance-gate { padding: 16px; }
+  .manual-maintenance-card {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 8px;
+    padding: 22px 18px;
+    text-align: center;
+  }
+  .manual-maintenance-card__emoji { width: 132px; height: 132px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .manual-maintenance-card__link { transition: none; }
+}

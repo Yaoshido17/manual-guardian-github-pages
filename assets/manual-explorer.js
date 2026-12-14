@@ -1,0 +1,164 @@
+(() => {
+  const main = document.querySelector('main.wrap');
+  const contents = main?.querySelector('.contents');
+  const manual = main?.querySelector('.manual');
+  const noResults = main?.querySelector('.no-results');
+  const filters = contents?.querySelector('.filters');
+  const searchArea = contents?.querySelector('.search-area');
+  if (!main || !contents || !manual || !filters || !searchArea) return;
+
+  document.body.classList.add('wiki-home');
+
+  const panel = (eyebrow, heading, className = '') => {
+    const section = document.createElement('section');
+    section.className = `wiki-panel ${className}`.trim();
+    section.setAttribute('aria-label', heading);
+    const label = document.createElement('div');
+    label.className = 'eyebrow';
+    label.textContent = eyebrow;
+    const title = document.createElement('h3');
+    title.textContent = heading;
+    section.append(label, title);
+    return section;
+  };
+
+  const layout = document.createElement('div');
+  layout.className = 'manual-wiki-layout';
+  const sidebar = document.createElement('aside');
+  sidebar.className = 'manual-wiki-sidebar';
+  sidebar.setAttribute('aria-label', 'Navegación del manual');
+
+  const identity = document.createElement('section');
+  identity.className = 'wiki-panel';
+  identity.innerHTML = '<div class="wiki-side-brand"><span class="wiki-side-emblem" aria-hidden="true">✦</span><div><div class="eyebrow">Biblioteca Morimens</div><h2 class="wiki-side-title">Manual del Guardián</h2></div></div><p>Guías, sistemas y recursos reunidos en un solo lugar.</p>';
+
+  const searchPanel = document.createElement('section');
+  searchPanel.className = 'wiki-panel wiki-search-panel';
+  searchPanel.setAttribute('aria-label', 'Buscar en el manual');
+  const searchHeading = document.createElement('div');
+  searchHeading.className = 'eyebrow';
+  searchHeading.textContent = 'Búsqueda global';
+  searchPanel.append(searchHeading, searchArea);
+
+  const navPanel = document.createElement('nav');
+  navPanel.className = 'wiki-panel wiki-nav-panel';
+  navPanel.setAttribute('aria-label', 'Áreas del manual');
+  const navLabel = document.createElement('div');
+  navLabel.className = 'eyebrow';
+  navLabel.textContent = 'Explorar por tema';
+  navPanel.append(navLabel, filters);
+
+  const hint = document.createElement('section');
+  hint.className = 'wiki-panel wiki-nav-hint';
+  hint.innerHTML = '<p>Abre una categoría y usa el buscador para ir directo a una guía, rueda o mecánica.</p>';
+  sidebar.append(identity, searchPanel, navPanel, hint);
+
+  const mainColumn = document.createElement('div');
+  mainColumn.className = 'wiki-main-column';
+  mainColumn.append(contents, manual);
+  if (noResults) mainColumn.append(noResults);
+
+  const rail = document.createElement('aside');
+  rail.className = 'manual-wiki-right';
+  rail.setAttribute('aria-label', 'Accesos y ayuda de consulta');
+
+  const shortcuts = panel('Índice rápido', 'Consultas frecuentes');
+  const shortcutList = document.createElement('div');
+  shortcutList.className = 'wiki-quick-links';
+  const shortcutItems = [
+    ['Personajes', 'personajes'],
+    ['Ruedas del destino', 'ruedas'],
+    ['Pactos y mecánicas', 'mecanicas'],
+    ['Códigos de regalo', 'codigos']
+  ];
+  for (const [label, key] of shortcutItems) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'wiki-quick-link';
+    button.dataset.wikiFilter = key;
+    const name = document.createElement('span');
+    name.textContent = label;
+    const arrow = document.createElement('span');
+    arrow.setAttribute('aria-hidden', 'true');
+    arrow.textContent = '›';
+    button.append(name, arrow);
+    shortcutList.append(button);
+  }
+  shortcuts.append(shortcutList);
+
+  const guide = panel('Cómo usarlo', 'Encuentra la información');
+  const instructions = document.createElement('ol');
+  instructions.className = 'wiki-help-list';
+  for (const [number, title, copy] of [
+    ['1', 'Elige un área', 'En la columna izquierda están las secciones del manual.'],
+    ['2', 'Filtra o busca', 'La búsqueda encuentra nombres, habilidades y términos.'],
+    ['3', 'Abre una ficha', 'Las guías se despliegan por partes para leer con calma.']
+  ]) {
+    const item = document.createElement('li');
+    const badge = document.createElement('b');
+    badge.textContent = number;
+    const text = document.createElement('span');
+    const strong = document.createElement('strong');
+    strong.textContent = title;
+    text.append(strong, document.createTextNode(` · ${copy}`));
+    item.append(badge, text);
+    instructions.append(item);
+  }
+  guide.append(instructions);
+
+  const favorites = panel('Tu biblioteca', 'Guías guardadas');
+  const favoritesCopy = document.createElement('p');
+  favoritesCopy.textContent = 'Marca el corazón de una ficha para encontrarla después en Favoritos.';
+  const favoritesLink = document.createElement('button');
+  favoritesLink.type = 'button';
+  favoritesLink.className = 'wiki-action';
+  favoritesLink.dataset.wikiFilter = 'favoritos';
+  favoritesLink.textContent = 'Ver favoritos  ›';
+  favorites.append(favoritesCopy, favoritesLink);
+  rail.append(shortcuts, guide, favorites);
+
+  layout.append(sidebar, mainColumn, rail);
+  main.replaceChildren(layout);
+
+  const homeButton = filters.querySelector('[data-filter="todos"]');
+  if (homeButton) homeButton.textContent = 'Portada';
+
+  for (const button of rail.querySelectorAll('[data-wiki-filter]')) {
+    button.addEventListener('click', () => {
+      const target = filters.querySelector(`[data-filter="${button.dataset.wikiFilter}"]`);
+      target?.click();
+    });
+  }
+
+  const syncCurrent = () => {
+    for (const button of filters.querySelectorAll('[data-filter]')) {
+      button.dataset.current = button.getAttribute('aria-pressed') === 'true' ? 'true' : 'false';
+    }
+  };
+  new MutationObserver(syncCurrent).observe(filters, { subtree: true, attributes: true, attributeFilter: ['aria-pressed', 'data-active'] });
+  filters.addEventListener('click', () => requestAnimationFrame(syncCurrent));
+  syncCurrent();
+
+  const credit = document.createElement('p');
+  credit.className = 'explorer-code-credit';
+  credit.append('Interfaz basada en el código del ');
+  const source = document.createElement('a');
+  source.href = 'https://github.com/Yaoshido17/manual-guardian-github-pages';
+  source.target = '_blank';
+  source.rel = 'noopener noreferrer';
+  source.textContent = 'Manual del Guardián original';
+  credit.append(source, '.');
+  document.querySelector('.foot-note')?.append(credit);
+
+  const backTop = document.createElement('button');
+  backTop.className = 'explorer-back-top';
+  backTop.type = 'button';
+  backTop.setAttribute('aria-label', 'Volver al inicio de la página');
+  backTop.title = 'Volver arriba';
+  backTop.textContent = '↑';
+  document.body.append(backTop);
+  const updateBackTop = () => backTop.classList.toggle('is-visible', window.scrollY > 450);
+  window.addEventListener('scroll', updateBackTop, { passive: true });
+  backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  updateBackTop();
+})();
