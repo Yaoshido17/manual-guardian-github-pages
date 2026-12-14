@@ -542,8 +542,8 @@
       "tier": "SSR",
       "type": "SSR",
       "image": "assets/builder-wheels/Weapon_Full_B07-DQ8TJs3U.webp",
-      "stat": "Maestría de reino",
-      "range": "36–72",
+      "stat": "Daño crítico",
+      "range": "21.6%–43.2%",
       "description": "La Probabilidad crítica & Daño crítico de la Exaltación del portador aumenta 9 / 11 / 13 / 15%.\nDespués de que el portador se exalta, obtiene Poder igual al 6 / 8 / 10 / 12% de su CON. Si se activó Devorar, gana Poder una vez más. El portador también gana 1% de Probabilidad crítica y Daño crítico.",
       "cardImages": [],
       "realm": "Caro"
