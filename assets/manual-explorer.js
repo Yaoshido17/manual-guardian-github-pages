@@ -166,6 +166,66 @@
   favorites.append(favoritesCopy, favoritesLink);
   rail.append(shortcuts, bannerPanel, guide, favorites);
 
+  const characterNotice = document.createElement('dialog');
+  characterNotice.className = 'wiki-character-notice';
+  characterNotice.setAttribute('aria-labelledby', 'wiki-character-notice-title');
+  const noticeInner = document.createElement('div');
+  noticeInner.className = 'wiki-character-notice__inner';
+  const noticeHeader = document.createElement('div');
+  noticeHeader.className = 'wiki-character-notice__header';
+  const noticeHeading = document.createElement('div');
+  const noticeEyebrow = document.createElement('p');
+  noticeEyebrow.className = 'wiki-character-notice__eyebrow';
+  noticeEyebrow.textContent = 'Aviso diario · Guías de personajes';
+  const noticeTitle = document.createElement('h2');
+  noticeTitle.id = 'wiki-character-notice-title';
+  noticeTitle.textContent = 'Actualización de las guías';
+  noticeHeading.append(noticeEyebrow, noticeTitle);
+  const noticeClose = document.createElement('button');
+  noticeClose.type = 'button';
+  noticeClose.className = 'wiki-character-notice__close-icon';
+  noticeClose.setAttribute('aria-label', 'Cerrar aviso y ver personajes');
+  noticeClose.textContent = '×';
+  noticeHeader.append(noticeHeading, noticeClose);
+  const noticeCopy = document.createElement('p');
+  noticeCopy.className = 'wiki-character-notice__copy';
+  noticeCopy.textContent = document.querySelector('.character-intro-note')?.textContent.trim()
+    || 'Aquí encontrarás todas las guías de los personajes. Siempre se mantendrán actualizadas de acuerdo con el nuevo contenido y las mejoras o debilitamientos que reciban los personajes. Ten en cuenta que, cuando se lance un nuevo personaje, tardaremos al menos 1 o 2 semanas en actualizar las guías y determinar dónde encaja dentro del contenido con su respectiva información.';
+  const noticeContinue = document.createElement('button');
+  noticeContinue.type = 'button';
+  noticeContinue.className = 'wiki-character-notice__continue';
+  noticeContinue.textContent = 'Ver personajes';
+  noticeInner.append(noticeHeader, noticeCopy, noticeContinue);
+  characterNotice.append(noticeInner);
+  document.body.append(characterNotice);
+
+  const noticeStorageKey = 'manual-character-guides-notice-date';
+  let noticeOpenedOn = '';
+  const todayInBogota = () => {
+    const parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/Bogota', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).formatToParts(new Date());
+    const part = type => parts.find(item => item.type === type)?.value || '';
+    return `${part('year')}-${part('month')}-${part('day')}`;
+  };
+  window.showCharacterGuidesNotice = () => {
+    if (characterNotice.open) return;
+    const today = todayInBogota();
+    try { if (localStorage.getItem(noticeStorageKey) === today) return; } catch {}
+    noticeOpenedOn = today;
+    characterNotice.showModal();
+    noticeClose.focus();
+  };
+  const closeCharacterNotice = () => characterNotice.close();
+  noticeClose.addEventListener('click', closeCharacterNotice);
+  noticeContinue.addEventListener('click', closeCharacterNotice);
+  characterNotice.addEventListener('click', event => {
+    if (event.target === characterNotice) closeCharacterNotice();
+  });
+  characterNotice.addEventListener('close', () => {
+    try { localStorage.setItem(noticeStorageKey, noticeOpenedOn || todayInBogota()); } catch {}
+  });
+
   layout.append(sidebar, mainColumn, rail);
   main.replaceChildren(layout);
 
