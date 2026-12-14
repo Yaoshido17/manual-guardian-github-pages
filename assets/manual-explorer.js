@@ -110,6 +110,10 @@
 
   for (const button of rail.querySelectorAll('[data-wiki-filter]')) {
     button.addEventListener('click', () => {
+      if (button.dataset.wikiFilter === 'favoritos') {
+        window.showManualFavorites?.();
+        return;
+      }
       const target = filters.querySelector(`[data-filter="${button.dataset.wikiFilter}"]`);
       target?.click();
     });
