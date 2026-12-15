@@ -165,28 +165,6 @@ body.wiki-home .wiki-search-panel .search-area { display: block; width: 100%; }
 .manual-wiki-right .wiki-property-notice p:not(.source-kicker) { margin: 8px 0; color: #a2b9b3; font-size: 10px; line-height: 1.55; }
 .manual-wiki-right .wiki-property-notice strong { color: #b9c9a9; }
 .manual-wiki-right .wiki-property-notice .ip-notice__note { padding: 9px; border-radius: 6px; background: #13141a; color: #bcb6c1; font-size: 9px; }
-.wiki-character-notice {
-  width: min(560px, calc(100vw - 28px));
-  max-height: min(82dvh, 680px);
-  padding: 0;
-  border: 1px solid #40544a;
-  border-radius: 13px;
-  background: linear-gradient(145deg, #1b2320, #111a15);
-  color: var(--ink);
-  box-shadow: 0 28px 100px rgba(0, 0, 0, .68);
-  overflow: auto;
-}
-.wiki-character-notice::backdrop { background: rgba(3, 8, 7, .78); backdrop-filter: blur(5px); }
-.wiki-character-notice__inner { padding: clamp(20px, 4vw, 30px); }
-.wiki-character-notice__header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.wiki-character-notice__eyebrow { margin: 0 0 8px; color: #7cdbc9; font: 700 10px var(--sans); letter-spacing: .16em; text-transform: uppercase; }
-.wiki-character-notice h2 { margin: 0; color: var(--ink); font: 500 clamp(24px, 5vw, 32px)/1.2 var(--serif); }
-.wiki-character-notice__copy { margin: 20px 0 24px; color: #cad5d0; font-size: 15px; line-height: 1.75; }
-.wiki-character-notice__close-icon { flex: none; width: 34px; height: 34px; border: 1px solid #40544a; border-radius: 50%; background: #151e19; color: #b9c9a9; font-size: 21px; line-height: 1; cursor: pointer; }
-.wiki-character-notice__close-icon:hover { border-color: #7cdbc9; color: #7cdbc9; }
-.wiki-character-notice__continue { padding: 10px 16px; border: 1px solid #7cdbc9; border-radius: 7px; background: #b9c9a9; color: #16231b; font: 650 13px var(--sans); cursor: pointer; }
-.wiki-character-notice__continue:hover { background: #c8d6bb; }
-.wiki-character-notice button:focus-visible { outline: 2px solid #7cdbc9; outline-offset: 3px; }
 .wiki-panel .wiki-mini-stat { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-top: 1px solid #29423e; }
 .wiki-mini-stat:first-of-type { border-top: 0; }
 .wiki-mini-stat strong { color: #b9c9a9; font: 500 20px var(--serif); }
