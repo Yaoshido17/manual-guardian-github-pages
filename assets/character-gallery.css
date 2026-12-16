@@ -32,3 +32,7 @@
 .character-gallery__dialog .entry-close{display:none!important}
 .character-gallery__dialog .character-tabs{position:sticky;top:56px;z-index:10;background:rgba(27,28,35,.96);backdrop-filter:blur(12px)}
 @media(max-width:620px){.character-gallery__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.character-gallery__item{border-radius:8px}.character-gallery__open{padding:6px}.character-gallery__dialog{inset:0;width:100%;max-width:none;max-height:100dvh;border-radius:0;border-left:0;border-right:0}.character-gallery__dialog-body>.entry-body{padding:0 8px 16px}.character-gallery__dialog-head h2{font-size:19px}}
+
+.character-guide-intro[hidden]{display:none!important}
+.character-guide-intro{margin:18px 0 22px}
+.character-guide-intro p{line-height:1.65;margin:8px 0 0;color:var(--text,#d9e1dc)}
