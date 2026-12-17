@@ -4,7 +4,7 @@
   const realms = { chaos: "Caos", aequor: "Aequor", caro: "Caro", ultra: "Ultra" };
   const arco2Characters = new Set([
     "Doll: Inferno", "Kathigu-Ra", "Mouchette", "Lotan: Cetarchon", "Ogier: Oathbound",
-    "Vivian", "Corposant", "Murphy: Fauxborn", "Vortice", "Pontos", "Doresain", "Pickman",
+    "Tulu GodKing", "Tulu: Theophany", "Vivian", "Corposant", "Murphy: Fauxborn", "Vortice", "Pontos", "Doresain", "Pickman",
     "Xu", "Saya", "Caraboo", "Clementine", "Castor", "Pollux", "Arachne"
   ].map(key));
   let galleryRoot = null;
@@ -27,7 +27,6 @@
   }
 
   function characterArc(name) {
-    if (key(name) === "tulutheophany") return "En preparación";
     const normalizedName = key(name) === "dollinfierno" ? "dollinferno" : key(name);
     return arco2Characters.has(normalizedName) ? "Arco 2" : "Arco 1";
   }
