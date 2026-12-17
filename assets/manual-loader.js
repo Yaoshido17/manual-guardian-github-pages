@@ -21,6 +21,10 @@
   const normalize = value => String(value || "").toLocaleLowerCase("es").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
   async function fetchSection(path) {
+    if (path === "sections/cat-personajes.html") {
+      const embedded = manual.querySelector("#cat-personajes:not([data-fragment])");
+      if (embedded) return embedded;
+    }
     const shell = [...manual.querySelectorAll(".manual-category[data-fragment]")].find(node => node.dataset.fragment === path);
     if (!shell) return null;
     const response = await fetch(appUrl(path));
@@ -38,7 +42,11 @@
     if (!sectionPromises.has(path)) {
       const request = fetchSection(path).catch(error => {
         sectionPromises.delete(path);
-        const shell = [...manual.querySelectorAll(".manual-category[data-fragment]")].find(node => node.dataset.fragment === path);
+        if (path === "sections/cat-personajes.html") {
+      const embedded = manual.querySelector("#cat-personajes:not([data-fragment])");
+      if (embedded) return embedded;
+    }
+    const shell = [...manual.querySelectorAll(".manual-category[data-fragment]")].find(node => node.dataset.fragment === path);
         if (shell) shell.innerHTML = `<p class="section-loading-error" role="alert">No se pudo cargar esta sección. Comprueba tu conexión.</p><button type="button" data-retry-path="${path}">Reintentar</button>`;
         throw error;
       });
@@ -134,7 +142,9 @@
   window.loadManualCategory = async category => {
     if (category === "favoritos") await loadCommunityRanking();
     const paths = category === "todos" ? allSectionFiles : (sectionFiles[category] || []);
-    const sections = await Promise.all(paths.map(loadSection));
+    const results = await Promise.allSettled(paths.map(loadSection));
+    const sections = results.filter(result => result.status === "fulfilled").map(result => result.value);
+    for (const result of results) if (result.status === "rejected") console.error(result.reason);
     for (const section of sections) {
       const wheelGallery = section?.querySelector("[data-wheel-gallery]");
       if (wheelGallery) await window.initWheelGallery?.(wheelGallery);

@@ -240,13 +240,16 @@
         if (!response.ok) throw new Error("No se pudo cargar la galería de personajes");
         return response.json();
       });
+    // Render the guide list immediately. Builder data only enriches the portraits.
+    cards = guideEntries.map(entry => makeCard(entry));
+    galleryGrid.replaceChildren(...cards);
+    window.updateManualView?.();
     loadData.then(records => {
-      cards = guideEntries.map(entry => makeCard(entry, records[entry.dataset.index])).filter(Boolean);
+      cards = guideEntries.map(entry => makeCard(entry, records[entry.dataset.index]));
       galleryGrid.replaceChildren(...cards);
       window.updateManualView?.();
-    }).catch(() => {
-      galleryError.textContent = "No se pudo cargar la galería de personajes. Comprueba la conexión e inténtalo de nuevo.";
-      galleryError.hidden = false;
+    }).catch(error => {
+      console.warn("No se pudieron cargar los retratos del Builder", error);
     });
   };
 
