@@ -2282,5 +2282,16 @@
     "body": "sections/entries/entry-124.html",
     "text": "Tulu GodKing Aequor guía individual",
     "searchAliases": []
-  }
+  },{
+  "text": "Tulu: Theophany Aequor guía individual",
+  "category": "personajes",
+  "id": "125",
+  "realm": "aequor",
+  "body": "sections/entries/entry-125.html",
+  "title": "Tulu: Theophany · guía del personaje",
+  "searchAliases": [
+    "Tulu Theophany"
+  ],
+  "fragment": "sections/cat-personajes.html"
+}
 ]

@@ -27,6 +27,7 @@
   }
 
   function characterArc(name) {
+    if (key(name) === "tulutheophany") return "En preparación";
     const normalizedName = key(name) === "dollinfierno" ? "dollinferno" : key(name);
     return arco2Characters.has(normalizedName) ? "Arco 2" : "Arco 1";
   }
@@ -150,7 +151,7 @@
     const memberList = (record?.teams || []).flatMap(team => team.members || []);
     const wantedName = portraitName(name);
     const portrait = memberList.find(member => key(member.name) === key(wantedName));
-    const portraitImage = portrait?.image || window.builderCharacterPortrait?.(name)?.src;
+    const portraitImage = entry.dataset.portrait || portrait?.image || window.builderCharacterPortrait?.(name)?.src;
     const article = document.createElement("article");
     article.className = "character-gallery__item";
     article.setAttribute("role", "listitem");
