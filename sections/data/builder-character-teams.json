@@ -4573,5 +4573,79 @@
       }
     ],
     "source": "builder-recommendations"
-  }
+  },"124":{
+  "source": "builder-recommendations",
+  "teams": [
+    {
+      "lead": "Tulu: Godking",
+      "role": "",
+      "primary": true,
+      "members": [
+        {
+          "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp",
+          "name": "Tulu: Godking"
+        },
+        {
+          "image": "assets/characters/murphy-fauxborn/builder/teams/exports/murphy-fauxborn-UZ62Ty9F.webp",
+          "name": "Murphy: Fauxborn"
+        },
+        {
+          "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp",
+          "name": "Tulu"
+        },
+        {
+          "image": "assets/characters/miryam/builder/teams/exports/miryam-DhGwBEDb.webp",
+          "name": "Miryam"
+        }
+      ]
+    },
+    {
+      "lead": "Tulu: Godking",
+      "role": "",
+      "primary": true,
+      "members": [
+        {
+          "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp",
+          "name": "Tulu: Godking"
+        },
+        {
+          "image": "assets/characters/vortice/builder/teams/exports/vortice-CdHbVsuZ.webp",
+          "name": "Vortice"
+        },
+        {
+          "image": "assets/characters/tawil/builder/teams/exports/tawil-D4hYRtbo.webp",
+          "name": "Tawil"
+        },
+        {
+          "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp",
+          "name": "Tulu"
+        }
+      ]
+    },
+    {
+      "lead": "Tulu: Godking",
+      "role": "",
+      "primary": true,
+      "members": [
+        {
+          "image": "assets/characters/tulu-godking/builder/teams/exports/tulu-godking-l8eJ1G3B.webp",
+          "name": "Tulu: Godking"
+        },
+        {
+          "image": "assets/characters/faros/builder/teams/exports/faros-CRT-4kae.webp",
+          "name": "Faros"
+        },
+        {
+          "image": "assets/characters/tulu/builder/teams/exports/tulu-DayB0gFd.webp",
+          "name": "Tulu"
+        },
+        {
+          "image": "assets/characters/aurita/builder/teams/exports/aurita-EMGrbndX.webp",
+          "name": "Aurita"
+        }
+      ]
+    }
+  ],
+  "name": "Tulu GodKing"
+}
 }
