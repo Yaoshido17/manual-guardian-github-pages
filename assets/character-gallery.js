@@ -209,7 +209,15 @@
       .filter(entry => /guía del personaje/i.test(entry.querySelector("summary .entry-title")?.textContent || ""));
     if (!sectionGuides.length) return;
     section.dataset.characterGalleryReady = "true";
-    guideEntries = sectionGuides;
+    // Keep each realm together in the full gallery, preserving guide order within it.
+    const realmOrder = ["chaos", "aequor", "caro", "ultra"];
+    const realmRank = realm => {
+      const index = realmOrder.indexOf(realm);
+      return index < 0 ? realmOrder.length : index;
+    };
+    guideEntries = [...sectionGuides].sort((a, b) =>
+      realmRank(a.dataset.realm) - realmRank(b.dataset.realm)
+    );
     guideEntries.forEach(entry => {
       entry.dataset.characterGallerySource = "true";
       entry.hidden = true;
