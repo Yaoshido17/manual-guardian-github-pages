@@ -49,6 +49,11 @@
 .character-entry.realm-aequor .aequor-additional .manual-table td p{margin:0!important}
 .character-entry.realm-aequor .aequor-additional .aequor-additional-title strong{color:inherit}
 .character-entry .character-tab-panel img.manual-image[src*="tulu-godking/guide/word-v270/new-player-1.png"]{width:240px;max-width:50%;height:auto;max-height:none;object-fit:contain}
+
+.character-entry.realm-aequor .aequor-relic-card{display:grid;gap:12px;width:100%;margin:12px 0 18px}
+.character-entry.realm-aequor .aequor-relic-art{display:flex;justify-content:center;align-items:center}
+.character-entry.realm-aequor .aequor-relic-image{display:block;width:auto;max-width:min(100%,200px);height:auto;max-height:220px;object-fit:contain;margin:0}
+.character-entry.realm-aequor .aequor-relic-description{padding:10px 12px;border:1px solid #40544a;border-radius:6px;background:#1c342b;color:#c3d4b7;font-size:12px;line-height:1.55;white-space:pre-line}
 </style>
 <style>
 #suggested-videos-widget{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#f3efe7}
@@ -473,7 +478,7 @@ for(const item of characterEntries){
      const intro=[...panel.children].find(el=>/^ruedas iniciales/i.test(el.textContent.trim()));intro?.classList.add('guide-wheels-intro');
     }
    }
-   if(key==='adicional')enhanceCharacterTeamGallery(panel,item);
+   if(key==='adicional')enhanceCharacterTeamGallery(panel,item);if(key==='reliquias')formatAequorRelics(panel);
    buttons.push(button);panels.push(panel);tabs.append(button);host.append(panel);
    button.addEventListener('click',()=>{buttons.forEach(b=>b.setAttribute('aria-selected',String(b===button)));panels.forEach(p=>p.hidden=p!==panel);});
    button.setAttribute('aria-selected',String(key==='resumen'));panel.hidden=key!=='resumen';
@@ -531,6 +536,27 @@ for(const item of characterEntries){
   if(comboInNotes){comboNoteNodes.push(el);continue;}if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
  for(const el of comboNoteNodes)panels.notas.append(el);
+ function formatAequorRelics(panel){
+  panel.classList.add('aequor-relics');
+  for(const wrap of [...panel.querySelectorAll('.table-scroll')]){
+   if(!wrap.isConnected&& !panel.contains(wrap))continue;
+   const table=wrap.querySelector('table');if(!table)continue;
+   const images=[...wrap.querySelectorAll('img')];
+   let following=wrap.nextElementSibling;
+   if(following&&!following.textContent.trim())images.push(...following.querySelectorAll('img'));
+   const text=wrap.cloneNode(true);text.querySelectorAll('img').forEach(img=>img.remove());
+   const description=text.textContent.trim();if(!description||!images.length)continue;
+   const block=document.createElement('div');block.className='aequor-relic-card';
+   const art=document.createElement('div');art.className='aequor-relic-art';
+   for(const image of images){art.append(image);image.classList.add('aequor-relic-image');}
+   const copy=document.createElement('div');copy.className='aequor-relic-description';
+   for(const br of text.querySelectorAll('br'))br.replaceWith(document.createTextNode(' '));
+   for(const row of text.querySelectorAll('tr'))row.append(document.createTextNode(' '));
+   copy.textContent=text.textContent.trim();
+   block.append(art,copy);wrap.replaceWith(block);
+   if(following&&!following.textContent.trim()&&!following.querySelector('img'))following.remove();
+  }
+ }
  function enhanceCharacterTeamGallery(panel,item){
  const stopSection=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|ruedas\b|adicional\b|posse\b|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
  let inTeamSection=false;const imageNodes=[];
@@ -572,7 +598,7 @@ for(const item of characterEntries){
 	  }
 	 }
 	 for(const [kind,nodes] of Object.entries(guideSections)){
-	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&item.dataset.index!=='125')enhanceCharacterTeamGallery(panel,item);if(kind==='eplus')normalizeCharacterEplusTables(panel);
+	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&item.dataset.index!=='125')enhanceCharacterTeamGallery(panel,item);if(kind==='reliquias'&&item.dataset.realm==='aequor')formatAequorRelics(panel);if(kind==='eplus')normalizeCharacterEplusTables(panel);
   if(kind==='adicional'&&item.dataset.realm==='aequor'){
    panel.classList.add('aequor-additional');
    for(const heading of [...panel.children])if(heading.tagName==='P'&&/^adicional\s*$/i.test(heading.textContent.trim()))heading.remove();
