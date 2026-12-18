@@ -416,12 +416,25 @@ for(const item of characterEntries){
   host.className='character-tab-panels';
   const buttons=[],panels=[];
   for(const source of body.querySelectorAll(':scope > [data-tulu-section]')){
-   const key=source.dataset.tuluSection,label=source.dataset.tabLabel;
+   const key=source.dataset.tuluSection,label=key==='adicional'?'Adicional + Equipos':source.dataset.tabLabel;
    const button=document.createElement('button'),panel=document.createElement('section');
    button.type='button';button.id='tulu-124-tab-'+key;button.textContent=label;
    button.setAttribute('role','tab');button.setAttribute('aria-controls','tulu-124-panel-'+key);
    panel.id='tulu-124-panel-'+key;panel.className='character-tab-panel';panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',button.id);
-   panel.append(...source.childNodes);buttons.push(button);panels.push(panel);tabs.append(button);host.append(panel);
+   panel.append(...source.childNodes);
+   if(key==='resumen'){
+    const nodes=[...panel.children], heading=nodes.find(el=>/^funciones principales/i.test(el.textContent.trim()));
+    if(heading){
+     heading.innerHTML='';const strong=document.createElement('strong');strong.textContent='Funciones principales de Tulu: Godking:';heading.append(strong);
+     const list=document.createElement('div');list.className='character-summary-list';heading.after(list);
+     for(const el of nodes.slice(nodes.indexOf(heading)+1)){
+      if(/^lemuriano?$/i.test(el.textContent.trim()))continue;
+      if(el.tagName==='P')list.append(el);
+     }
+    }
+   }
+   if(key==='adicional')enhanceCharacterTeamGallery(panel,item);
+   buttons.push(button);panels.push(panel);tabs.append(button);host.append(panel);
    button.addEventListener('click',()=>{buttons.forEach(b=>b.setAttribute('aria-selected',String(b===button)));panels.forEach(p=>p.hidden=p!==panel);});
    button.setAttribute('aria-selected',String(key==='resumen'));panel.hidden=key!=='resumen';
   }
