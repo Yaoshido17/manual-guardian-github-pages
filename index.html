@@ -54,6 +54,11 @@
 .character-entry.realm-aequor .aequor-relic-art{display:flex;justify-content:center;align-items:center}
 .character-entry.realm-aequor .aequor-relic-image{display:block;width:auto;max-width:min(100%,200px);height:auto;max-height:220px;object-fit:contain;margin:0}
 .character-entry.realm-aequor .aequor-relic-description{padding:10px 12px;border:1px solid #40544a;border-radius:6px;background:#1c342b;color:#c3d4b7;font-size:12px;line-height:1.55;white-space:pre-line}
+
+.guide-wheel-gallery.caecus-initial-wheels{grid-template-columns:repeat(4,minmax(0,135px));width:min(100%,570px);gap:10px;margin:12px 0 18px;justify-content:start}
+.caecus-initial-wheels .image-frame{min-height:0;padding:5px}
+.caecus-initial-wheels .guide-wheel-image{width:100%;height:180px;max-height:180px;object-fit:contain}
+@media(max-width:600px){.guide-wheel-gallery.caecus-initial-wheels{grid-template-columns:repeat(2,minmax(0,135px))}}
 </style>
 <style>
 #suggested-videos-widget{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#f3efe7}
@@ -457,7 +462,7 @@ for(const item of characterEntries){
    button.type='button';button.id='tulu-124-tab-'+key;button.textContent=label;
    button.setAttribute('role','tab');button.setAttribute('aria-controls','tulu-124-panel-'+key);
    panel.id='tulu-124-panel-'+key;panel.className='character-tab-panel';panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',button.id);
-   panel.append(...source.childNodes);
+   panel.append(...source.childNodes);if(key==='notas'||key==='reliquias')removeAequorRepeatedHeadings(panel);
    if(key==='resumen'){
     const nodes=[...panel.children], heading=nodes.find(el=>/^funciones principales/i.test(el.textContent.trim()));
     if(heading){
@@ -510,7 +515,7 @@ for(const item of characterEntries){
  const summaryPanel=panels.resumen,summaryList=document.createElement('div');summaryList.className='character-summary-list';for(const el of summaryNodes){if(/^funciones principales/i.test(el.textContent.trim()))summaryPanel.append(el);else if(el.tagName==='P'&&el.textContent.trim().length<95&&!el.querySelector('img'))summaryList.append(el);else summaryPanel.append(el);}if(summaryList.childElementCount)summaryPanel.append(summaryList);
  for(const el of skillSource)panels.habilidades.append(el);
  for(const el of priorityNodes)panels.prioridad.append(el);
- for(const el of noteNodes)panels.notas.append(el);
+ for(const el of noteNodes)panels.notas.append(el);if(item.dataset.realm==='aequor')removeAequorRepeatedHeadings(panels.notas);
   const guideSections={armado:[],ruedas:[],posse:[],adicional:[],reliquias:[],eplus:[]},remainingNodes=[];let guideMode='armado',additionalStarted=false,comboInNotes=false;
   const teamSectionBoundary=/^(?:armado\b|estadisticas (?:de )?(?:los )?pactos|pactos iniciales\b|soy nuevo(?:\/a)?|ruedas iniciales?\b|ruedas\b|adicional\b|posse\b|¿para que funciona nuestro despertar|aptitud reforja|¿cual es su pasiva|¿tiene algun combo|¿su posse|e\+\s*del personaje|reliquia dimensional)/;
   function stripLegacyTeamImages(nodes){let inTeamSection=false;for(let index=0;index<nodes.length;index++){const node=nodes[index];if(matchesSectionLabel(node,/^equipos?\b/)){inTeamSection=true;continue;}if(inTeamSection&&matchesSectionLabel(node,teamSectionBoundary))inTeamSection=false;if(!inTeamSection)continue;const images=[...(node.matches('img')?[node]:[]),...node.querySelectorAll('img')];if(!images.length)continue;images.forEach(image=>image.remove());if(!normalize(node.textContent.trim())&&!node.querySelector('img')){node.remove();nodes.splice(index,1);index--;}}}
@@ -536,6 +541,19 @@ for(const item of characterEntries){
   if(comboInNotes){comboNoteNodes.push(el);continue;}if(guideMode==='original')remainingNodes.push(el);else if(!(guideMode==='ruedas'&&/^ruedas\s*:?[\s]*$/.test(text)))guideSections[guideMode].push(el);
  }
  for(const el of comboNoteNodes)panels.notas.append(el);
+ function removeAequorRepeatedHeadings(panel){
+  for(const p of [...panel.querySelectorAll('p')]){
+   const text=p.textContent.trim();
+   if(/^reliquia dimensional\s*\(arco 2\)\s*$/i.test(text)){p.remove();continue;}
+   if(!/^soy nuevo\/a/i.test(text))continue;
+   const walker=document.createTreeWalker(p,NodeFilter.SHOW_TEXT);let node;
+   while((node=walker.nextNode())){
+    if(!node.textContent.trim())continue;
+    node.textContent=node.textContent.replace(/^\s*soy nuevo\/a\s*/i,'');break;
+   }
+   if(!p.textContent.trim()&&!p.querySelector('img,br'))p.remove();
+  }
+ }
  function formatAequorRelics(panel){
   panel.classList.add('aequor-relics');
   for(const wrap of [...panel.querySelectorAll('.table-scroll')]){
@@ -598,7 +616,16 @@ for(const item of characterEntries){
 	  }
 	 }
 	 for(const [kind,nodes] of Object.entries(guideSections)){
-	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(kind==='adicional'&&item.dataset.index!=='125')enhanceCharacterTeamGallery(panel,item);if(kind==='reliquias'&&item.dataset.realm==='aequor')formatAequorRelics(panel);if(kind==='eplus')normalizeCharacterEplusTables(panel);
+	  const panel=panels[kind];for(const el of nodes)panel.append(el);if(item.dataset.realm==='aequor'&&(kind==='reliquias'||kind==='adicional'))removeAequorRepeatedHeadings(panel);
+  if(item.dataset.index==='55'&&kind==='armado'){
+   for(const p of [...panel.querySelectorAll('p')]){
+    if(!/^ruedas iniciales/i.test(p.textContent.trim()))continue;
+    const images=[...p.querySelectorAll('img.manual-image')];if(!images.length)continue;
+    const gallery=document.createElement('div');gallery.className='guide-wheel-gallery caecus-initial-wheels';
+    for(const image of images){const card=document.createElement('figure');card.className='image-frame';image.classList.add('guide-wheel-image');card.append(image);gallery.append(card);}
+    p.after(gallery);
+   }
+  }if(kind==='adicional'&&item.dataset.index!=='125')enhanceCharacterTeamGallery(panel,item);if(kind==='reliquias'&&item.dataset.realm==='aequor')formatAequorRelics(panel);if(kind==='eplus')normalizeCharacterEplusTables(panel);
   if(kind==='adicional'&&item.dataset.realm==='aequor'){
    panel.classList.add('aequor-additional');
    for(const heading of [...panel.children])if(heading.tagName==='P'&&/^adicional\s*$/i.test(heading.textContent.trim()))heading.remove();
